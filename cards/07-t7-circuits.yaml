@@ -61,3 +61,9 @@ notes:
     source: "Pool T7D08, T7D09"
     pool: [T7D08, T7D09]
     tags: [life]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T7C06:
+    by: T7C04
+    why: "1:1 is a perfect match, so any higher reading such as 4:1 means a mismatch."

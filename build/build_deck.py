@@ -234,7 +234,7 @@ def load_yaml(path: Path):
 def build(out: Path, report: bool) -> int:
     subs, questions = parse()
     errors, media, fig_missing = [], set(), set()
-    decks, seen, covered = [], set(), {}
+    decks, seen, covered, redundant = [], set(), {}, {}
     counts = {"core": 0, "pool": 0}
 
     for n, sid in enumerate(SUB_ORDER):
@@ -298,12 +298,21 @@ def build(out: Path, report: bool) -> int:
                     guid=genanki.guid_for(GUID_NS, c["id"])))
                 counts["core"] += 1
 
-        # Pool cards
+        # Pool cards, minus those another question or card already answers
+        for qid, r in (data.get("redundant") or {}).items():
+            if qid not in questions or qid[:2] != sid:
+                errors.append(f"cards/{folder}.yaml redundant: {qid} is not a {sid} pool question")
+            elif not isinstance(r, dict) or not r.get("by") or not r.get("why"):
+                errors.append(f"cards/{folder}.yaml redundant: {qid} needs `by` and `why`")
+            else:
+                redundant[qid] = r
         explain = data.get("explanations") or {}
         for qid in explain:
             if qid not in questions:
                 errors.append(f"cards/{folder}.yaml explanations: unknown pool id {qid}")
         for q in sorted((q for q in questions.values() if q.subelement == sid), key=lambda q: q.id):
+            if q.id in redundant:
+                continue
             order = scrambled(q)
             items = [(l, html.escape(q.options[l])) for l in order]
             opts = "<ol class='opts'>" + "".join(f"<li>{t}</li>" for _, t in items) + "</ol>"
@@ -320,6 +329,13 @@ def build(out: Path, report: bool) -> int:
                 tags=tags, guid=genanki.guid_for(GUID_NS, q.id)))
             counts["pool"] += 1
 
+    for qid, r in redundant.items():
+        by = str(r["by"])
+        if by not in questions and by not in seen:
+            errors.append(f"redundant {qid}: `by` {by} is not a pool question or core card id")
+        elif by in redundant:
+            errors.append(f"redundant {qid}: `by` {by} is itself left out")
+
     if errors:
         print("Build failed:\n  " + "\n  ".join(errors), file=sys.stderr)
         return 1
@@ -327,7 +343,8 @@ def build(out: Path, report: bool) -> int:
     pkg = genanki.Package(decks)
     pkg.media_files = sorted(media)
     pkg.write_to_file(out)
-    print(f"Wrote {counts['core']} core notes and {counts['pool']} pool notes to {out}")
+    print(f"Wrote {counts['core']} core notes and {counts['pool']} pool notes to {out} "
+          f"({len(redundant)} redundant pool questions left out)")
     print(f"Core cards explain {len(covered)} of {len(questions)} pool questions "
           f"({100 * len(covered) // len(questions)}%)")
     if fig_missing:

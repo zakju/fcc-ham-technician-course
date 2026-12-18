@@ -74,3 +74,9 @@ notes:
     extra: "Talkgroup = an ID that keeps one group's traffic separate from others on the same system."
     source: "Pool T2B07, T2B12, T2B14, T4B07, T4B09"
     pool: [T2B07, T2B12, T2B14, T4B07, T4B09]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T2C12:
+    by: T1A10
+    why: "RACES is the service whose control operators need civil defense certification."

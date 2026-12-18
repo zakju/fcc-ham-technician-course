@@ -51,3 +51,9 @@ notes:
     answer: "In the feed line between the transmitter and the antenna, rated for the frequency and power you'll measure."
     source: "Pool T4A02, T4A05"
     pool: [T4A02, T4A05]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T4B09:
+    by: T2B07
+    why: "A DMR group is selected by programming its ID code, the same fact asked another way."

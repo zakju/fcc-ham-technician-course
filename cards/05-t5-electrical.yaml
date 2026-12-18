@@ -64,3 +64,57 @@ notes:
     answer: "Capacitance stores energy in an electric field; inductance in a magnetic field. Impedance is the opposition to AC current, measured in ohms."
     source: "Pool T5C01, T5C03, T5C12, T6A04, T6A06"
     pool: [T5C01, T5C03, T5C12, T6A04, T6A06]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T5B02:
+    by: T5B07
+    why: "Same step as MHz to kHz: move the decimal three places per prefix."
+  T5B03:
+    by: T5B01
+    why: "kilo = 1000, the mirror of milli."
+  T5B05:
+    by: T5B01
+    why: "Same milli conversion: 500 mW = 0.5 W."
+  T5B06:
+    by: T5B01
+    why: "Same milli conversion in reverse: 3000 mA = 3 A."
+  T5B12:
+    by: T5B07
+    why: "Same kHz/MHz step in reverse: 28400 kHz = 28.400 MHz."
+  T5B13:
+    by: T5B07
+    why: "Same three-place step one prefix up: 2425 MHz = 2.425 GHz."
+  T5B10:
+    by: T5B09
+    why: "3 dB per doubling: a quarter of the power is two halvings, −6 dB."
+  T5C09:
+    by: T5C08
+    why: "Arithmetic with P = I × E: 13.8 × 10 = 138 W."
+  T5C10:
+    by: T5C08
+    why: "Arithmetic with P = I × E: 12 × 2.5 = 30 W."
+  T5D01:
+    by: T5D02
+    why: "I = E ÷ R is E = I × R rearranged."
+  T5D03:
+    by: T5D02
+    why: "R = E ÷ I is E = I × R rearranged."
+  T5D05:
+    by: T5D04
+    why: "Same calculation as T5D04: R = 12 ÷ 1.5 = 8 Ω."
+  T5D06:
+    by: T5D04
+    why: "Same calculation as T5D04: R = 12 ÷ 4 = 3 Ω."
+  T5D08:
+    by: T5D07
+    why: "Same calculation as T5D07: I = 200 ÷ 100 = 2 A."
+  T5D09:
+    by: T5D07
+    why: "Same calculation as T5D07: I = 240 ÷ 24 = 10 A."
+  T5D11:
+    by: T5D10
+    why: "Same calculation as T5D10: E = 1 × 10 = 10 V."
+  T5D12:
+    by: T5D10
+    why: "Same calculation as T5D10: E = 2 × 10 = 20 V."

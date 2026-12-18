@@ -51,3 +51,15 @@ notes:
     extra: "LEDs are the usual visual indicator; a meter shows a quantity as a number."
     source: "Pool T6C01, T6C12, T6D03, T6D04, T6D07, T6D09"
     pool: [T6C01, T6C12, T6D03, T6D04, T6D07, T6D09]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T6A04:
+    by: T5C01
+    why: "Capacitance stores energy in an electric field, so the component is a capacitor."
+  T6A06:
+    by: T5C03
+    why: "Inductance stores energy in a magnetic field, so the component is an inductor."
+  T6D08:
+    by: T6D11
+    why: "A resonant circuit is an inductor plus a capacitor."

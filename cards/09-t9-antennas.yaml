@@ -46,3 +46,9 @@ notes:
     answer: "Type N above 400 MHz. PL-259 is common on HF and VHF (not watertight). Tape every connector used outdoors."
     source: "Pool T9B01, T9B06, T9B07"
     pool: [T9B01, T9B06, T9B07]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T9A03:
+    by: T3B02
+    why: "Polarization is the orientation of the electric field, for waves and antennas alike."

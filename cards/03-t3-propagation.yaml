@@ -57,3 +57,12 @@ notes:
     answer: "Rain and fog hardly affect 10 m and 6 m, but precipitation cuts range at microwave frequencies. Trees absorb UHF and microwave signals."
     source: "Pool T3A02, T3A07, T3A12"
     pool: [T3A02, T3A07, T3A12]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T3B05:
+    by: T3B06
+    why: "Wavelength = 300 ÷ MHz: a bigger frequency gives a shorter wavelength."
+  T3B12:
+    by: T3B04
+    why: "Every radio wave travels at the speed of light, whatever its frequency."

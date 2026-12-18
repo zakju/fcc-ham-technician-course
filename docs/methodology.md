@@ -9,7 +9,11 @@ The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks
 | Layer | Cards | Purpose | After the exam |
 |---|---|---|---|
 | Core | 81 notes, hand-written | Concepts, rules and formulas worth keeping. Each lists the pool questions it explains (365 of 409 covered). | Keep reviewing |
-| Pool | 409 notes, generated | Every exam question, options scrambled so you can't learn letters | Suspend |
+| Pool | 380 notes, generated | Exam questions, options scrambled so letters can't be learned. 29 are left out because knowing another question answers them (see below). | Suspend |
+
+## Redundant questions
+
+A pool question is left out of the deck when knowing another question, or a core card, already gives its answer: the three forms of Ohm's law, repeat calculations with different numbers, unit conversions that use the same prefix step, and the same fact asked twice in different subelements. Each one is listed under `redundant:` in its subelement's card file in [cards/](../cards/), with the question that covers it and why. If one of them comes up on the exam, the covering question answers it.
 
 ## The exam in numbers
 
@@ -20,7 +24,7 @@ The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks
 ## Study plan
 
 1. **Settings** (Deck options for the *Ham Technician* deck):
-   - New cards/day: **40**. The whole deck is about 510 cards, so this introduces everything in about two weeks.
+   - New cards/day: **40**. The whole deck is about 480 cards, so this introduces everything in about two weeks.
    - Maximum reviews/day: 9999 (never let reviews pile up).
    - FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
    - New card order: *deck order*, so sections come in order and each shows its Core cards before its questions.

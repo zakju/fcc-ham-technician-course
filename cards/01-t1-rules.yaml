@@ -90,3 +90,15 @@ notes:
     extra: "Repeaters run under automatic control. A Volunteer Frequency Coordinator recommends repeater channels."
     source: "47 CFR 97.3(a)(40), 97.205(g)"
     pool: [T1F09, T1F10, T1E08, T1A08]
+
+# Pool questions left out of the deck: answering the `by` question (or card) already answers them.
+redundant:
+  T1C10:
+    by: T1A05
+    why: "A license exists once it appears in the FCC ULS database, so that is also when transmitting may start."
+  T1E06:
+    by: T1E04
+    why: "Privileges come from the control operator's own license class, so a Technician can never operate in an Extra-only segment."
+  T1F02:
+    by: T1F03
+    why: "The every-10-minutes ID rule applies whatever tactical call is used."

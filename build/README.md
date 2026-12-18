@@ -50,6 +50,19 @@ explanations:
   T1C05: "Group D calls are 2×3 starting with K or W, like KF1XXX."
 ```
 
+## Redundant questions (optional, under `redundant:` in the same file)
+
+Pool questions left out of the deck because another question or core card already answers them:
+
+```yaml
+redundant:
+  T5D01:
+    by: T5D02
+    why: "I = E ÷ R is E = I × R rearranged."
+```
+
+`by` must be a pool question or core card id that is not itself left out.
+
 ## Tags added automatically
 
 - `core` or `pool`
