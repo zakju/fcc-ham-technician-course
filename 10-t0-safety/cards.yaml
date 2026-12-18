@@ -1,0 +1,64 @@
+# Core cards for T0 Safety (3 exam questions). Schema: build/README.md
+notes:
+  - id: t0-fuses
+    type: concept
+    prompt: "What does a fuse do, where does it go, and why never swap in a bigger one?"
+    answer: "It cuts power on an overload. It goes in series with the hot wire only (black in U.S. 120 V wiring). A bigger fuse lets excess current flow and can start a fire."
+    source: "Pool T0A03–T0A05, T0A08"
+    pool: [T0A03, T0A04, T0A05, T0A08]
+    tags: [life]
+
+  - id: t0-shock
+    type: concept
+    prompt: "How does current hurt you, and how do you guard against shock?"
+    answer: "It heats tissue, disrupts cell functions and causes involuntary muscle contractions. Use three-wire cords, a common safety ground, and discharge high-voltage capacitors before working inside equipment; they hold charge after power is off."
+    source: "Pool T0A02, T0A06, T0A11"
+    pool: [T0A02, T0A06, T0A11]
+    tags: [life]
+
+  - id: t0-batteries
+    type: concept
+    prompt: "What are the hazards of a battery without protection circuitry?"
+    answer: "Shorting the terminals can cause burns, fire or an explosion. Charging or discharging it fast can overheat it or make it vent gas."
+    source: "Pool T0A01, T0A10"
+    pool: [T0A01, T0A10]
+    tags: [life]
+
+  - id: t0-lightning
+    type: concept
+    prompt: "How do you protect a station from lightning?"
+    answer: "Put lightning arresters on a grounded panel where feed lines enter the building. Bond all ground rods together. Keep ground connections short and direct, with no sharp bends. Local electrical codes set the requirements."
+    extra: "Tower: separate eight-foot ground rods for each leg, bonded to the tower and each other."
+    source: "Pool T0A07, T0A09, T0B01, T0B08, T0B10, T0B11"
+    pool: [T0A07, T0A09, T0B01, T0B08, T0B10, T0B11]
+
+  - id: t0-towers
+    type: concept
+    prompt: "Tower and antenna install rules?"
+    answer: "Never climb alone; have training, a harness and tie-off. Climb a crank-up tower only when it's retracted or locked. Keep clear of power lines: if the antenna falls, no part may come within 10 feet of them. Never use a utility pole."
+    extra: "A safety wire through a turnbuckle stops vibration from loosening it."
+    source: "Pool T0B02–T0B07, T0B09"
+    pool: [T0B02, T0B03, T0B04, T0B05, T0B06, T0B07, T0B09]
+    tags: [life]
+
+  - id: t0-rf-exposure
+    type: concept
+    prompt: "What decides RF exposure, and who's responsible for it?"
+    answer: "Frequency, power, distance and the antenna's radiation pattern. Limits vary with frequency because the body absorbs some frequencies more; they're strictest around 30–300 MHz (50 MHz in the pool). The station licensee is responsible, and must re-evaluate after any change to the transmitter or antenna."
+    extra: "Check by calculation (OET Bulletin 65 or modeling) or calibrated measurement. Moving antennas away from people reduces exposure."
+    source: "47 CFR 1.1310; pool T0C02, T0C04–T0C06, T0C08, T0C09, T0C13"
+    pool: [T0C02, T0C04, T0C05, T0C06, T0C08, T0C09, T0C13]
+
+  - id: t0-duty-cycle
+    type: concept
+    prompt: "What is duty cycle, and how does it change RF exposure limits?"
+    answer: "The percentage of time you're transmitting. It sets the average exposure, so halving the duty cycle doubles the allowed power density."
+    source: "Pool T0C03, T0C10, T0C11"
+    pool: [T0C03, T0C10, T0C11]
+
+  - id: t0-radiation-type
+    type: concept
+    prompt: "Is RF radiation like radioactivity? What happens if you touch a transmitting antenna?"
+    answer: "No. RF is non-ionizing: it doesn't have enough energy to change cells' chemistry or damage DNA, but it can heat tissue. Touching a transmitting antenna can cause an RF burn."
+    source: "Pool T0C01, T0C07, T0C12"
+    pool: [T0C01, T0C07, T0C12]

@@ -1,0 +1,48 @@
+# Core cards for T9 Antennas and feed lines (2 exam questions). Schema: build/README.md
+notes:
+  - id: t9-antenna-length
+    type: formula
+    prompt: "How long is a resonant antenna, and which way does length move the frequency?"
+    formula: "half-wave dipole (feet) ≈ 468 ÷ frequency (MHz); quarter-wave vertical is half that"
+    example: "2 m quarter-wave: 468 ÷ 146 ÷ 2 ≈ 1.6 ft ≈ 19 inches."
+    extra: "Shorter antenna = higher resonant frequency. Loading coils make an antenna electrically longer."
+    source: "Pool T9A02, T9A05, T9A08 (468 rule: standard practice)"
+    pool: [T9A02, T9A05, T9A08]
+    tags: [life]
+
+  - id: t9-gain
+    type: concept
+    prompt: "What is antenna gain, and which antennas have it?"
+    answer: "More signal in a chosen direction compared with a reference antenna, not extra power. A beam (Yagi) concentrates signal in one direction and has the most gain; a 5/8-wave whip beats a 1/4-wave. A dipole radiates strongest broadside."
+    source: "Pool T9A01, T9A06, T9A09–T9A11"
+    pool: [T9A01, T9A06, T9A09, T9A10, T9A11]
+
+  - id: t9-handheld
+    type: concept
+    prompt: "Why does a handheld radio often get poor range?"
+    answer: "Its short rubber antenna is inefficient, and inside a car the metal body shields the signal. An external antenna helps a lot."
+    source: "Pool T9A04, T9A07"
+    pool: [T9A04, T9A07]
+    tags: [life]
+
+  - id: t9-coax
+    type: concept
+    prompt: "What should you know about coax feed line?"
+    answer: "Most ham coax is 50 ohms. Loss rises with frequency. Thicker RG-213 loses less than RG-58; air-insulated hardline loses least. It's popular because it's easy to install."
+    extra: "Loss also comes from water in connectors, high SWR and extra connectors."
+    source: "Pool T9B02, T9B03, T9B05, T9B08, T9B10, T9B11"
+    pool: [T9B02, T9B03, T9B05, T9B08, T9B10, T9B11]
+
+  - id: t9-tuner
+    type: concept
+    prompt: "What does an antenna tuner do? What causes SWR to jump around?"
+    answer: "It matches the antenna system's impedance to the radio's output. Erratic SWR usually means a loose connection in the antenna or feed line."
+    source: "Pool T9B04, T9B09"
+    pool: [T9B04, T9B09]
+
+  - id: t9-connectors
+    type: concept
+    prompt: "Which RF connectors for which job?"
+    answer: "Type N above 400 MHz. PL-259 is common on HF and VHF (not watertight). Tape every connector used outdoors."
+    source: "Pool T9B01, T9B06, T9B07"
+    pool: [T9B01, T9B06, T9B07]

@@ -1,0 +1,55 @@
+# Build
+
+Generates `dist/ham-technician.apkg` from the pool and every subelement folder.
+
+```sh
+pip install -r build/requirements.txt
+python build/build_deck.py            # add --report to list pool questions no core card explains
+```
+
+Import the `.apkg` into Anki. Re-importing updates existing notes (matched by `id`, or by question id for pool cards) instead of duplicating them.
+
+## Anki deck structure
+
+```
+Ham Technician
+  01-t1-rules
+    1 Core      hand-written cards from 01-t1-rules/cards.yaml
+    2 Pool      the official T1 questions
+  02-t2-operating
+  …
+```
+
+## Core card schema (`NN-*/cards.yaml`)
+
+| Key | Required | Notes |
+|---|---|---|
+| `id` | yes | Stable, unique, never reused (e.g. `t5-ohms-law`). Changing it creates a new card |
+| `type` | yes | `fact`, `concept` or `formula` |
+| `source` | yes | CFR section or pool question ids |
+| `pool` | recommended | List of pool question ids the card explains. Checked against the pool |
+| `extra` | no | Shown on the back |
+| `tags` | no | Extra tags; `life` marks the most useful-off-the-exam cards |
+
+| Type | Fields | Rules |
+|---|---|---|
+| `fact` | `text` | Anki cloze syntax, `{{c1::...}}`. One fact per cloze |
+| `concept` | `prompt`, `answer` | Ask *why* / *what do you do*, not a bare definition |
+| `formula` | `prompt`, `formula`, `example` (optional) | The formula plus one worked example |
+
+## Explanations (`NN-*/explanations.yaml`, optional)
+
+A one-line "why" shown on the back of a pool card, keyed by question id:
+
+```yaml
+T1C05: "Group D calls are 2×3 starting with K or W, like KF1XXX."
+```
+
+## Tags added automatically
+
+- `core` or `pool`
+- `area::<folder>`: suspend or unsuspend a subelement
+- `group::<T1A…>` on pool cards; `has-core` when a core card explains it
+- `type::<fact|concept|formula>` on core cards
+
+The build fails and lists every problem if a core card is missing a field, has a duplicate id, or names a pool question that doesn't exist.

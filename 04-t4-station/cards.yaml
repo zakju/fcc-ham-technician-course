@@ -1,0 +1,53 @@
+# Core cards for T4 Station setup and controls (2 exam questions). Schema: build/README.md
+notes:
+  - id: t4-battery-runtime
+    type: formula
+    prompt: "How long will a battery run your radio?"
+    formula: "hours ≈ battery amp-hours ÷ average current draw (A)"
+    example: "A 20 Ah battery and a radio that averages 2 A → about 10 hours."
+    source: "Pool T4A09"
+    pool: [T4A09]
+    tags: [life]
+
+  - id: t4-mobile-power
+    type: concept
+    prompt: "How do you power a 50-watt mobile radio?"
+    answer: "About 13.8 V at 12 A, with short, heavy-gauge wires to keep voltage drop low. Connect the negative lead at the battery's chassis ground."
+    source: "Pool T4A01, T4A03, T4A11"
+    pool: [T4A01, T4A03, T4A11]
+
+  - id: t4-digital-interface
+    type: concept
+    prompt: "What connects a radio to a computer for FT8 and other digital modes?"
+    answer: "Receive audio (radio speaker → computer line in), transmit audio (computer → radio), and transmitter keying (PTT)."
+    extra: "A hotspot connects nearby digital radios to a digital voice or data network."
+    source: "Pool T4A04, T4A06, T4A07, T4A10"
+    pool: [T4A04, T4A06, T4A07, T4A10]
+
+  - id: t4-squelch
+    type: concept
+    prompt: "What does squelch do, and how do you hear a very weak FM signal?"
+    answer: "It mutes the audio when no signal is present. To hear a weak signal, open the squelch so the audio is on all the time."
+    source: "Pool T2B13, T4B03"
+    pool: [T2B13, T4B03]
+
+  - id: t4-ssb-controls
+    type: concept
+    prompt: "On SSB, a voice sounds too high or too low. And which filter width do you pick?"
+    answer: "Use RIT (the clarifier) to fix the pitch. Pick a filter matching the mode, 2400 Hz for SSB, to cut noise and interference."
+    source: "Pool T4B06, T4B08, T4B10"
+    pool: [T4B06, T4B08, T4B10]
+
+  - id: t4-mic-gain
+    type: concept
+    prompt: "Your audio is reported distorted. What's the usual fix?"
+    answer: "Too much mic gain distorts SSB. On FM, talking too loudly over-deviates and drops out on peaks: back off from the mic. A ferrite choke on the mic cable cures RF feedback."
+    source: "Pool T4B01, T2B05, T7B01, T7B10, T7B11"
+    pool: [T4B01, T2B05, T7B01, T7B10, T7B11]
+
+  - id: t4-meters
+    type: concept
+    prompt: "Where does an RF power or SWR meter go, and what should it be rated for?"
+    answer: "In the feed line between the transmitter and the antenna, rated for the frequency and power you'll measure."
+    source: "Pool T4A02, T4A05"
+    pool: [T4A02, T4A05]

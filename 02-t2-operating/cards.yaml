@@ -1,0 +1,76 @@
+# Core cards for T2 Operating procedures (3 exam questions). Schema: build/README.md
+notes:
+  - id: t2-repeater-offsets
+    type: fact
+    text: >-
+      Standard repeater offset: {{c1::±600 kHz}} on 2 m, {{c2::±5 MHz}} on 70 cm.
+    extra: "Offset = the difference between a repeater's transmit and receive frequencies. The reverse button lets you listen on the repeater's input."
+    source: "Band plan practice; pool T2A01, T2A03"
+    pool: [T2A01, T2A03, T2A07, T2B01]
+
+  - id: t2-simplex-calling
+    type: fact
+    text: "The national 2-meter FM simplex calling frequency is {{c1::146.520 MHz}}."
+    extra: "Simplex = transmit and receive on the same frequency. Use it when you're in range of each other, so you don't tie up a repeater."
+    source: "ARRL band plan; pool T2A02"
+    pool: [T2A02, T2A11, T2B09]
+
+  - id: t2-cant-access-repeater
+    type: concept
+    prompt: "You can hear a repeater but it won't respond to you. What do you check?"
+    answer: "The offset, and the access tone: the CTCSS tone or DCS code the repeater expects."
+    extra: "CTCSS = a sub-audible tone sent with your voice. DTMF = two simultaneous tones (keypad dialing), used for control and linking."
+    source: "Pool T2B04"
+    pool: [T2B04, T2B02, T2B06]
+
+  - id: t2-calling
+    type: concept
+    prompt: "How do you call a specific station, and how do you answer someone's CQ?"
+    answer: "Their call sign first, then yours, in both cases. To look for any contact on a repeater, give your call and say \"listening\". Off repeaters, call CQ a few times, then \"this is\" and your call."
+    source: "Pool T2A04–T2A09"
+    pool: [T2A04, T2A05, T2A06, T2A08, T2A09]
+
+  - id: t2-q-signals
+    type: concept
+    prompt: "What do QRM, QRN, QSY, QTH, QSB and QSL mean?"
+    answer: "QRM: interference from other stations. QRN: static. QSY: changing frequency. QTH: location. QSB: fading. QSL: received, acknowledged."
+    source: "Pool T2B10, T2B11"
+    pool: [T2B10, T2B11]
+
+  - id: t2-phonetics
+    type: concept
+    prompt: "Say the NATO phonetic alphabet."
+    answer: "Alfa Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliett Kilo Lima Mike November Oscar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey X-ray Yankee Zulu"
+    extra: "Use it for your call sign and for unusual words in messages. The FCC encourages it on phone."
+    source: "47 CFR 97.119(b)(2); pool T2C03, T1A03"
+    pool: [T2C03]
+    tags: [life]
+
+  - id: t2-emergency
+    type: concept
+    prompt: "Can you transmit outside your privileges in an emergency?"
+    answer: "Yes, but only when it involves the immediate safety of human life or protection of property. Otherwise FCC rules always apply, including under RACES or ARES."
+    source: "47 CFR 97.403, 97.103(a)"
+    pool: [T2C09, T2C01]
+
+  - id: t2-races-ares
+    type: concept
+    prompt: "What's the difference between RACES and ARES?"
+    answer: "RACES is a Part 97 service for civil defense communications; it requires certification by a civil defense agency. ARES is volunteers who register their skills and equipment for public service."
+    source: "47 CFR 97.407; pool T2C04, T2C06, T2C12"
+    pool: [T2C04, T2C06, T2C12, T1A10]
+
+  - id: t2-nets
+    type: concept
+    prompt: "How do you behave on a net, and what is traffic?"
+    answer: "Unless you have an emergency, transmit only when net control directs you. Net control calls the net to order and directs stations. Traffic = formal messages; the preamble holds the tracking information and the check is the word count."
+    source: "Pool T2C02, T2C05, T2C07, T2C10, T2C11"
+    pool: [T2C02, T2C05, T2C07, T2C10, T2C11]
+
+  - id: t2-dmr
+    type: concept
+    prompt: "How do you get on a DMR talkgroup?"
+    answer: "Program your radio (its code plug) with the talkgroup's ID. Each DMR repeater also has a color code, which works like an access code."
+    extra: "Talkgroup = an ID that keeps one group's traffic separate from others on the same system."
+    source: "Pool T2B07, T2B12, T2B14, T4B07, T4B09"
+    pool: [T2B07, T2B12, T2B14, T4B07, T4B09]

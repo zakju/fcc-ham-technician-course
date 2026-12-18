@@ -1,0 +1,92 @@
+# Core cards for T1 FCC rules (6 exam questions). Schema: build/README.md
+notes:
+  - id: t1-tech-privileges
+    type: fact
+    text: >-
+      Technicians get all amateur privileges {{c1::above 50 MHz}}. On HF they get
+      {{c2::10-meter phone from 28.300 to 28.500 MHz}}, plus CW/data on parts of 80, 40, 15 and 10 meters.
+    extra: "Digital modes like FT8 are allowed on 10 m, 6 m and 2 m. HF phone for Technicians is 10 m only."
+    source: "47 CFR 97.301(e), 97.305"
+    pool: [T1B01, T1B05, T1B06, T1B10]
+
+  - id: t1-power-limits
+    type: fact
+    text: >-
+      Technician maximum power is {{c1::200 W PEP}} in their HF segments and
+      {{c2::1500 W PEP}} above 30 MHz.
+    extra: "Always use the minimum power needed (97.313(a)), whatever the limit."
+    source: "47 CFR 97.313"
+    pool: [T1B11, T1B12]
+
+  - id: t1-bands
+    type: fact
+    text: >-
+      Band edges: 6 m = {{c1::50–54 MHz}}, 2 m = {{c2::144–148 MHz}}, 1.25 m = 222–225 MHz,
+      70 cm = {{c3::420–450 MHz}}.
+    extra: "So 146.52 MHz is 2 m and 52.525 MHz is 6 m. CW-only: 50.0–50.1 and 144.0–144.1 MHz."
+    source: "47 CFR 97.301(a), 97.305"
+    pool: [T1B03, T1B04, T1B07]
+
+  - id: t1-band-edge
+    type: concept
+    prompt: "Why shouldn't you transmit exactly at a band edge?"
+    answer: "Your sidebands spread above and below the dial frequency, and the display can be off or drift. Any of those puts part of your signal outside the band."
+    source: "47 CFR 97.101(a), 97.301"
+    pool: [T1B09]
+
+  - id: t1-station-id
+    type: fact
+    text: >-
+      Identify with your call sign at least every {{c1::10 minutes}} during a contact and
+      {{c2::at the end}}. On phone, identify in {{c3::English}}.
+    extra: "CW ID is also fine. Test transmissions need ID too. Tactical calls (\"Race HQ\") don't replace your call sign."
+    source: "47 CFR 97.119"
+    pool: [T1F02, T1F03, T1F04, T1F05, T1D12, T1A03]
+
+  - id: t1-license-term
+    type: fact
+    text: >-
+      A license lasts {{c1::10 years}}. You can renew up to {{c2::90 days}} early. After it expires there is a
+      {{c3::2-year}} grace period to renew, but you {{c4::may not transmit}} until it's renewed.
+    source: "47 CFR 97.21, 97.25"
+    pool: [T1C07, T1C08, T1C09, T1C11]
+
+  - id: t1-when-licensed
+    type: concept
+    prompt: "You passed the exam. When can you go on the air?"
+    answer: "As soon as your license grant appears in the FCC ULS database. The FCC emails a link to the grant; no paper license is mailed."
+    extra: "Keep your email address current: if the FCC can't reach you, it can revoke or suspend the license."
+    source: "47 CFR 97.5(a), 97.7, 97.23"
+    pool: [T1C10, T1A04, T1A05, T1C04]
+
+  - id: t1-control-operator
+    type: concept
+    prompt: "Who is the control operator, and whose privileges apply when a friend uses your station?"
+    answer: "A licensee you designate to be responsible for the transmissions. A station always needs one. The control operator's license class sets the frequency privileges, and both the control operator and the station licensee are responsible."
+    source: "47 CFR 97.7, 97.103, 97.3(a)(13)"
+    pool: [T1E01, T1E03, T1E04, T1E07, T1E11, T1E06]
+
+  - id: t1-prohibited
+    type: concept
+    prompt: "What kinds of transmissions are prohibited on amateur radio?"
+    answer: "Broadcasting to the public, music, obscene or indecent language, messages encoded to hide their meaning, willful interference, and communications for pay or business."
+    extra: "Exceptions: encoded control commands to space stations or model craft; music only when retransmitting manned spacecraft; pay only for classroom teaching; equipment for sale only for ham gear, not regularly."
+    source: "47 CFR 97.113, 97.101(d)"
+    pool: [T1D02, T1D03, T1D04, T1D06, T1D08, T1D10, T1A11, T1D05]
+
+  - id: t1-third-party
+    type: concept
+    prompt: "Can an unlicensed friend talk over your radio to a foreign station?"
+    answer: "Only if the foreign station's country has a third-party agreement with the U.S. You stay the control operator."
+    extra: "Third-party communication = a message sent by a control operator on behalf of another person."
+    source: "47 CFR 97.115, 97.3(a)(47)"
+    pool: [T1F07, T1F08]
+
+  - id: t1-repeater
+    type: fact
+    text: >-
+      A repeater {{c1::simultaneously retransmits}} another station on a different channel. If it retransmits
+      something illegal, the {{c2::originating station's control operator}} is accountable.
+    extra: "Repeaters run under automatic control. A Volunteer Frequency Coordinator recommends repeater channels."
+    source: "47 CFR 97.3(a)(40), 97.205(g)"
+    pool: [T1F09, T1F10, T1E08, T1A08]

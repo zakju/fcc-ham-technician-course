@@ -1,0 +1,66 @@
+# Core cards for T5 Electrical principles (4 exam questions). Schema: build/README.md
+notes:
+  - id: t5-ohms-law
+    type: formula
+    prompt: "State Ohm's law three ways."
+    formula: "E = I × R  ·  I = E ÷ R  ·  R = E ÷ I"
+    example: "12 V across 8 Ω → I = 12 ÷ 8 = 1.5 A."
+    extra: "E = voltage (volts), I = current (amperes), R = resistance (ohms). Cover the one you want in the E/(I·R) triangle."
+    source: "Pool T5D01–T5D12"
+    pool: [T5D01, T5D02, T5D03, T5D04, T5D05, T5D06, T5D07, T5D08, T5D09, T5D10, T5D11, T5D12]
+    tags: [life]
+
+  - id: t5-power
+    type: formula
+    prompt: "How do you calculate electrical power?"
+    formula: "P = E × I  (watts = volts × amps)"
+    example: "13.8 V × 10 A = 138 W. Current for 120 W at 12 V: 120 ÷ 12 = 10 A."
+    extra: "Power is the rate at which energy is used, measured in watts."
+    source: "Pool T5C08–T5C11, T5A10"
+    pool: [T5C08, T5C09, T5C10, T5C11, T5A10, T5A02]
+    tags: [life]
+
+  - id: t5-decibels
+    type: fact
+    text: >-
+      Power ×2 = {{c1::+3 dB}}. Power ×4 = {{c2::+6 dB}}. Power ×10 = {{c3::+10 dB}}. Halving power = −3 dB.
+    extra: "12 W → 3 W is a quarter, so −6 dB."
+    source: "Pool T5B09–T5B11"
+    pool: [T5B09, T5B10, T5B11]
+
+  - id: t5-prefixes
+    type: fact
+    text: >-
+      pico = {{c1::10⁻¹²}}, micro = {{c2::10⁻⁶}}, milli = {{c3::10⁻³}}, kilo = 10³, mega = 10⁶, giga = 10⁹.
+    extra: "1.5 A = 1500 mA; 3.525 MHz = 3525 kHz; 1,000,000 pF = 1 µF; 2425 MHz = 2.425 GHz. Write kHz and MHz with exactly that capitalization."
+    source: "Pool T5B01–T5B08, T5B12, T5B13, T5C06, T5C07"
+    pool: [T5B01, T5B02, T5B03, T5B04, T5B05, T5B06, T5B07, T5B08, T5B12, T5B13, T5C06, T5C07]
+
+  - id: t5-units
+    type: concept
+    prompt: "Units of current, voltage, resistance/impedance, power, capacitance, inductance and frequency?"
+    answer: "Ampere, volt, ohm, watt, farad, henry, hertz."
+    source: "Pool T5A01, T5A06, T5C02, T5C04, T5C05"
+    pool: [T5A01, T5A06, T5C02, T5C04, T5C05]
+
+  - id: t5-current-voltage
+    type: concept
+    prompt: "What makes current flow, and what's the difference between AC and DC?"
+    answer: "A voltage difference pushes electrons; that flow is current. DC flows one way; AC alternates between positive and negative directions, and the cycles per second are its frequency."
+    extra: "Metals conduct because they have many free electrons; glass is a good insulator. Resistance opposes every kind of current: DC, AC and RF."
+    source: "Pool T5A03–T5A05, T5A07–T5A09, T5A11"
+    pool: [T5A03, T5A04, T5A05, T5A07, T5A08, T5A09, T5A11]
+
+  - id: t5-series-parallel
+    type: concept
+    prompt: "In a series circuit what's the same everywhere? In a parallel circuit?"
+    answer: "Series: the current. Parallel: the voltage."
+    source: "Pool T5D13, T5D14"
+    pool: [T5D13, T5D14]
+
+  - id: t5-capacitance-inductance
+    type: concept
+    prompt: "Where do capacitors and inductors store energy? What's impedance?"
+    answer: "Capacitance stores energy in an electric field; inductance in a magnetic field. Impedance is the opposition to AC current, measured in ohms."
+    source: "Pool T5C01, T5C03, T5C12, T6A04, T6A06"
+    pool: [T5C01, T5C03, T5C12, T6A04, T6A06]

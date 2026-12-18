@@ -1,0 +1,63 @@
+# Core cards for T7 Practical circuits (4 exam questions). Schema: build/README.md
+notes:
+  - id: t7-sensitivity-selectivity
+    type: concept
+    prompt: "What's the difference between a receiver's sensitivity and its selectivity?"
+    answer: "Sensitivity: detecting weak signals. Selectivity: separating signals that are close together."
+    source: "Pool T7A01, T7A04"
+    pool: [T7A01, T7A04]
+
+  - id: t7-building-blocks
+    type: concept
+    prompt: "What do a mixer, an oscillator, a VFO, a transverter and modulation do?"
+    answer: "Mixer: converts a signal to another frequency. Oscillator: generates a signal at one frequency. VFO: sets the receive and transmit frequency. Transverter: moves a transceiver to another band. Modulation: combines speech with the RF carrier."
+    extra: "Transceiver = receiver + transmitter. PTT switches to transmit when grounded. An RF power amplifier raises output power."
+    source: "Pool T7A02, T7A03, T7A05–T7A08, T7A10, T7A11"
+    pool: [T7A02, T7A03, T7A05, T7A06, T7A07, T7A08, T7A10, T7A11, T7A09]
+
+  - id: t7-swr
+    type: concept
+    prompt: "What is SWR, what's a perfect reading, and what happens when it's high?"
+    answer: "How well the antenna system matches the feed line. 1:1 is perfect; 4:1 means a mismatch. Solid-state radios reduce power at high SWR to protect their output transistors."
+    extra: "Measure with a directional wattmeter or SWR meter; an antenna analyzer shows whether the antenna is resonant. Power lost in feed line becomes heat."
+    source: "Pool T7C02, T7C04–T7C08, T7B04, T9B12"
+    pool: [T7C02, T7C04, T7C05, T7C06, T7C07, T7C08, T7B04, T9B12]
+
+  - id: t7-dummy-load
+    type: concept
+    prompt: "What is a dummy load for, and what's inside?"
+    answer: "Testing a transmitter without radiating. It's a 50-ohm non-inductive resistor on a heat sink."
+    source: "Pool T7C01, T7C03"
+    pool: [T7C01, T7C03]
+
+  - id: t7-multimeter
+    type: concept
+    prompt: "How do you hook up a multimeter to measure voltage, current and resistance?"
+    answer: "Voltage: in parallel. Current: in series. Resistance: with the circuit unpowered. Measuring voltage on the resistance setting can damage the meter."
+    extra: "An ohmmeter works by sending a small current and measuring the voltage. Across a big discharged capacitor its reading rises over time as the cap charges. Measuring high voltage: use a meter and leads rated for it."
+    source: "Pool T7D01–T7D07, T7D10, T7D11, T0A12"
+    pool: [T7D01, T7D02, T7D03, T7D04, T7D05, T7D06, T7D07, T7D10, T7D11, T0A12]
+    tags: [life]
+
+  - id: t7-interference
+    type: concept
+    prompt: "A neighbor says you're interfering with their TV or radio. What do you do?"
+    answer: "First make sure your station works properly and doesn't interfere with your own TV or radio on the same channel. Often the cure is a filter at the affected receiver, because it can't reject your strong signal. For cable TV, check its coax connectors first."
+    extra: "If their device interferes with you, work with them to find it. Interference causes: fundamental overload, harmonics, spurious emissions. A band-reject filter keeps a nearby FM broadcast station out of your 2 m radio."
+    source: "Pool T7B02, T7B03, T7B05–T7B09"
+    pool: [T7B02, T7B03, T7B05, T7B06, T7B07, T7B08, T7B09]
+
+  - id: t7-coax-care
+    type: concept
+    prompt: "What kills coax, and what's foam dielectric good for?"
+    answer: "Moisture. A UV-resistant jacket keeps sunlight from cracking it and letting water in. Foam dielectric has less loss per foot than solid."
+    source: "Pool T7C09–T7C11"
+    pool: [T7C09, T7C10, T7C11]
+
+  - id: t7-soldering
+    type: concept
+    prompt: "What solder do you use for electronics, and what does a bad joint look like?"
+    answer: "Rosin-core, never acid-core. A cold joint looks rough or lumpy instead of smooth and shiny."
+    source: "Pool T7D08, T7D09"
+    pool: [T7D08, T7D09]
+    tags: [life]

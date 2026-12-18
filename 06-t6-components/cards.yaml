@@ -1,0 +1,53 @@
+# Core cards for T6 Components (4 exam questions). Schema: build/README.md
+# The schematic-symbol questions (T6C02–T6C11) need figures T-1 to T-3: learn them on the pool cards.
+notes:
+  - id: t6-diode
+    type: concept
+    prompt: "What does a diode do, and how is it marked?"
+    answer: "It lets current flow in only one direction. Its electrodes are the anode and cathode, and a stripe marks the cathode. An LED glows when forward current flows."
+    extra: "Forward voltage drop differs between diode types (lower in Schottky than silicon). A rectifier uses diodes to turn AC into DC."
+    source: "Pool T6B01, T6B02, T6B06, T6B07, T6B09, T6D01"
+    pool: [T6B01, T6B02, T6B06, T6B07, T6B09, T6D01]
+    tags: [life]
+
+  - id: t6-transistor
+    type: concept
+    prompt: "What can a transistor do, and what are its leads called?"
+    answer: "Amplify (provide power gain) or act as an electronic switch. Bipolar junction transistor: emitter, base, collector. Field-effect transistor (FET): gate, drain, source."
+    extra: "A transistor can be three layers of semiconductor. Gain can mean voltage, current or power out relative to in."
+    source: "Pool T6B03–T6B05, T6B08, T6B10–T6B12"
+    pool: [T6B03, T6B04, T6B05, T6B08, T6B10, T6B11, T6B12]
+
+  - id: t6-component-roles
+    type: concept
+    prompt: "What do a resistor, potentiometer, capacitor, inductor, transformer, regulator and relay do?"
+    answer: "Resistor: opposes current. Potentiometer: variable resistor (volume knob). Capacitor: conductive plates separated by an insulator, stores energy in an electric field. Inductor: coil, stores energy in a magnetic field. Transformer: changes AC voltage. Regulator: holds a power supply's voltage. Relay: an electrically controlled switch."
+    source: "Pool T6A01–T6A03, T6A05, T6A07, T6D02, T6D05, T6D06"
+    pool: [T6A01, T6A02, T6A03, T6A05, T6A07, T6D02, T6D05, T6D06]
+
+  - id: t6-resonant
+    type: fact
+    text: "A resonant (tuned) circuit is an {{c1::inductor and a capacitor}} in series or parallel."
+    source: "Pool T6D08, T6D11"
+    pool: [T6D08, T6D11]
+
+  - id: t6-batteries
+    type: concept
+    prompt: "Which battery chemistries are rechargeable?"
+    answer: "NiMH, NiCd, lithium-ion and lead-acid. Carbon-zinc is not."
+    source: "Pool T6A10, T6A11"
+    pool: [T6A10, T6A11]
+
+  - id: t6-switches
+    type: fact
+    text: "An SPDT switch connects {{c1::one circuit to either of two others}}. SPST simply opens or closes one circuit."
+    source: "Pool T6A08, T6A09"
+    pool: [T6A08]
+
+  - id: t6-misc
+    type: concept
+    prompt: "What are a schematic, an integrated circuit and shielded wire?"
+    answer: "Schematic: a diagram with standard symbols that shows connections, not lengths or looks. Integrated circuit: many semiconductors and parts in one package. Shielded wire: keeps unwanted signals from coupling into or out of the wire."
+    extra: "LEDs are the usual visual indicator; a meter shows a quantity as a number."
+    source: "Pool T6C01, T6C12, T6D03, T6D04, T6D07, T6D09"
+    pool: [T6C01, T6C12, T6D03, T6D04, T6D07, T6D09]

@@ -1,0 +1,61 @@
+# Core cards for T8 Signals and emissions (4 exam questions). Schema: build/README.md
+notes:
+  - id: t8-bandwidths
+    type: fact
+    text: >-
+      Approximate bandwidths: CW {{c1::150 Hz}}, SSB voice {{c2::3 kHz}}, FM voice {{c3::10–15 kHz}},
+      fast-scan TV {{c4::6 MHz}}.
+    extra: "CW is the narrowest signal. Pick a receive filter to match."
+    source: "Pool T8A05, T8A08–T8A11"
+    pool: [T8A05, T8A08, T8A09, T8A10, T8A11]
+
+  - id: t8-ssb-vs-fm
+    type: concept
+    prompt: "When do you use SSB and when FM, and which sideband?"
+    answer: "FM (or PM) for repeaters and VHF packet; it captures only one signal at a time. SSB, a form of AM, for long-distance weak-signal work: it's narrower. Use upper sideband on 10 m, VHF and UHF."
+    source: "Pool T8A01–T8A04, T8A06, T8A07, T8A12"
+    pool: [T8A01, T8A02, T8A03, T8A04, T8A06, T8A07, T8A12]
+
+  - id: t8-satellites
+    type: concept
+    prompt: "Key facts for working amateur satellites?"
+    answer: "LEO = low Earth orbit, about 100 minutes per orbit. Doppler shift changes the frequency as it passes. U/V mode = uplink 70 cm, downlink 2 m. Use just enough power that your downlink is about as strong as the beacon; too much blocks others. Spin fading comes from the satellite rotating."
+    extra: "The beacon sends telemetry (health and status), which anyone may receive. Tracking programs take Keplerian elements and show passes, position and Doppler. Satellites use SSB, FM and CW/data; any amateur allowed on the uplink frequency can operate."
+    source: "Pool T8B01–T8B12, T1E02"
+    pool: [T8B01, T8B02, T8B03, T8B04, T8B05, T8B06, T8B07, T8B08, T8B09, T8B10, T8B11, T8B12, T1E02, T1B02]
+
+  - id: t8-digital-modes
+    type: concept
+    prompt: "What are FT8, APRS, DMR and an amateur mesh network?"
+    answer: "FT8: a digital mode that works at very low signal-to-noise (from the WSJT-X suite, which also does EME and meteor scatter). APRS: position, weather and text data on a map. DMR: two digital voice signals time-shared on one 12.5 kHz channel. Mesh: a data network built from Wi-Fi gear with modified firmware."
+    source: "Pool T8D01–T8D03, T8D05, T8D07, T8D10, T8D12"
+    pool: [T8D01, T8D02, T8D03, T8D05, T8D07, T8D10, T8D12]
+
+  - id: t8-error-control
+    type: concept
+    prompt: "How does packet radio deal with errors?"
+    answer: "Each packet has a header with the destination call sign and a checksum. With ARQ the receiver detects errors and asks for a retransmission."
+    source: "Pool T8D08, T8D11"
+    pool: [T8D08, T8D11]
+
+  - id: t8-internet-linking
+    type: concept
+    prompt: "What are EchoLink, IRLP and a gateway?"
+    answer: "EchoLink lets you reach repeaters from a computer or phone, without a radio; you register your call sign and prove your license first. IRLP links repeaters over the internet; you reach a node with DTMF tones. A gateway connects amateur stations to the internet."
+    extra: "VoIP = voice delivered over the internet digitally."
+    source: "Pool T8C06–T8C11"
+    pool: [T8C06, T8C07, T8C08, T8C09, T8C10, T8C11]
+
+  - id: t8-activities
+    type: concept
+    prompt: "What are a grid locator, contesting and fox hunting?"
+    answer: "Grid locator: a letter-number code for a location (like FN31). Contesting: making as many contacts as possible in a set time, sending only the minimum exchange. Fox hunt: finding a hidden transmitter with a directional antenna, the same direction finding used to locate jammers."
+    source: "Pool T8C01–T8C05"
+    pool: [T8C01, T8C02, T8C03, T8C04, T8C05]
+
+  - id: t8-abbreviations
+    type: concept
+    prompt: "What do CW, PSK and NTSC mean?"
+    answer: "CW: Morse code. PSK: phase shift keying. NTSC: the analog fast-scan color TV standard."
+    source: "Pool T8D04, T8D06, T8D09"
+    pool: [T8D04, T8D06, T8D09]
