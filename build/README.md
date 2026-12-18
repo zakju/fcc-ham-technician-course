@@ -1,6 +1,6 @@
 # Build
 
-Generates `dist/ham-technician.apkg` from the pool and every subelement folder.
+Generates `dist/ham-technician.apkg` from the pool and the card files in `cards/`.
 
 ```sh
 pip install -r build/requirements.txt
@@ -23,7 +23,7 @@ Ham Technician
 
 One section per pool group. Section names are in `SECTIONS` in `build_deck.py`. A core card goes in the section holding most of the pool questions it lists, ahead of that section's questions.
 
-## Core card schema (`NN-*/cards.yaml`)
+## Core card schema (`cards/NN-*.yaml`, under `notes:`)
 
 | Key | Required | Notes |
 |---|---|---|
@@ -40,12 +40,13 @@ One section per pool group. Section names are in `SECTIONS` in `build_deck.py`. 
 | `concept` | `prompt`, `answer` | Ask *why* / *what do you do*, not a bare definition |
 | `formula` | `prompt`, `formula`, `example` (optional) | The formula plus one worked example |
 
-## Explanations (`NN-*/explanations.yaml`, optional)
+## Explanations (optional, under `explanations:` in the same file)
 
 A one-line "why" shown on the back of a pool card, keyed by question id:
 
 ```yaml
-T1C05: "Group D calls are 2×3 starting with K or W, like KF1XXX."
+explanations:
+  T1C05: "Group D calls are 2×3 starting with K or W, like KF1XXX."
 ```
 
 ## Tags added automatically

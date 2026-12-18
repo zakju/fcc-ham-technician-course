@@ -6,7 +6,7 @@ Practice exams stay outside Anki: they check readiness. Ready = three in a row a
 
 1. Add a row to the score log.
 2. For each miss, add a row to the miss log.
-3. If the same topic keeps coming up, add a one-line explanation to that pool question in its folder's `explanations.yaml`, or a core card if it's a concept worth keeping.
+3. If the same topic keeps coming up, add a one-line explanation to that pool question under `explanations:` in its card file in [cards/](../cards/), or a core card if it's a concept worth keeping.
 
 ## Score log
 

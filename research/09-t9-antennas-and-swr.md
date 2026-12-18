@@ -1,8 +1,8 @@
 # Antennas, feed lines and SWR
 
-**Read before:** sections T9A, T9B and T7C. **Cards:** [09-t9-antennas/cards.yaml](../09-t9-antennas/cards.yaml) (all), [07-t7-circuits/cards.yaml](../07-t7-circuits/cards.yaml) (`t7-swr`, `t7-dummy-load`, `t7-coax-care`), [03-t3-propagation/cards.yaml](../03-t3-propagation/cards.yaml) (`t3-polarization`).
+**Read before:** sections T9A, T9B and T7C. **Cards:** [cards/09-t9-antennas.yaml](../cards/09-t9-antennas.yaml) (all), [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml) (`t7-swr`, `t7-dummy-load`, `t7-coax-care`), [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml) (`t3-polarization`).
 
-Prerequisite: [frequency and wavelength](02-frequency-and-wavelength.md).
+Prerequisite: [frequency and wavelength](03-t3-waves-and-propagation.md).
 
 ## The chain
 

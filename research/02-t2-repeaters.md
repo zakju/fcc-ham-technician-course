@@ -1,6 +1,6 @@
 # Repeaters and getting on the air
 
-**Read before:** sections T2A and T2B. **Cards:** [02-t2-operating/cards.yaml](../02-t2-operating/cards.yaml) (`t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr`, `t2-q-signals`), [01-t1-rules/cards.yaml](../01-t1-rules/cards.yaml) (`t1-repeater`, `t1-station-id`), [04-t4-station/cards.yaml](../04-t4-station/cards.yaml) (`t4-squelch`).
+**Read before:** sections T2A and T2B. **Cards:** [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml) (`t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr`, `t2-q-signals`), [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml) (`t1-repeater`, `t1-station-id`), [cards/04-t4-station.yaml](../cards/04-t4-station.yaml) (`t4-squelch`).
 
 ## Why repeaters exist
 

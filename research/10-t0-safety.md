@@ -1,8 +1,8 @@
 # Safety: electricity, towers and RF
 
-**Read before:** sections T0A, T0B and T0C. **Cards:** [10-t0-safety/cards.yaml](../10-t0-safety/cards.yaml) (all).
+**Read before:** sections T0A, T0B and T0C. **Cards:** [cards/10-t0-safety.yaml](../cards/10-t0-safety.yaml) (all).
 
-Prerequisite: [Ohm's law and power](01-ohms-law-and-power.md). This lesson is the one most worth remembering after the exam.
+Prerequisite: [Ohm's law and power](05-t5-ohms-law-and-power.md). This lesson is the one most worth remembering after the exam.
 
 ## Electricity
 

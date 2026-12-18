@@ -1,6 +1,6 @@
 # Ohm's law and power
 
-**Read before:** sections T5A–T5D, then T6 and T7D. **Cards:** [05-t5-electrical/cards.yaml](../05-t5-electrical/cards.yaml) (`t5-ohms-law`, `t5-power`, `t5-current-voltage`, `t5-series-parallel`, `t5-units`, `t5-prefixes`, `t5-decibels`), [04-t4-station/cards.yaml](../04-t4-station/cards.yaml) (`t4-battery-runtime`), [07-t7-circuits/cards.yaml](../07-t7-circuits/cards.yaml) (`t7-multimeter`).
+**Read before:** sections T5A–T5D, then T6 and T7D. **Cards:** [cards/05-t5-electrical.yaml](../cards/05-t5-electrical.yaml) (`t5-ohms-law`, `t5-power`, `t5-current-voltage`, `t5-series-parallel`, `t5-units`, `t5-prefixes`, `t5-decibels`), [cards/04-t4-station.yaml](../cards/04-t4-station.yaml) (`t4-battery-runtime`), [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml) (`t7-multimeter`).
 
 ## The water picture
 

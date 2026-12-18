@@ -4,7 +4,7 @@
 The deck is split into 35 small sections, one per pool group (T1A, T1B, ... T0C),
 each holding about 11-16 cards:
 
-  Core cards   hand-written (NN-*/cards.yaml): the concepts worth keeping for life. Each
+  Core cards   hand-written (cards/NN-*.yaml): the concepts worth keeping for life. Each
                lists the pool questions it explains and is placed in the section where
                most of them are, ahead of that section's questions
   Pool cards   one per official pool question, generated from pool/technician-2026-2030.txt,
@@ -34,7 +34,7 @@ from pool import SUB_ORDER, parse  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FIGURES = ROOT / "pool" / "figures"
 
-# Folder per subelement, in exam order. The folder name is also the Anki subdeck name.
+# Card file per subelement (cards/<name>.yaml), in exam order. The name is also the Anki subdeck name.
 AREAS = {
     "T1": ("01-t1-rules", "T1 FCC rules"),
     "T2": ("02-t2-operating", "T2 Operating procedures"),
@@ -251,9 +251,9 @@ def build(out: Path, report: bool) -> int:
         area_tag = f"area::{folder}"
 
         # Core cards
-        data = load_yaml(ROOT / folder / "cards.yaml")
+        data = load_yaml(ROOT / "cards" / f"{folder}.yaml")
         for c in data.get("notes") or []:
-            where = f"{folder}/cards.yaml id={c.get('id')!r}"
+            where = f"cards/{folder}.yaml id={c.get('id')!r}"
             ctype = c.get("type")
             if ctype not in CORE_FIELDS:
                 errors.append(f"{where}: unknown type {ctype!r}")
@@ -296,10 +296,10 @@ def build(out: Path, report: bool) -> int:
                 counts["core"] += 1
 
         # Pool cards
-        explain = load_yaml(ROOT / folder / "explanations.yaml")
+        explain = data.get("explanations") or {}
         for qid in explain:
             if qid not in questions:
-                errors.append(f"{folder}/explanations.yaml: unknown pool id {qid}")
+                errors.append(f"cards/{folder}.yaml explanations: unknown pool id {qid}")
         for q in sorted((q for q in questions.values() if q.subelement == sid), key=lambda q: q.id):
             order = scrambled(q)
             items = [(l, html.escape(q.options[l])) for l in order]
