@@ -25,10 +25,11 @@ The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks
    - FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
    - New card order: *deck order*, so sections come in order and each shows its Core cards before its questions.
 2. **Sections:** the deck has 35 sections, one per pool topic (T1A, T1B, … T0C), with about 11–20 cards each; one exam question comes from each. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
-3. **Order:** follow the section order, or start with T5 Electrical: Ohm's law and units make T6, T7 and T9 much easier.
-4. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
-5. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation in that folder's `explanations.yaml`. Don't add cards for the 44 pure-trivia questions; just learn the pool card.
-6. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. Log scores in [practice-log/](../practice-log/).
+3. **Lessons first:** before a section that has a [lesson](../research/README.md), read it once (5–10 minutes). Anki is for remembering, not first understanding.
+4. **Order:** follow the section order, or start with T5 Electrical: Ohm's law and units make T6, T7 and T9 much easier.
+5. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
+6. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation in that folder's `explanations.yaml`. Don't add cards for the 44 pure-trivia questions; just learn the pool card.
+7. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. Log scores in [practice-log/](../practice-log/).
 
 ## Ready criteria
 
