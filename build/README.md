@@ -14,11 +14,14 @@ Import the `.apkg` into Anki. Re-importing updates existing notes (matched by `i
 ```
 Ham Technician
   01-t1-rules
-    1 Core      hand-written cards from 01-t1-rules/cards.yaml
-    2 Pool      the official T1 questions
+    T1A Purpose, license grant and key terms
+    T1B Frequencies, bands and power
+    …
   02-t2-operating
   …
 ```
+
+One section per pool group. Section names are in `SECTIONS` in `build_deck.py`. A core card goes in the section holding most of the pool questions it lists, ahead of that section's questions.
 
 ## Core card schema (`NN-*/cards.yaml`)
 

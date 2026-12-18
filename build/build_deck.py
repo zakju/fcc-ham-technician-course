@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Build the Ham Technician Anki deck.
 
-Two kinds of notes go into the deck, per subelement:
+The deck is split into 35 small sections, one per pool group (T1A, T1B, ... T0C),
+each holding about 11-16 cards:
 
-  1 Core   hand-written cards (NN-*/cards.yaml): the concepts worth keeping for life,
-           each listing the pool questions it explains
-  2 Pool   one card per official pool question, generated from pool/technician-2026-2030.txt,
-           with the answer options in a fixed scrambled order so you learn the answer,
-           not the letter
+  Core cards   hand-written (NN-*/cards.yaml): the concepts worth keeping for life. Each
+               lists the pool questions it explains and is placed in the section where
+               most of them are, ahead of that section's questions
+  Pool cards   one per official pool question, generated from pool/technician-2026-2030.txt,
+               with the answer options in a fixed scrambled order so the answer is learned,
+               not the letter
 
 Usage:
     python build/build_deck.py             # -> dist/ham-technician.apkg
@@ -48,6 +50,45 @@ AREAS = {
 ROOT_DECK = "Ham Technician"
 DECK_ID_BASE = 1_826_200_000_000  # fixed forever; changing it creates new decks
 GUID_NS = "ham-tech-2026"
+
+# Short section names for the Anki subdecks, one per pool group.
+SECTIONS = {
+    "T1A": "Purpose, license grant and key terms",
+    "T1B": "Frequencies, bands and power",
+    "T1C": "License classes, call signs and renewal",
+    "T1D": "Allowed and prohibited transmissions",
+    "T1E": "Control operators and control types",
+    "T1F": "Station ID, repeaters and third parties",
+    "T2A": "Calling, frequencies and offsets",
+    "T2B": "Repeaters, tones, DMR and Q signals",
+    "T2C": "Emergencies, nets and traffic",
+    "T3A": "Fading, multipath and polarization",
+    "T3B": "Wavelength, frequency and the spectrum",
+    "T3C": "Propagation modes and the radio horizon",
+    "T4A": "Station setup and power",
+    "T4B": "Radio controls and digital radio setup",
+    "T5A": "Current, voltage, AC and DC",
+    "T5B": "Unit conversions and decibels",
+    "T5C": "Capacitance, inductance, impedance and power",
+    "T5D": "Ohm's law, series and parallel",
+    "T6A": "Resistors, capacitors, inductors, switches, batteries",
+    "T6B": "Diodes and transistors",
+    "T6C": "Schematic symbols",
+    "T6D": "What components do",
+    "T7A": "Receivers, transmitters and their parts",
+    "T7B": "Interference and audio problems",
+    "T7C": "SWR, feed lines and dummy loads",
+    "T7D": "Meters and soldering",
+    "T8A": "FM, SSB and bandwidth",
+    "T8B": "Satellites",
+    "T8C": "Direction finding, contests and internet linking",
+    "T8D": "Digital modes",
+    "T9A": "Antennas",
+    "T9B": "Feed lines, tuners and connectors",
+    "T0A": "Electrical safety and batteries",
+    "T0B": "Tower and antenna safety",
+    "T0C": "RF exposure",
+}
 
 CSS = """
 .card { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 20px;
@@ -175,6 +216,14 @@ def figure_html(fig, media, warnings):
     return f"<i>See figure {fig} in the pool's diagrams PDF (run build/fetch_figures.py to add it).</i>"
 
 
+def home_group(card, sid):
+    """The section a core card goes in: the group holding most of its pool questions."""
+    groups = [p[:3] for p in card.get("pool") or [] if p[:2] == sid]
+    if not groups:
+        return None
+    return max(dict.fromkeys(groups), key=groups.count)
+
+
 def load_yaml(path: Path):
     if not path.exists():
         return {}
@@ -189,9 +238,16 @@ def build(out: Path, report: bool) -> int:
 
     for n, sid in enumerate(SUB_ORDER):
         folder, title = AREAS[sid]
-        core_deck = genanki.Deck(deck_id(n * 10 + 1), f"{ROOT_DECK}::{folder}::1 Core")
-        pool_deck = genanki.Deck(deck_id(n * 10 + 2), f"{ROOT_DECK}::{folder}::2 Pool")
-        decks += [core_deck, pool_deck]
+        group_ids = list(subs[sid].groups)
+        missing = [g for g in group_ids if g not in SECTIONS]
+        if missing:
+            errors.append(f"SECTIONS has no name for {missing}")
+            continue
+        section = {}
+        for g in group_ids:
+            k = 100 + 4 * SUB_ORDER.index(sid) * 10 + group_ids.index(g)
+            section[g] = genanki.Deck(deck_id(k), f"{ROOT_DECK}::{folder}::{g} {SECTIONS[g]}")
+            decks.append(section[g])
         area_tag = f"area::{folder}"
 
         # Core cards
@@ -233,7 +289,8 @@ def build(out: Path, report: bool) -> int:
                 fields += [str(c.get("extra", "")).strip(), str(c["source"]).strip(),
                            ", ".join(pool_ids)]
                 tags = ["core", f"type::{ctype}", area_tag] + [tag(t) for t in c.get("tags", [])]
-                core_deck.add_note(genanki.Note(
+                home = home_group(c, sid) or group_ids[0]
+                section[home].add_note(genanki.Note(
                     model=MODELS[ctype], fields=fields, tags=tags,
                     guid=genanki.guid_for(GUID_NS, c["id"])))
                 counts["core"] += 1
@@ -253,7 +310,7 @@ def build(out: Path, report: bool) -> int:
             tags = ["pool", f"group::{q.group}", area_tag]
             if q.id in covered:
                 tags.append("has-core")
-            pool_deck.add_note(genanki.Note(
+            section[q.group].add_note(genanki.Note(
                 model=MODELS["pool"],
                 fields=[q.id, html.escape(q.text), figure_html(q.figure, media, fig_missing),
                         opts, answered, str(explain.get(q.id, "")).strip(), ref_html(q.refs)],

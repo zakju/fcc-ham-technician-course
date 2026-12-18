@@ -23,11 +23,12 @@ The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks
    - New cards/day: **40**. The whole deck is about 510 cards, so this introduces everything in about two weeks.
    - Maximum reviews/day: 9999 (never let reviews pile up).
    - FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
-   - New card order: *deck order*, so each subelement shows its Core cards before its Pool cards.
-2. **Order:** follow the folder order, or start with T5 Electrical: Ohm's law and units make T6, T7 and T9 much easier.
-3. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
-4. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation in that folder's `explanations.yaml`. Don't add cards for the 44 pure-trivia questions; just learn the pool card.
-5. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. Log scores in [practice-log/](../practice-log/).
+   - New card order: *deck order*, so sections come in order and each shows its Core cards before its questions.
+2. **Sections:** the deck has 35 sections, one per pool topic (T1A, T1B, … T0C), with about 11–20 cards each; one exam question comes from each. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
+3. **Order:** follow the section order, or start with T5 Electrical: Ohm's law and units make T6, T7 and T9 much easier.
+4. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
+5. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation in that folder's `explanations.yaml`. Don't add cards for the 44 pure-trivia questions; just learn the pool card.
+6. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. Log scores in [practice-log/](../practice-log/).
 
 ## Ready criteria
 

@@ -6,12 +6,12 @@ An Anki deck for the FCC Amateur Radio **Technician** exam (Element 2), built fr
 
 ## How it works
 
-Every exam question comes word for word from the public pool, so the deck has two layers per subelement:
+Every exam question comes word for word from the public pool, so the deck has two layers:
 
 - **Core:** hand-written cards for the concepts, rules and formulas worth keeping for life. Each lists the pool questions it explains.
 - **Pool:** every official question, with the answer options scrambled so the answer is learned, not the letter.
 
-Core comes first in each subelement, so its Pool cards go fast. After the exam, Pool is suspended and Core stays. [docs/methodology.md](docs/methodology.md) has the numbers, the study plan and the Anki settings.
+The deck is split into small sections, one per pool topic. In each section the Core cards come first, so its Pool cards go fast. After the exam, Pool is suspended and Core stays. [docs/methodology.md](docs/methodology.md) has the numbers, the study plan and the Anki settings.
 
 ## Layout
 
