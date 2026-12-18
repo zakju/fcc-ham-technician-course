@@ -34,18 +34,19 @@ from pool import SUB_ORDER, parse  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FIGURES = ROOT / "pool" / "figures"
 
-# Card file per subelement (cards/<name>.yaml), in exam order. The name is also the Anki subdeck name.
+# Card file per subelement (cards/<file>.yaml) and its Anki name, in exam order.
+# In Anki, subjects and sections are numbered 1, 2, 3 ... plus their names.
 AREAS = {
-    "T1": ("01-t1-rules", "T1 FCC rules"),
-    "T2": ("02-t2-operating", "T2 Operating procedures"),
-    "T3": ("03-t3-propagation", "T3 Propagation"),
-    "T4": ("04-t4-station", "T4 Station setup and controls"),
-    "T5": ("05-t5-electrical", "T5 Electrical principles"),
-    "T6": ("06-t6-components", "T6 Components"),
-    "T7": ("07-t7-circuits", "T7 Practical circuits"),
-    "T8": ("08-t8-signals", "T8 Signals and emissions"),
-    "T9": ("09-t9-antennas", "T9 Antennas and feed lines"),
-    "T0": ("10-t0-safety", "T0 Safety"),
+    "T1": ("01-t1-rules", "FCC rules"),
+    "T2": ("02-t2-operating", "Operating procedures"),
+    "T3": ("03-t3-propagation", "Radio waves and propagation"),
+    "T4": ("04-t4-station", "Station setup and controls"),
+    "T5": ("05-t5-electrical", "Electrical principles"),
+    "T6": ("06-t6-components", "Components"),
+    "T7": ("07-t7-circuits", "Practical circuits"),
+    "T8": ("08-t8-signals", "Signals and emissions"),
+    "T9": ("09-t9-antennas", "Antennas and feed lines"),
+    "T0": ("10-t0-safety", "Safety"),
 }
 ROOT_DECK = "Ham Technician"
 DECK_ID_BASE = 1_826_200_000_000  # fixed forever; changing it creates new decks
@@ -246,7 +247,9 @@ def build(out: Path, report: bool) -> int:
         section = {}
         for g in group_ids:
             k = 100 + 4 * SUB_ORDER.index(sid) * 10 + group_ids.index(g)
-            section[g] = genanki.Deck(deck_id(k), f"{ROOT_DECK}::{folder}::{g} {SECTIONS[g]}")
+            subject = f"{SUB_ORDER.index(sid) + 1} {title}"
+            name = f"{group_ids.index(g) + 1} {SECTIONS[g]}"
+            section[g] = genanki.Deck(deck_id(k), f"{ROOT_DECK}::{subject}::{name}")
             decks.append(section[g])
         area_tag = f"area::{folder}"
 

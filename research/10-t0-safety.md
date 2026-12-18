@@ -1,45 +1,66 @@
 # Safety: electricity, towers and RF
 
-**Read before:** sections T0A, T0B and T0C. **Cards:** [cards/10-t0-safety.yaml](../cards/10-t0-safety.yaml) (all).
+Read this before Anki subject 10 (Safety). Read [Ohm's law and power](05-t5-ohms-law-and-power.md) first. This is the lesson most worth remembering after the exam.
 
-Prerequisite: [Ohm's law and power](05-t5-ohms-law-and-power.md). This lesson is the one most worth remembering after the exam.
+**After this lesson you can:** avoid the common ways to get shocked, burned or start a fire; ground a station against lightning; put up an antenna safely; and judge RF exposure.
 
-## Electricity
+## 1. Electric shock
 
-- Current through the body heats tissue, disrupts cells' electrical signals and causes involuntary muscle contractions (you may not be able to let go). The heart is the main danger.
-- **Fuses** cut power on overload. They go **in series with the hot wire** (black in U.S. 120 V wiring). **Never** replace a fuse with a bigger one: the wiring then carries more current than it's rated for, and that starts fires.
-- Use **three-wire** cords and a common safety ground.
-- **Capacitors hold charge after power is off.** Power supplies can still shock you; discharge them before working inside.
-- Measure high voltage only with a meter and leads **rated** for it.
+Current flowing through the body can do three kinds of harm: it **heats tissue**, it **disrupts the body's own electrical signals** (the heart is the main danger), and it makes **muscles contract involuntarily**, so you may not be able to let go.
 
-## Batteries
+Basic protection:
 
-A battery without protection circuitry can deliver huge current. **Shorting its terminals** can cause burns, fire or an explosion. Charging or discharging it too fast can **overheat it or make it vent gas**. Lithium packs need their protection circuits.
+- Use **three-wire** cords and plugs, and connect all equipment to a common safety ground.
+- **Capacitors can stay charged after the power is off.** A switched-off power supply can still shock you, so discharge its capacitors before working inside.
+- Measure high voltages only with a meter and leads **rated** for that voltage.
 
-## Lightning and grounding
+## 2. Fuses
 
-- Put **lightning arresters** on a grounded panel where feed lines enter the building.
-- **Bond all ground rods** together with heavy wire or strap, so no voltage difference builds up between them.
-- Keep ground connections **short and direct, without sharp bends**: lightning's fast current doesn't follow sharp turns well.
-- **Local electrical codes** set the grounding requirements.
+A fuse is a deliberate weak link: it **cuts the power when too much current flows**.
 
-## Towers and antennas
+- It goes **in series with the hot wire only**. In U.S. 120 V wiring the hot wire is **black**.
+- **Never replace a fuse with a bigger one.** The fuse protects the wiring. A 20 A fuse in a 5 A circuit lets the wires overheat, which can start a fire.
 
-- **Never climb alone.** Training, an approved harness and tie-off at all times.
-- Climb a **crank-up tower** only when it's fully retracted or mechanically locked.
-- **Power lines kill.** Place antennas so that if one falls, no part can come within **10 feet** of a power line. Never attach an antenna to a utility pole.
+## 3. Batteries
 
-## RF exposure
+A battery without built-in protection can deliver a huge current. **Shorting its terminals**, even with a wrench or a coin, can cause burns, fire or an explosion. Charging or draining it too fast can make it **overheat or release gas**.
 
-Radio waves are **non-ionizing**: unlike X-rays or radioactivity, they don't have the energy to break chemical bonds or damage DNA. Their hazard is **heating**, the way a microwave oven works.
+## 4. Lightning and grounding
 
-- **What sets exposure:** frequency, power, distance from the antenna, and the antenna's pattern. Moving the antenna away from people is the easiest fix.
-- **Frequency matters** because the body absorbs some frequencies more. Limits are strictest around **30–300 MHz**, where the human body resonates.
-- **Duty cycle**, the share of time transmitting, sets the **average** exposure. Transmitting half the time allows twice the power density.
-- Touching an antenna while it transmits can cause an **RF burn**.
-- The **station licensee** is responsible for keeping people below FCC limits, checked by calculation or measurement, and must **re-check after any change** to the transmitter or antenna.
+- Install **lightning arresters** on a grounded panel where the feed lines enter the building.
+- **Bond (connect) all ground rods together** with heavy wire or strap, so no dangerous voltage can build up between them.
+- Keep ground wires **short and direct, with no sharp bends**. Lightning current doesn't follow sharp turns well.
+- **Local electrical codes**, not FCC rules, set grounding requirements.
 
-## Sources
+## 5. Towers and antennas
 
-- 47 CFR [1.1310](https://www.ecfr.gov/current/title-47/section-1.1310), [97.13(c)](https://www.ecfr.gov/current/title-47/section-97.13)
-- Pool groups T0A, T0B, T0C ([pool](../pool/technician-2026-2030.txt))
+- **Never climb alone.** Climbers need training, an approved harness and a tie-off to the tower at all times.
+- Climb a **crank-up tower** only when it's fully lowered or mechanically locked.
+- **Stay away from power lines.** Place an antenna so that if it falls, no part can come within **10 feet** of a power line. Never mount anything on a utility pole.
+
+## 6. RF exposure
+
+Radio waves are **non-ionizing** radiation. Unlike X-rays or radioactivity, they don't carry enough energy to damage DNA. Their hazard is **heating** body tissue, the same way a microwave oven heats food.
+
+What decides how much RF energy a person absorbs:
+
+- **Power:** more power, more exposure.
+- **Distance:** the most effective control. Moving the antenna away from people reduces exposure quickly.
+- **The antenna's pattern:** where it points its signal.
+- **Frequency:** the body absorbs some frequencies more than others. Limits are strictest from **30 to 300 MHz**, where the human body absorbs RF most efficiently.
+- **Duty cycle:** the share of time spent transmitting. Exposure is averaged over time, so transmitting half as often allows twice the power density.
+
+Touching an antenna while it transmits can cause a painful **RF burn**.
+
+**Who is responsible:** the **station licensee** must keep everyone below the FCC limits, check by calculation or measurement, and **check again after any change** to the transmitter or antenna.
+
+## Must-know summary
+
+- Never upsize a fuse. Fuse goes in the hot (black) wire.
+- Capacitors hold charge after power-off. Shorted batteries can explode.
+- Bond all grounds; keep lightning ground wires short and straight.
+- Never climb alone; stay 10 feet from power lines even if the antenna falls.
+- RF is non-ionizing and heats tissue. Distance, power, frequency and duty cycle decide exposure; the licensee is responsible.
+
+**Related cards:** [cards/10-t0-safety.yaml](../cards/10-t0-safety.yaml) (all).
+**Sources:** 47 CFR [1.1310](https://www.ecfr.gov/current/title-47/section-1.1310), [97.13(c)](https://www.ecfr.gov/current/title-47/section-97.13); pool groups T0A–T0C ([pool](../pool/technician-2026-2030.txt)).

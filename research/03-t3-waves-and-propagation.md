@@ -1,72 +1,82 @@
 # Radio waves and propagation
 
-**Read before:** sections T3A–T3C and T1B. **Cards:** [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml) (all), [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml) (`t1-bands`, `t1-tech-privileges`).
+Read this before Anki subject 3 (Radio waves and propagation). The band facts also help with subject 1, section 2 (Frequencies, bands and power).
 
-## Part 1: Frequency and wavelength
+**After this lesson you can:** convert between frequency and wavelength, name the HF, VHF and UHF ranges, and explain why some signals stop at the horizon while others cross oceans.
 
-### What a radio wave is
+## Part 1: What a radio wave is
 
-A radio wave is an electric field and a magnetic field, at right angles to each other, traveling together. Every radio wave travels at the **speed of light**, about 300,000,000 meters per second, whatever its frequency.
+### 1. Frequency and wavelength
 
-- **Frequency** is how many cycles pass per second, in hertz (Hz). 146 MHz = 146 million cycles per second.
-- **Wavelength** is the distance one cycle covers.
+A radio wave is energy traveling through space as an electric field and a magnetic field, at right angles to each other. Every radio wave travels at the **speed of light**: about 300,000,000 meters per second, at every frequency.
 
-Because the speed is fixed, the two trade off: **higher frequency, shorter wavelength**.
+Two numbers describe a wave:
 
-### The one formula
+- **Frequency:** how many waves pass each second, in hertz (Hz). 146 MHz means 146 million waves per second.
+- **Wavelength:** the length of one wave, in meters.
 
-**wavelength (m) = 300 ÷ frequency (MHz)**
+Since the speed never changes, packing in more waves per second means each one has to be shorter. **Higher frequency = shorter wavelength.**
 
-- 146 MHz → 300 ÷ 146 ≈ 2 m. That's the **2-meter band**.
-- 440 MHz → 300 ÷ 440 ≈ 0.7 m. That's the **70-centimeter band**.
-- 50 MHz → 6 m. 28 MHz → about 10 m.
+### 2. The one formula
 
-This is why hams name bands by wavelength. It also explains antenna sizes, since antennas are cut to a fraction of a wavelength (see [antennas and SWR](09-t9-antennas-and-swr.md)).
+> **wavelength in meters = 300 ÷ frequency in MHz**
 
-### The spectrum names
-
-| Name | Range | Ham examples | Behaves like |
+| Frequency | Working | Wavelength | Band name |
 |---|---|---|---|
-| HF (high frequency) | 3–30 MHz | 80, 40, 15, 10 m | Can bounce off the ionosphere around the world |
-| VHF (very high) | 30–300 MHz | 6 m, 2 m, 1.25 m | Mostly line of sight |
-| UHF (ultra high) | 300–3000 MHz | 70 cm, 33 cm, 23 cm | Line of sight, absorbed by trees and rain at the top end |
+| 146 MHz | 300 ÷ 146 | about 2 m | 2-meter band |
+| 440 MHz | 300 ÷ 440 | about 0.7 m | 70-centimeter band |
+| 50 MHz | 300 ÷ 50 | 6 m | 6-meter band |
+| 28 MHz | 300 ÷ 28 | about 10 m | 10-meter band |
 
-### Where Technicians can operate
+That's why ham bands are named in meters. Antennas are cut to fractions of a wavelength too (see [antennas and SWR](09-t9-antennas-and-swr.md)).
 
-All amateur bands above 50 MHz, the most used being 6 m (50–54 MHz), 2 m (144–148 MHz) and 70 cm (420–450 MHz). On HF, voice is allowed only on 10 m, 28.300–28.500 MHz, plus Morse code on parts of 80, 40, 15 and 10 m. To check whether a frequency is in a band, convert it and compare: 52.525 MHz sits in 6 m; 146.52 MHz sits in 2 m.
+### 3. HF, VHF and UHF
+
+| Name | Frequencies | Ham bands | How the signals behave |
+|---|---|---|---|
+| HF (high frequency) | 3–30 MHz | 80, 40, 15, 10 m | Can bounce off the sky and travel worldwide |
+| VHF (very high frequency) | 30–300 MHz | 6, 2, 1.25 m | Mostly travel in straight lines |
+| UHF (ultra high frequency) | 300–3000 MHz | 70, 33, 23 cm | Straight lines; trees and rain absorb them at the top end |
+
+### 4. Where Technicians can transmit
+
+- **Everything above 50 MHz.** The busiest bands are 6 m (50–54 MHz), 2 m (144–148 MHz) and 70 cm (420–450 MHz).
+- **On HF:** voice only on 10 m, from 28.300 to 28.500 MHz, plus Morse code on parts of 80, 40, 15 and 10 m.
+
+To check whether a frequency is in a band, compare it with the band edges: 52.525 MHz is inside 6 m, and 146.52 MHz is inside 2 m.
 
 ## Part 2: How far signals go
 
-### Two regimes
+### 5. Straight lines vs bouncing
 
-**VHF and UHF travel mostly in straight lines.** Range depends on antenna height and what's in the way. The **radio horizon** is a little beyond the visible horizon, because the atmosphere bends radio waves slightly. Signals usually pass straight through the ionosphere, so they rarely go much farther.
+**VHF and UHF go in straight lines**, so their range is set by what each antenna can "see". The **radio horizon** is a little farther than the visible horizon, because the air bends radio waves slightly. These signals normally pass right through the upper atmosphere and don't come back. Raising the antenna helps more than adding power.
 
-**HF bounces.** The **ionosphere**, layers of charged gas 50 to 400 km up, bends HF signals back to Earth, so they can hop across continents. How well depends on the sun: around the **sunspot peak**, 10 m (and sometimes 6 m) opens for long distances via the F region, mainly from dawn to just after sunset. Ionospheric signals come back with a twisted (elliptical) polarization, so antenna orientation matters less on HF.
+**HF bounces.** The **ionosphere** is a layer of electrically charged air, 50 to 400 km up. It bends HF signals back down to Earth, so they can hop across a continent or an ocean. It works best when the sun is active: near the peak of the 11-year **sunspot cycle**, 10 m (and sometimes 6 m) opens for long distances, mostly in daytime.
 
-### Things that make VHF/UHF go farther
+### 6. When VHF goes much farther than normal
 
-| Mode | Cause | Signature |
+| Name | What causes it | What you notice |
 |---|---|---|
-| Sporadic E | Patches of dense ionization in the E layer | Sudden strong signals on 10, 6 and 2 m from far away |
-| Tropospheric ducting | Temperature inversions trap signals | VHF/UHF reaching ~300 miles regularly |
-| Meteor scatter | Ionized trails of meteors | Brief bursts; best on 6 m |
-| Aurora | Reflection off the aurora | Raspy, distorted signals |
-| Knife-edge diffraction | Signals bending over a sharp edge like a ridge | Reception behind obstructions |
+| Sporadic E | Patches of extra-charged air in a low layer of the ionosphere | Sudden strong signals from far away on 10, 6 and 2 m |
+| Tropospheric ducting | A temperature inversion (warm air over cool air) traps the signal | VHF/UHF reaching about 300 miles |
+| Meteor scatter | Meteors leave short-lived charged trails | Brief bursts; works best on 6 m |
+| Aurora | Signals reflect off the northern lights | A raspy, distorted sound |
+| Knife-edge diffraction | Signals bend over a sharp edge such as a ridge | Reception behind a hill |
 
-If buildings block a repeater, try finding a path that **reflects** off something to reach it.
+If buildings block your path to a repeater, try aiming at something that **reflects** the signal toward it.
 
-### Things that make signals worse
+### 7. Why signals fade
 
-- **Multipath:** the same signal arrives by several routes (direct plus reflections) and they add or cancel. Moving the antenna a few feet can change the signal a lot. While driving, this causes rapid flutter called **picket fencing**. For data, it raises error rates.
-- **Trees** absorb UHF and microwave signals. **Rain** cuts range at microwave frequencies but barely affects 10 m and 6 m.
-- **Fading** on HF comes from signals arriving by different paths and combining randomly.
+- **Multipath:** the signal reaches you by more than one route (directly, plus bouncing off buildings). The copies add up in some spots and cancel in others. Moving the antenna a few feet can change the signal a lot. While driving, it causes a rapid flutter called **picket fencing**. For data, it causes errors.
+- **Polarization** is the direction the electric field points, set by how the antenna is mounted. FM and repeaters use **vertical**; long-distance SSB and Morse on VHF/UHF use **horizontal**. If the two antennas don't match, the signal is much weaker. Signals that bounced off the ionosphere come back twisted, so on HF either orientation works.
+- **Weather and trees:** trees absorb UHF and microwave signals. Rain cuts range at microwave frequencies but barely affects 10 m and 6 m.
 
-### Practical takeaways
+## Must-know summary
 
-- For local VHF/UHF, height beats power: raise the antenna.
-- For long distance as a Technician: watch for sporadic E on 6 m and 10 m in summer, and 10 m during the sunspot peak.
+- Wavelength (m) = 300 ÷ MHz. Higher frequency, shorter wavelength.
+- HF 3–30 MHz, VHF 30–300 MHz, UHF 300–3000 MHz. All travel at the speed of light.
+- VHF/UHF: line of sight. HF: bounces off the ionosphere.
+- Sporadic E (10/6/2 m), ducting (temperature inversion), meteor scatter (6 m), aurora (raspy).
 
-## Sources
-
-- 47 CFR [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305)
-- Pool groups T3A, T3B, T3C, T1B ([pool](../pool/technician-2026-2030.txt))
+**Related cards:** [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml) (all), `t1-bands` and `t1-tech-privileges` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml).
+**Sources:** 47 CFR [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305); pool groups T3A–T3C, T1B ([pool](../pool/technician-2026-2030.txt)).

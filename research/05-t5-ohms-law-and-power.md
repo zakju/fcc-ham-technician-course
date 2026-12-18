@@ -1,54 +1,90 @@
 # Ohm's law and power
 
-**Read before:** sections T5A–T5D, then T6 and T7D. **Cards:** [cards/05-t5-electrical.yaml](../cards/05-t5-electrical.yaml) (`t5-ohms-law`, `t5-power`, `t5-current-voltage`, `t5-series-parallel`, `t5-units`, `t5-prefixes`, `t5-decibels`), [cards/04-t4-station.yaml](../cards/04-t4-station.yaml) (`t4-battery-runtime`), [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml) (`t7-multimeter`).
+Read this before Anki subject 5 (Electrical principles). It also makes subjects 6, 7 and 9 easier.
 
-## The water picture
+**After this lesson you can:** explain voltage, current and resistance; solve any Ohm's law or power question in the pool; convert units like mA and MHz; and work out decibels and battery run time.
 
-Think of a circuit as water in pipes:
+## 1. Three quantities, one picture
 
-| Electricity | Symbol | Unit | Water picture |
-|---|---|---|---|
-| Voltage (potential difference) | E | volt (V) | Pressure |
-| Current (flow of electrons) | I | ampere (A) | Flow rate |
-| Resistance | R | ohm (Ω) | Narrowness of the pipe |
-| Power (rate of using energy) | P | watt (W) | Work the flow does per second |
+Picture water flowing through a hose:
 
-A **difference** in voltage is what pushes current. No difference, no flow, which is why a bird on one power line is fine.
+- **Voltage** is the pressure pushing the water. Unit: volt (V). Symbol in formulas: **E**.
+- **Current** is how much water flows. Unit: ampere, or amp (A). Symbol: **I**.
+- **Resistance** is how narrow the hose is. Unit: ohm (Ω). Symbol: **R**.
 
-## The two formulas
+More pressure pushes more flow. A narrower hose lets less through. Current only flows when there is a voltage *difference* between two points. That's why the formulas use E, I and R.
 
-**Ohm's law:** E = I × R. Rearranged: I = E ÷ R and R = E ÷ I. Memory aid: write E on top, I and R below; cover the one you want.
+## 2. Ohm's law
 
-**Power:** P = E × I. Watts are volts times amps.
+The three are tied together by one formula:
 
-Worked examples, the same shape as the pool questions:
+> **E = I × R**  (voltage = current × resistance)
 
-- 90 V pushes 3 A. Resistance? R = 90 ÷ 3 = **30 Ω**.
-- 120 V across 80 Ω. Current? I = 120 ÷ 80 = **1.5 A**.
-- 13.8 V at 10 A. Power? P = 13.8 × 10 = **138 W**.
-- 120 W at 12 V. Current? I = 120 ÷ 12 = **10 A**.
+Rearrange it to find whichever one is missing:
 
-In everyday life the same math sizes a fuse, a power supply or an extension cord: a 1500 W heater on 120 V draws 12.5 A.
+> **I = E ÷ R**  and  **R = E ÷ I**
 
-## Series and parallel
+**Memory aid:** draw a triangle with E on top and I and R side by side underneath. Cover the letter you want. If the other two sit side by side, multiply them; if one is above the other, divide.
 
-- **Series** (one path, like beads on a string): the **current** is the same through every part; the voltages add up.
-- **Parallel** (side by side, like outlets in a house): the **voltage** is the same across every part; the currents add up.
+**Worked examples** (the same shape as the exam questions):
 
-## Prefixes and conversions
+| Question | Working | Answer |
+|---|---|---|
+| 90 V makes 3 A flow. What is the resistance? | R = 90 ÷ 3 | 30 Ω |
+| 120 V across 80 Ω. What is the current? | I = 120 ÷ 80 | 1.5 A |
+| 2 A through 10 Ω. What is the voltage? | E = 2 × 10 | 20 V |
 
-Move the decimal three places per step: pico (10⁻¹²) · nano (10⁻⁹) · micro (10⁻⁶) · milli (10⁻³) · base unit · kilo (10³) · mega (10⁶) · giga (10⁹).
-1.5 A = 1500 mA. 3.525 MHz = 3525 kHz. 2425 MHz = 2.425 GHz.
+## 3. Power
 
-## Decibels in one rule
+Power is how fast electrical energy is used, measured in **watts (W)**:
 
-Every doubling of power is about **+3 dB**; every ×10 is **+10 dB**. So ×4 = +6 dB, and going from 12 W to 3 W (a quarter) is −6 dB.
+> **P = E × I**  (watts = volts × amps)
 
-## Batteries and meters
+| Question | Working | Answer |
+|---|---|---|
+| 13.8 V at 10 A. How much power? | P = 13.8 × 10 | 138 W |
+| 120 W from a 12 V supply. How much current? | I = 120 ÷ 12 | 10 A |
 
-- Run time ≈ amp-hours ÷ average current. A 20 Ah battery at 2 A lasts about 10 hours.
-- A **voltmeter** goes **across** (in parallel with) a part; an **ammeter** goes **in line** (in series). Measure resistance only with power **off**.
+The same math works around the house: a 1500 W heater on a 120 V outlet draws 1500 ÷ 120 = 12.5 A.
 
-## Sources
+## 4. Series and parallel
 
-- Pool groups T5A–T5D, T4A09, T7D ([pool](../pool/technician-2026-2030.txt))
+- **Series** means one single path, like beads on a string. The **current is the same** through every part.
+- **Parallel** means side-by-side paths, like the outlets in a house. The **voltage is the same** across every part.
+
+## 5. Unit prefixes
+
+Each step is ×1000. Moving one step means moving the decimal point three places.
+
+| Prefix | Means | Example |
+|---|---|---|
+| pico (p) | one trillionth (10⁻¹²) | 1,000,000 pF = 1 µF |
+| micro (µ) | one millionth (10⁻⁶) | 1 µV = 0.000001 V |
+| milli (m) | one thousandth (10⁻³) | 1.5 A = 1500 mA |
+| kilo (k) | thousand (10³) | 3.525 MHz = 3525 kHz |
+| mega (M) | million (10⁶) | 1,500,000 Hz = 1500 kHz = 1.5 MHz |
+| giga (G) | billion (10⁹) | 2425 MHz = 2.425 GHz |
+
+## 6. Decibels
+
+Decibels (dB) describe a *change* in power. One rule covers every pool question:
+
+- **Doubling power = +3 dB.** Halving it = −3 dB.
+- **×10 power = +10 dB.**
+
+So ×4 is two doublings, +6 dB. Going from 12 W down to 3 W is a quarter, −6 dB.
+
+## 7. Two practical uses
+
+- **Battery run time ≈ amp-hours ÷ average current.** A 20 Ah battery powering a radio that averages 2 A lasts about 10 hours.
+- **Using a multimeter:** to measure voltage, touch the probes across the part (in parallel). To measure current, the meter must be in the path of the current (in series). Measure resistance only with the power off.
+
+## Must-know summary
+
+- E = I × R, I = E ÷ R, R = E ÷ I. P = E × I.
+- Series: same current. Parallel: same voltage.
+- ×2 power = 3 dB, ×10 = 10 dB.
+- Prefixes step by 1000.
+
+**Related cards:** [cards/05-t5-electrical.yaml](../cards/05-t5-electrical.yaml) (all), `t4-battery-runtime` in [cards/04-t4-station.yaml](../cards/04-t4-station.yaml), `t7-multimeter` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml).
+**Sources:** pool groups T5A–T5D, T4A09, T7D ([pool](../pool/technician-2026-2030.txt)).

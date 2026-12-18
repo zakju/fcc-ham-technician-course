@@ -13,15 +13,16 @@ Import the `.apkg` into Anki. Re-importing updates existing notes (matched by `i
 
 ```
 Ham Technician
-  01-t1-rules
-    T1A Purpose, license grant and key terms
-    T1B Frequencies, bands and power
+  1 FCC rules
+    1 Purpose, license grant and key terms
+    2 Frequencies, bands and power
     …
-  02-t2-operating
+  2 Operating procedures
   …
+  10 Safety
 ```
 
-One section per pool group. Section names are in `SECTIONS` in `build_deck.py`. A core card goes in the section holding most of the pool questions it lists, ahead of that section's questions.
+Subjects are numbered 1–10 in exam order (pool subelements T1 … T9, then T0); sections are numbered within each subject and match the pool groups (section 1 of subject 1 = group T1A). Subject names are in `AREAS` and section names in `SECTIONS` in `build_deck.py`. A core card goes in the section holding most of the pool questions it lists, ahead of that section's questions.
 
 ## Core card schema (`cards/NN-*.yaml`, under `notes:`)
 
