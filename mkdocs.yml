@@ -60,8 +60,6 @@ nav:
       - "8. Signals and emissions": lessons/08-signals-and-emissions.md
       - "9. Antennas and feed lines": lessons/09-antennas-and-feed-lines.md
       - "10. Safety": lessons/10-safety.md
-  - Practice:
-      - Practice log: practice-log/README.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md

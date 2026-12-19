@@ -22,7 +22,6 @@ PAGES = [
     "README.md",
     "lessons/*.md",
     "docs/*.md",
-    "practice-log/README.md",
     "pool/README.md",
     "build/README.md",
 ]

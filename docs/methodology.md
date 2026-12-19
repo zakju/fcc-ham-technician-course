@@ -33,12 +33,11 @@ A pool question is left out of the deck when knowing another question, or a core
 4. **Order:** follow the numbers, or start with subject 5, Electrical principles: Ohm's law and units make subjects 6, 7 and 9 much easier.
 5. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
 6. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation under `explanations:` in that subelement's card file. Don't add cards for the 44 pure-trivia questions; just learn the pool card.
-7. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. Log scores in [practice-log/](../practice-log/).
+7. **Practice exams** from about day 10, outside Anki, on any free online simulator that draws 35 questions from the current pool in exam proportions. They only check readiness.
 
 ## Ready criteria
 
 - Three practice exams in a row at **30/35 (85%) or better**
-- No subelement consistently below 70% in the practice log
 
 Then book a session with a volunteer examiner team. Exam and FCC application fees change, so check them when booking.
 

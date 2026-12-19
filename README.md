@@ -10,7 +10,7 @@ All ten lessons, with diagrams, search and self-check questions: **[zakju.github
 
 1. **Read a lesson** on the website (5–10 minutes).
 2. **Study the matching section** of the Anki deck until its cards are no longer new.
-3. **Take practice exams** from about day 10 and log the scores in [practice-log/](practice-log/README.md).
+3. **Take practice exams** from about day 10 to check readiness.
 4. **Book the exam** once the [ready criteria](docs/methodology.md#ready-criteria) are met.
 
 The full study plan and Anki settings are in [docs/methodology.md](docs/methodology.md).
@@ -27,7 +27,6 @@ The full study plan and Anki settings are in [docs/methodology.md](docs/methodol
 |---|---|---|
 | Pass | Final exam score, and whether the ready criteria predicted it | Not recorded |
 | Little time | Total study time and days from first card to ready (Anki stats) | Not recorded |
-| Readiness | Practice-exam scores over time, by subelement ([practice-log/](practice-log/README.md)) | Not recorded |
 | Lasting concepts | Core card retention (Anki stats, `tag:core`) 3 and 12 months after the exam | Not recorded |
 
 ## Get the deck
@@ -46,7 +45,6 @@ Import the `.apkg` into Anki. Importing a newer build keeps the review history. 
 | [lessons/](lessons/README.md) | The lessons the website is built from |
 | [cards/](cards/) | The deck's hand-written cards, one file per subject |
 | [pool/](pool/README.md) | The official question pool, verbatim |
-| [practice-log/](practice-log/README.md) | Practice-exam scores and misses |
 | [docs/](docs/) | [Methodology](docs/methodology.md), [sources](docs/sources.md), [AI use](docs/ai-use.md) |
 | [build/](build/README.md) | Deck and website build |
 
