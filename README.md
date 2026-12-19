@@ -48,4 +48,8 @@ Import the `.apkg` into Anki. Importing a newer build keeps the review history. 
 | [docs/](docs/) | [Methodology](docs/methodology.md), [sources](docs/sources.md), [AI use](docs/ai-use.md) |
 | [build/](build/README.md) | Deck and website build |
 
+## License
+
+Original work licensed [CC BY-NC-ND 4.0](LICENSE): free to study and share unchanged with credit, not for commercial use or modified versions. Official sources stay public domain.
+
 *Study aid only, not legal advice. 47 CFR Part 97 is authoritative.*

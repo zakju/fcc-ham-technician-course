@@ -18,11 +18,12 @@ An Anki deck and markdown lessons for studying the FCC Amateur Radio Technician 
 
 ## Publishing safely
 
-The repository is private while it is built and is meant to become public, so nothing goes in that could be used against the owner or the project:
+The repository is public, so nothing goes in that could be used against the owner or the project:
 
 - No serial numbers, registration numbers, license numbers or call signs, account names, addresses, locations or other personal information
 - No unfixed weaknesses or details an attacker could use
 - Third-party files go in only when their license allows it, with the designer and source credited; files whose license forbids sharing stay local, in a gitignored folder
+- All original work is licensed CC BY-NC-ND 4.0; see [LICENSE](LICENSE).
 
 ## Repository-specific rules
 
