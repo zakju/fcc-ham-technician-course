@@ -39,6 +39,7 @@ A battery without built-in protection can deliver a huge current. **Shorting its
 - **Never climb alone.** Climbers need training, an approved harness and a tie-off to the tower at all times.
 - Climb a **crank-up tower** only when it's fully lowered or mechanically locked.
 - **Stay away from power lines.** Place an antenna so that if it falls, no part can come within **10 feet** of a power line. Never mount anything on a utility pole.
+- On guy wires, a **safety wire through each turnbuckle** keeps vibration from loosening it.
 
 ![An antenna must be far enough from a power line that if it falls, no part comes within 10 feet](images/power-line-distance.svg)
 
@@ -56,7 +57,7 @@ What decides how much RF energy a person absorbs:
 
 Touching an antenna while it transmits can cause a painful **RF burn**.
 
-**Who is responsible:** the **station licensee** must keep everyone below the FCC limits, check by calculation or measurement, and **check again after any change** to the transmitter or antenna.
+**Who is responsible:** the **station licensee** must keep everyone below the FCC limits, check by calculation (FCC OET Bulletin 65 or computer modeling) or by measurement with calibrated equipment, and **check again after any change** to the transmitter or antenna.
 
 ## Must-know summary
 

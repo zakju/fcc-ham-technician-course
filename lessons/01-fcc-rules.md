@@ -51,6 +51,14 @@ Band edges worth knowing: **6 m = 50–54 MHz**, **2 m = 144–148 MHz**, 1.25 m
 - When a friend operates your station, **both of you** are responsible.
 - The **control point** is where the control operator does the job. Under **remote control**, that can be over the internet; any station may be remotely controlled. Under **automatic control**, as on most repeaters, no one has to be at the controls.
 - If a repeater passes along something illegal, the **control operator of the station that sent it** is accountable, not the repeater's owner.
+- On HF, automatically controlled **beacons** may operate only on 10 m, **28.200–28.300 MHz**.
+
+**Station types worth knowing:**
+
+- **Repeater:** retransmits another station's signal, at the same time, on a different channel ([Operating procedures](02-operating-procedures.md)).
+- **Auxiliary station:** sends one-way transmissions that link parts of a system, such as a remote repeater receiver to the repeater's transmitter.
+- **Space station:** an amateur station more than **50 km** above Earth's surface.
+- Repeater and auxiliary channels are recommended by a **Volunteer Frequency Coordinator**, chosen by the local amateurs whose stations are eligible to be repeater or auxiliary stations.
 
 ## 6. What may never be sent
 
@@ -67,9 +75,9 @@ Band edges worth knowing: **6 m = 50–54 MHz**, **2 m = 144–148 MHz**, 1.25 m
 ## 7. Other people and other places
 
 - **Third-party communication** is a message passed on behalf of someone else, such as letting an unlicensed friend talk. To a foreign station, it is allowed only if that country has a **third-party agreement** with the U.S. You stay the control operator.
-- International contacts must stay within the purpose of the service. Contacts are banned with any country that has told the **ITU** it objects.
+- International contacts are limited to communications incidental to the purpose of the service, plus **remarks of a personal character**. Contacts are banned with any country that has told the **ITU** it objects.
 - On a U.S.-documented ship in international waters, you may operate with the **master's permission**.
-- **RACES** (emergency communication for civil defense) requires enrollment certification from a civil defense organization, besides the license.
+- Emergency organizations (RACES and ARES) are in [Operating procedures, section 8](02-operating-procedures.md#8-nets-and-emergencies).
 - A **club station** license needs a club of at least **four members**.
 
 ## Must-know summary
@@ -115,4 +123,4 @@ Yes, the **2-meter band** (144–148 MHz).
 </details>
 
 **Related cards:** [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml) (all); `t2-phonetics` and `t2-races-ares` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml).
-**Sources:** 47 CFR [Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), especially [97.113](https://www.ecfr.gov/current/title-47/section-97.113), [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305) and [97.313](https://www.ecfr.gov/current/title-47/section-97.313); pool groups T1A–T1F ([pool](../pool/technician-2026-2030.txt)).
+**Sources:** 47 CFR [Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), especially [97.3](https://www.ecfr.gov/current/title-47/section-97.3), [97.113](https://www.ecfr.gov/current/title-47/section-97.113), [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305) and [97.313](https://www.ecfr.gov/current/title-47/section-97.313); pool groups T1A–T1F ([pool](../pool/technician-2026-2030.txt)).

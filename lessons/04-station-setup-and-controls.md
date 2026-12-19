@@ -26,7 +26,7 @@ Modes such as FT8 run in software. The radio and computer exchange three signals
 2. **Transmit audio:** computer audio out → radio audio input.
 3. **Keying (PTT):** the computer switches the radio to transmit.
 
-A **hotspot** is a small box that links nearby digital radios to a digital voice or data network over the internet. For DMR the radio also needs a code plug and talkgroups (see [Operating procedures, section 6](02-operating-procedures.md#6-digital-repeaters-dmr)); a **D-STAR** radio needs **your call sign** programmed in before it can transmit.
+Hotspots, DMR code plugs and talkgroups are in [Operating procedures, section 6](02-operating-procedures.md#6-digital-repeaters-dmr). A **D-STAR** radio needs **your call sign** programmed in before it can transmit.
 
 ## 4. Front-panel controls
 
@@ -35,7 +35,7 @@ A **hotspot** is a small box that links nearby digital radios to a digital voice
 | **VFO knob or keypad** | Sets the operating frequency | Tuning to a station |
 | **Memory channels** | Store frequencies and settings | Saving the local repeaters |
 | **Scan** | Steps through frequencies looking for activity | Finding who's on the air |
-| **Squelch** | Mutes the speaker when no signal is present | Open it fully to hear a very weak signal |
+| **Squelch** | See [Operating procedures, section 5](02-operating-procedures.md#5-making-a-contact) | Open it fully to hear a very weak signal |
 | **RIT (clarifier)** | Shifts only the receive frequency slightly | An SSB voice sounds too high or too low |
 | **Filter width** | Narrows what the receiver lets through | Match the mode: about **2400 Hz for SSB**, narrower for CW, to cut noise and interference |
 | **Mic gain** | Sets how loud your audio drives the transmitter | Too high **distorts SSB** |

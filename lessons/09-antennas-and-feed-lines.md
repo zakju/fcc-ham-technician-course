@@ -40,7 +40,7 @@ How the antenna is mounted also sets its **polarization**; see [Radio waves and 
 ## 4. Feed line
 
 - Coax is popular because it's easy to run and install.
-- All feed line wastes some power as heat, and **loss grows with frequency**.
+- All feed line wastes some power as heat, and **loss grows with frequency**. Water in the connectors, high SWR and extra connectors all add loss.
 - Thicker coax loses less: **RG-213 loses less than RG-58**. Air-insulated hardline loses least.
 - Water ruins coax. Tape outdoor connectors and use a jacket that resists sunlight (UV), which otherwise cracks it.
 - Connectors: **Type N** for frequencies above 400 MHz; **PL-259** is common on HF and VHF.

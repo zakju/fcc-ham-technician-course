@@ -2,11 +2,11 @@
 
 Read this before Anki subject 2 (Operating procedures).
 
-**After this lesson you can:** set a radio up for a repeater, figure out why it won't respond, and make a first contact the right way.
+**After this lesson you can:** set a radio up for a repeater, figure out why it won't respond, make a first contact the right way, and take part in a net or an emergency.
 
 ## 1. What a repeater does
 
-A handheld radio talking directly to another reaches only a few miles. A **repeater** is a radio station placed up high, on a hill or a tower. It **listens on one frequency and retransmits what it hears on another, at the same time**. Two handhelds that can't reach each other can both reach the repeater, so they can talk through it. Most new Technicians make their first contacts this way.
+A handheld radio talking directly to another reaches only a few miles. A **repeater** is a radio station placed up high, on a hill or a tower. It **listens on one frequency and retransmits what it hears on another, at the same time**. Two handhelds that can't reach each other can both reach the repeater, so they can talk through it. Most new Technicians make their first contacts this way. In a **linked repeater network**, whatever one repeater receives is transmitted by all the repeaters in the network, so a contact can span a region.
 
 ## 2. Offset: two frequencies
 
@@ -59,6 +59,34 @@ The **squelch** control mutes the speaker when no one is talking. To hear a very
 
 A **hotspot** is a small personal box that connects your digital radio to these networks over the internet.
 
+## 7. Courtesy and Q signals
+
+- A **band plan** is a **voluntary** guideline for which modes and activities go where within a band, on top of the FCC rules.
+- If two stations on the same frequency interfere with each other, they **negotiate** who keeps it. Being there first gives no automatic right.
+- **Q signals** are three-letter shorthand, used on voice as well as Morse:
+
+| Q signal | Meaning |
+|---|---|
+| QRM | Interference from other stations |
+| QRN | Static (natural noise) |
+| QSB | The signal is fading |
+| QSL | Received and acknowledged |
+| QSY | Changing frequency |
+| QTH | Location |
+
+## 8. Nets and emergencies
+
+A **net** is an on-air meeting run by a **Net Control Station**, which calls the net to order and directs who talks when. Unless you are reporting an emergency, **transmit only when net control directs you**.
+
+**Traffic** means formal written messages passed between net stations. A formal message (radiogram) starts with a **preamble**, the information needed to track the message. In its header, the **check** is the number of words in the text. Spell unusual words with the **phonetic alphabet** so they arrive correctly. **Winlink** relays email-style messages over radio, using addresses based on call signs.
+
+| Organization | What it is |
+|---|---|
+| **ARES** (Amateur Radio Emergency Service) | Licensed amateurs who have **voluntarily registered** their qualifications and equipment for public-service communication |
+| **RACES** (Radio Amateur Civil Emergency Service) | A Part 97 service for **civil defense** communication during national emergencies. Operators need **certification from a civil defense organization** besides their license |
+
+**FCC rules always apply**, including under RACES or ARES. The one exception: in an emergency involving the **immediate safety of human life or protection of property**, an operator may transmit outside their privileges.
+
 ## Must-know summary
 
 - 2 m offset 600 kHz; 70 cm offset 5 MHz.
@@ -66,6 +94,8 @@ A **hotspot** is a small personal box that connects your digital radio to these 
 - 146.520 MHz = 2 m simplex calling frequency.
 - Their call first, then yours.
 - DMR: code plug, color code, talkgroup.
+- QRM = interference, QSY = changing frequency. Band plans are voluntary.
+- In a net, transmit only when net control directs you. RACES needs civil defense certification; ARES is volunteer registration.
 
 ## Check yourself
 
@@ -102,4 +132,4 @@ Frequency, **color code** and **talkgroups**.
 </details>
 
 **Related cards:** `t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr` and `t2-q-signals` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml); `t1-repeater` and `t1-station-id` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml); `t4-squelch` in [cards/04-t4-station.yaml](../cards/04-t4-station.yaml).
-**Sources:** 47 CFR [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.205](https://www.ecfr.gov/current/title-47/section-97.205); pool groups T2A, T2B, T4A10, T4B ([pool](../pool/technician-2026-2030.txt)).
+**Sources:** 47 CFR [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.205](https://www.ecfr.gov/current/title-47/section-97.205), [97.403](https://www.ecfr.gov/current/title-47/section-97.403), [97.407](https://www.ecfr.gov/current/title-47/section-97.407); pool groups T2A–T2C, T4A10, T4B ([pool](../pool/technician-2026-2030.txt)).
