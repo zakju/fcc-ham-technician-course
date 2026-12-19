@@ -1,0 +1,13 @@
+/* Diagrams are drawn on white; keep them readable in dark mode. */
+.md-typeset img[src$=".svg"] {
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px;
+  max-width: 100%;
+}
+/* Quoted formulas read as cards. */
+.md-typeset blockquote {
+  border-left: 4px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  padding: 0.4em 1em;
+}

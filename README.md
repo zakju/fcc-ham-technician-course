@@ -49,6 +49,8 @@ python build/build_deck.py       # → dist/ham-technician.apkg
 
 Import the `.apkg` into Anki. Re-importing an updated build updates cards and keeps your review history.
 
+**Website:** the lessons can also be read as a website, with search and dark mode, at [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/) once GitHub Pages is turned on (how it is built: [build/README.md](build/README.md#website)).
+
 ## Status
 
 - [x] Official pool imported and checked ([pool/](pool/))

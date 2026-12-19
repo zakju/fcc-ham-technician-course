@@ -1,0 +1,70 @@
+# Website for the lessons. Source pages are assembled by build/make_site.py.
+site_name: FCC Ham Technician Course
+site_description: Short lessons for the FCC Amateur Radio Technician exam, built from the official 2026–2030 question pool.
+site_url: https://zakju.github.io/fcc-ham-technician-course/
+repo_url: https://github.com/zakju/fcc-ham-technician-course
+repo_name: zakju/fcc-ham-technician-course
+edit_uri: edit/main/
+docs_dir: build/site_src
+site_dir: site
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: README.md
+  - Lessons:
+      - Overview: lessons/README.md
+      - "1. FCC rules": lessons/01-fcc-rules.md
+      - "2. Operating procedures": lessons/02-operating-procedures.md
+      - "3. Radio waves and propagation": lessons/03-radio-waves-and-propagation.md
+      - "4. Station setup and controls": lessons/04-station-setup-and-controls.md
+      - "5. Electrical principles": lessons/05-electrical-principles.md
+      - "6. Components": lessons/06-components.md
+      - "7. Practical circuits": lessons/07-practical-circuits.md
+      - "8. Signals and emissions": lessons/08-signals-and-emissions.md
+      - "9. Antennas and feed lines": lessons/09-antennas-and-feed-lines.md
+      - "10. Safety": lessons/10-safety.md
+  - Practice:
+      - Practice log: practice-log/README.md
+  - About:
+      - Methodology: docs/methodology.md
+      - Sources: docs/sources.md
+      - The question pool: pool/README.md
+      - AI use: docs/ai-use.md
+      - Build: build/README.md

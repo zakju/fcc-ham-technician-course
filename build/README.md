@@ -71,3 +71,14 @@ redundant:
 - `type::<fact|concept|formula>` on core cards
 
 The build fails and lists every problem if a core card is missing a field, has a duplicate id, or names a pool question that doesn't exist.
+
+## Website
+
+The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `make_site.py` copies the pages into `build/site_src/` (gitignored), points links to files the site doesn't include (cards, the pool text) at GitHub, and turns the hidden self-check answers into collapsible boxes. `site/extra.css` keeps the white diagrams readable in dark mode.
+
+```sh
+pip install "mkdocs-material>=9.5"
+python build/make_site.py && mkdocs serve    # live preview at http://127.0.0.1:8000
+```
+
+On every push to `main`, [.github/workflows/pages.yml](../.github/workflows/pages.yml) builds the site and deploys it to GitHub Pages. It needs one setting: **Settings → Pages → Source: GitHub Actions**. GitHub Pages for a private repository needs a paid GitHub plan, and the published site is public either way.
