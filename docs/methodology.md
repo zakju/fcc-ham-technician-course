@@ -1,6 +1,6 @@
 # Methodology
 
-**Goal:** pass the Technician exam with the least study time, and come away understanding the things that matter on the air and around electricity for the rest of your life.
+The goals and how they are measured are in the [README](../README.md#goal). This page explains how the deck is built to meet them and how to study with it.
 
 ## How this differs from the Part 107 deck
 
@@ -49,4 +49,4 @@ Then book a session with a volunteer examiner team. Exam and FCC application fee
 
 ## What gets measured
 
-See [Evaluating the course](../README.md#evaluating-the-course) in the README.
+See [Measuring results](../README.md#measuring-results) in the README.

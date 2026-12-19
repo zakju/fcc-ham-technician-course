@@ -1,10 +1,10 @@
 # Lessons
 
-Short lessons that teach the important material before the cards drill it. Read a lesson once before starting its Anki subject; the cards then review the same ideas.
+**Read these on the website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)**
 
-These lessons are also published as a website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/).
+Read a lesson once before starting its section of the Anki deck; the cards then review the same ideas. Each lesson ends with a must-know summary and five self-check questions.
 
-| Anki subject | Lesson |
+| # | Lesson |
 |---|---|
 | 1 | [FCC rules](01-fcc-rules.md) |
 | 2 | [Operating procedures](02-operating-procedures.md) |
@@ -17,10 +17,4 @@ These lessons are also published as a website: [zakju.github.io/fcc-ham-technici
 | 9 | [Antennas and feed lines](09-antennas-and-feed-lines.md) |
 | 10 | [Safety](10-safety.md) |
 
-Each lesson file is named after its Anki subject and shares its number with the card file in [cards/](../cards/). Each one starts with what it teaches and ends with a must-know summary, a few self-check questions and its related cards.
-
-## Conventions
-
-- Facts come from the pool and 47 CFR Part 97, cited at the end of each lesson. Anything else is marked as standard practice.
-- Drafted with AI assistance ([docs/ai-use.md](../docs/ai-use.md)). If a lesson disagrees with the pool's answer or the CFR, the lesson is wrong.
-- Diagrams are hand-written SVG files in [images/](images/), drawn for this repository, so they can be edited as text.
+Facts come from the question pool and 47 CFR Part 97, cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the CFR, the lesson is wrong ([AI use](../docs/ai-use.md)). Diagrams are SVG files in [images/](images/), editable as text.
