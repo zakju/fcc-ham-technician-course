@@ -29,7 +29,7 @@ A pool question is left out of the deck when knowing another question, or a core
    - FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
    - New card order: *deck order*, so sections come in order and each shows its Core cards before its questions.
 2. **Sections:** the deck has 10 numbered subjects split into 35 numbered sections, one per pool group, with 8–18 cards each; one exam question comes from each. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
-3. **Lessons first:** before a section that has a [lesson](../research/README.md), read it once (5–10 minutes). Anki is for remembering, not first understanding.
+3. **Lessons first:** before starting a subject, read its [lesson](../research/README.md) once (5–10 minutes). Anki is for remembering, not first understanding.
 4. **Order:** follow the numbers, or start with subject 5, Electrical principles: Ohm's law and units make subjects 6, 7 and 9 much easier.
 5. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
 6. **When a pool card won't stick,** read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation under `explanations:` in that subelement's card file. Don't add cards for the 44 pure-trivia questions; just learn the pool card.

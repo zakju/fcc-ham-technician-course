@@ -18,7 +18,7 @@ The deck is split into small sections, one per pool topic. In each section the C
 | Folder | Contents |
 |---|---|
 | [cards/](cards/) | Core cards, one file per subelement (`01-t1-rules.yaml` … `10-t0-safety.yaml`), plus optional one-line explanations for pool questions |
-| [research/](research/) | Short lessons for the most important subjects, named after their Anki subjects |
+| [research/](research/) | One short lesson per Anki subject, named after it |
 | [pool/](pool/) | The official pool text, verbatim, and its provenance |
 | [practice-log/](practice-log/) | Practice-exam scores and misses |
 | [docs/](docs/) | Methodology, sources, AI use |
@@ -39,7 +39,7 @@ Import the `.apkg` into Anki. Re-importing an updated build updates cards and ke
 - [x] Official pool imported and checked ([pool/](pool/))
 - [x] Core cards for all 10 subelements
 - [x] Build script, methodology
-- [x] Lessons for the concept-heavy subelements
+- [x] Lessons for all 10 subjects
 - [ ] Pool diagrams added (`build/fetch_figures.py`)
 - [ ] Study and practice exams
 - [ ] Exam result
