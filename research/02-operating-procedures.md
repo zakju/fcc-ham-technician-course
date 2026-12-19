@@ -1,4 +1,4 @@
-# Repeaters and getting on the air
+# Operating procedures
 
 Read this before Anki subject 2 (Operating procedures).
 

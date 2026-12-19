@@ -1,6 +1,6 @@
-# Safety: electricity, towers and RF
+# Safety
 
-Read this before Anki subject 10 (Safety). Read [Ohm's law and power](05-electrical-principles.md) first. This is the lesson most worth remembering after the exam.
+Read this before Anki subject 10 (Safety). Read [Electrical principles](05-electrical-principles.md) first. This is the lesson most worth remembering after the exam.
 
 **After this lesson you can:** avoid the common ways to get shocked, burned or start a fire; ground a station against lightning; put up an antenna safely; and judge RF exposure.
 

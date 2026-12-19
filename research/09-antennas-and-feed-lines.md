@@ -1,6 +1,6 @@
-# Antennas, feed lines and SWR
+# Antennas and feed lines
 
-Read this before Anki subject 9 (Antennas and feed lines) and subject 7, section 3 (SWR, feed lines and dummy loads). Read [radio waves](03-radio-waves-and-propagation.md) first.
+Read this before Anki subject 9 (Antennas and feed lines) and subject 7, section 3 (SWR, feed lines and dummy loads). Read [Radio waves and propagation](03-radio-waves-and-propagation.md) first.
 
 **After this lesson you can:** work out how long an antenna should be, explain antenna gain, choose feed line, and say what an SWR reading means.
 
@@ -27,7 +27,7 @@ An antenna can't create power, but it can **aim** it. **Gain** is how much stron
 - A **Yagi** (a "beam", the rooftop TV-antenna shape) concentrates the signal in one direction. It has the most gain of the common types.
 - A **5/8-wave** whip has a little more gain than a 1/4-wave whip.
 
-How the antenna is mounted also sets its **polarization**; see [radio waves, section 7](03-radio-waves-and-propagation.md#7-why-signals-fade).
+How the antenna is mounted also sets its **polarization**; see [Radio waves and propagation, section 7](03-radio-waves-and-propagation.md#7-why-signals-fade).
 
 ## 4. Feed line
 

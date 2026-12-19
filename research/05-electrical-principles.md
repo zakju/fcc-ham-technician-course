@@ -1,4 +1,4 @@
-# Ohm's law and power
+# Electrical principles
 
 Read this before Anki subject 5 (Electrical principles). It also makes subjects 6, 7 and 9 easier.
 

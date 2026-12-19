@@ -2,13 +2,13 @@
 
 Short lessons for the topics that need understanding, not just memory. Read a lesson once before starting its Anki subject; the cards then review the same ideas.
 
-| Lesson | Read before Anki subject |
+| Anki subject | Lesson |
 |---|---|
-| [Repeaters and getting on the air](02-operating-procedures.md) | 2 Operating procedures |
-| [Radio waves and propagation](03-radio-waves-and-propagation.md) | 3 Radio waves and propagation |
-| [Ohm's law and power](05-electrical-principles.md) | 5 Electrical principles (also helps 6, 7, 9) |
-| [Antennas, feed lines and SWR](09-antennas-and-feed-lines.md) | 9 Antennas and feed lines |
-| [Safety: electricity, towers and RF](10-safety.md) | 10 Safety |
+| 2 | [Operating procedures](02-operating-procedures.md) |
+| 3 | [Radio waves and propagation](03-radio-waves-and-propagation.md) |
+| 5 | [Electrical principles](05-electrical-principles.md) (also helps 6, 7 and 9) |
+| 9 | [Antennas and feed lines](09-antennas-and-feed-lines.md) |
+| 10 | [Safety](10-safety.md) |
 
 Each lesson file is named after its Anki subject and shares its number with the card file in [cards/](../cards/). Each one starts with what it teaches and ends with a must-know summary and its related cards.
 
