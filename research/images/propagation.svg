@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.t{font-size:15px}.s{font-size:13px;fill:#555}.b{font-weight:bold}.big{font-size:44px;font-weight:bold}.red{fill:#c0392b}.blue{fill:#2471a3}.grn{fill:#1e8449}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#444"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2471a3"/></marker></defs>
+<path d="M0 300 Q320 200 640 300 Z" fill="#e8efe3" stroke="#9bb08a"/>
+<path d="M0 95 Q320 20 640 95 L640 120 Q320 45 0 120 Z" fill="#eadcf5" stroke="#a98bc4"/>
+<text x="320" y="38" text-anchor="middle" class="t b">Ionosphere (charged air, 50–400 km up): bends HF back, VHF passes through</text>
+<line x1="70" y1="265" x2="70" y2="232" stroke="#444" stroke-width="3"/><line x1="570" y1="265" x2="570" y2="232" stroke="#444" stroke-width="3"/>
+<path d="M72 234 L210 89 L345 236" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M350 236 L470 92 L568 234" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<path d="M72 236 L250 226" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#ab)"/>
+<text x="110" y="290" class="t b blue">VHF/UHF: line of sight, ends near the horizon</text>
+<text x="15" y="140" class="t b red">HF: bends back</text><text x="15" y="158" class="t b red">down, hops far</text>
+
+</svg>

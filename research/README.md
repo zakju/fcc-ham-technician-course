@@ -19,3 +19,4 @@ Subjects without a lesson (4, 6, 7, 8) are mostly short facts; their core cards 
 
 - Facts come from the pool and 47 CFR Part 97, cited at the end of each lesson. Anything else is marked as standard practice.
 - Drafted with AI assistance ([docs/ai-use.md](../docs/ai-use.md)). If a lesson disagrees with the pool's answer or the CFR, the lesson is wrong.
+- Diagrams are hand-written SVG files in [images/](images/), drawn for this repository, so they can be edited as text.

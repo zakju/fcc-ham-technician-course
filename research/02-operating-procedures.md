@@ -19,6 +19,8 @@ The repeater listens on its **input** frequency and transmits on its **output** 
 
 Example: a 2 m repeater transmits on 146.940 MHz with a minus offset, so it listens on 146.340 MHz. Your radio is tuned to the output (146.940). Once the offset is set, the radio switches to the input automatically while you transmit.
 
+![A handheld transmits to a hilltop repeater on 146.340 MHz; the repeater retransmits on 146.940 MHz](images/repeater-offset.svg)
+
 The **reverse** button swaps the two, letting you hear the repeater's input directly. If you can hear the other station there, you're close enough to talk without the repeater.
 
 ## 3. Access tones

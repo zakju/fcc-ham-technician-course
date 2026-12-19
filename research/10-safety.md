@@ -32,11 +32,15 @@ A battery without built-in protection can deliver a huge current. **Shorting its
 - Keep ground wires **short and direct, with no sharp bends**. Lightning current doesn't follow sharp turns well.
 - **Local electrical codes**, not FCC rules, set grounding requirements.
 
+![Coax passes a lightning arrester on a grounded panel where it enters the house; all ground rods bonded together](images/grounding.svg)
+
 ## 5. Towers and antennas
 
 - **Never climb alone.** Climbers need training, an approved harness and a tie-off to the tower at all times.
 - Climb a **crank-up tower** only when it's fully lowered or mechanically locked.
 - **Stay away from power lines.** Place an antenna so that if it falls, no part can come within **10 feet** of a power line. Never mount anything on a utility pole.
+
+![An antenna must be far enough from a power line that if it falls, no part comes within 10 feet](images/power-line-distance.svg)
 
 ## 6. RF exposure
 

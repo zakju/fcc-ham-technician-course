@@ -25,6 +25,8 @@ The **FCC** writes and enforces the rules, in 47 CFR Part 97. Amateur radio exis
 | 10 m, 28.300–28.500 MHz | Voice (phone), the only HF voice segment |
 | Parts of 80, 40, 15 and 10 m | Morse code (CW); data too on part of 10 m |
 
+![Technician HF segments on 80, 40, 15 and 10 m, and all privileges above 50 MHz](images/tech-privileges.svg)
+
 Band edges worth knowing: **6 m = 50–54 MHz**, **2 m = 144–148 MHz**, 1.25 m = 222–225 MHz, **70 cm = 420–450 MHz**. The bottom 100 kHz of 6 m and 2 m (50.0–50.1 and 144.0–144.1 MHz) is CW only.
 
 **Power:** at most **200 W PEP** in the HF segments and **1500 W PEP** above 30 MHz. Always use the minimum power needed.

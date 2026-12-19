@@ -31,7 +31,9 @@ Rearrange it to find whichever one is missing:
 
 > **I = E ÷ R**  and  **R = E ÷ I**
 
-**Memory aid:** draw a triangle with E on top and I and R side by side underneath. Cover the letter you want. If the other two sit side by side, multiply them; if one is above the other, divide.
+**Memory aid:** the triangle below. Cover the letter you want. If the other two sit side by side, multiply them; if one is above the other, divide.
+
+![Ohm's law triangle E over I and R, and power triangle P over E and I](images/ohms-law.svg)
 
 **Worked examples** (the same shape as the exam questions):
 
@@ -91,6 +93,8 @@ Decibels (dB) describe a *change* in power. One rule covers every pool question:
 
 - **Battery run time ≈ amp-hours ÷ average current.** A 20 Ah battery powering a radio that averages 2 A lasts about 10 hours.
 - **Using a multimeter:** to measure voltage, touch the probes across the part (in parallel). To measure current, the meter must be in the path of the current (in series). Measure resistance only with the power off.
+
+![A voltmeter connected across a resistor in parallel; an ammeter inserted in series](images/meter-connections.svg)
 
 ## Must-know summary
 

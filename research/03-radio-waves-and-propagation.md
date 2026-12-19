@@ -17,6 +17,8 @@ Two numbers describe a wave:
 
 Since the speed never changes, packing in more waves per second means each one has to be shorter. **Higher frequency = shorter wavelength.**
 
+![A 28 MHz wave about 10 m long next to a 146 MHz wave about 2 m long](images/wavelength.svg)
+
 ### 2. The one formula
 
 > **wavelength in meters = 300 ÷ frequency in MHz**
@@ -49,6 +51,8 @@ Everything above 50 MHz, plus small parts of HF. The band edges, power limits an
 **VHF and UHF go in straight lines**, so their range is set by what each antenna can "see". The **radio horizon** is a little farther than the visible horizon, because the air bends radio waves slightly. These signals normally pass right through the upper atmosphere and don't come back. Raising the antenna helps more than adding power.
 
 **HF bounces.** The **ionosphere** is a layer of electrically charged air, 50 to 400 km up. It bends HF signals back down to Earth, so they can hop across a continent or an ocean. It works best when the sun is active: near the peak of the 11-year **sunspot cycle**, 10 m (and sometimes 6 m) opens for long distances, mostly in daytime.
+
+![VHF travels in a straight line to the horizon; HF bends back from the ionosphere and hops far](images/propagation.svg)
 
 ### 6. When VHF goes much farther than normal
 

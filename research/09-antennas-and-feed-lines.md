@@ -33,6 +33,8 @@ An antenna can't create power, but it can **aim** it. **Gain** is how much stron
 - A **Yagi** (a "beam", the rooftop TV-antenna shape) concentrates the signal in one direction. It has the most gain of the common types.
 - A **5/8-wave** whip has a little more gain than a 1/4-wave whip.
 
+![Top view: a dipole radiates broadside in two lobes; a Yagi focuses one lobe forward](images/antenna-patterns.svg)
+
 How the antenna is mounted also sets its **polarization**; see [Radio waves and propagation, section 7](03-radio-waves-and-propagation.md#7-why-signals-fade).
 
 ## 4. Feed line
@@ -52,6 +54,8 @@ If the antenna's impedance doesn't match the feed line's, part of the power **bo
 | 1:1 | Perfect match |
 | About 2:1 or lower | Fine for most radios |
 | 4:1 | Clear mismatch; fix the antenna or connections |
+
+![Matched antenna: all power goes out. Mismatched antenna: part of the power reflects back to the radio](images/swr.svg)
 
 What high SWR does: modern radios **reduce their power** to protect their output transistors, and the feed line wastes more power as heat. An SWR reading that **jumps around** usually means a loose connection.
 
