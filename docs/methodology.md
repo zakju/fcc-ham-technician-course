@@ -8,7 +8,7 @@ The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks
 
 | Layer | Cards | Purpose | After the exam |
 |---|---|---|---|
-| Core | 81 notes, hand-written | Concepts, rules and formulas worth keeping. Each lists the pool questions it explains (365 of 409 covered). | Keep reviewing |
+| Core | 81 notes, hand-written | Concepts, rules and formulas worth keeping. Each lists the pool questions it explains (336 of the 380 pool notes covered). | Keep reviewing |
 | Pool | 380 notes, generated | Exam questions, options scrambled so letters can't be learned. 29 are left out because knowing another question answers them (see below). | Suspend |
 
 ## Redundant questions
@@ -28,7 +28,7 @@ A pool question is left out of the deck when knowing another question, or a core
    - Maximum reviews/day: 9999 (never let reviews pile up).
    - FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
    - New card order: *deck order*, so sections come in order and each shows its Core cards before its questions.
-2. **Sections:** the deck has 10 numbered subjects split into 35 numbered sections, one per pool group, with about 11–20 cards each; one exam question comes from each. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
+2. **Sections:** the deck has 10 numbered subjects split into 35 numbered sections, one per pool group, with 8–18 cards each; one exam question comes from each. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
 3. **Lessons first:** before a section that has a [lesson](../research/README.md), read it once (5–10 minutes). Anki is for remembering, not first understanding.
 4. **Order:** follow the numbers, or start with subject 5, Electrical principles: Ohm's law and units make subjects 6, 7 and 9 much easier.
 5. **Daily:** clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.

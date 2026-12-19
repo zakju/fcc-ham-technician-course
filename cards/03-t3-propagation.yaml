@@ -34,14 +34,14 @@ notes:
     type: concept
     prompt: "Why does a VHF signal change a lot when you move the antenna a few feet, or flutter while driving?"
     answer: "Multipath: the signal arrives by several paths that add or cancel. The rapid flutter while mobile is called picket fencing. For data, it raises error rates."
-    source: "Pool T3A01, T3A06, T3A08, T3A10"
+    source: "Pool T3A01, T3A05, T3A06, T3A08, T3A10"
     pool: [T3A01, T3A06, T3A08, T3A10, T3A05]
 
   - id: t3-modes
     type: concept
     prompt: "Name the VHF propagation modes and when they happen."
     answer: "Sporadic E: occasional strong signals on 10, 6 and 2 m. Tropospheric ducting: temperature inversions, about 300 miles. Meteor scatter: best on 6 m. Aurora: raspy, distorted signals. F-region skip on 10 m: daytime near sunspot peak."
-    source: "Pool T3C03–T3C10"
+    source: "Pool T3C03, T3C04, T3C06–T3C10"
     pool: [T3C03, T3C04, T3C06, T3C07, T3C08, T3C09, T3C10]
 
   - id: t3-polarization

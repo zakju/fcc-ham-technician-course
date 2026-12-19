@@ -345,14 +345,16 @@ def build(out: Path, report: bool) -> int:
     pkg.write_to_file(out)
     print(f"Wrote {counts['core']} core notes and {counts['pool']} pool notes to {out} "
           f"({len(redundant)} redundant pool questions left out)")
-    print(f"Core cards explain {len(covered)} of {len(questions)} pool questions "
-          f"({100 * len(covered) // len(questions)}%)")
+    kept = [q for q in questions if q not in redundant]
+    explained = sum(q in covered for q in kept)
+    print(f"Core cards explain {explained} of the {len(kept)} pool questions in the deck "
+          f"({100 * explained // len(kept)}%)")
     if fig_missing:
         print(f"Note: figures {', '.join(sorted(fig_missing))} not found in pool/figures/; "
               "run build/fetch_figures.py")
     if report:
         for sid in SUB_ORDER:
-            missing = sorted(q for q in questions if q[:2] == sid and q not in covered)
+            missing = sorted(q for q in kept if q[:2] == sid and q not in covered)
             print(f"  {sid}: {len(missing)} without a core card: {' '.join(missing)}")
     return 0
 

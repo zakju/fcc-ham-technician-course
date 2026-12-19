@@ -11,8 +11,8 @@ notes:
     type: concept
     prompt: "What do a mixer, an oscillator, a VFO, a transverter and modulation do?"
     answer: "Mixer: converts a signal to another frequency. Oscillator: generates a signal at one frequency. VFO: sets the receive and transmit frequency. Transverter: moves a transceiver to another band. Modulation: combines speech with the RF carrier."
-    extra: "Transceiver = receiver + transmitter. PTT switches to transmit when grounded. An RF power amplifier raises output power."
-    source: "Pool T7A02, T7A03, T7A05–T7A08, T7A10, T7A11"
+    extra: "Transceiver = receiver + transmitter. PTT switches to transmit when grounded. An RF power amplifier raises output power; its SSB/CW-FM switch sets the amplifier for the selected mode."
+    source: "Pool T7A02, T7A03, T7A05–T7A11"
     pool: [T7A02, T7A03, T7A05, T7A06, T7A07, T7A08, T7A10, T7A11, T7A09]
 
   - id: t7-swr

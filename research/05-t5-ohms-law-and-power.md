@@ -12,7 +12,7 @@ Picture water flowing through a hose:
 - **Current** is how much water flows. Unit: ampere, or amp (A). Symbol: **I**.
 - **Resistance** is how narrow the hose is. Unit: ohm (Ω). Symbol: **R**.
 
-More pressure pushes more flow. A narrower hose lets less through. Current only flows when there is a voltage *difference* between two points. That's why the formulas use E, I and R.
+More pressure pushes more flow. A narrower hose lets less through. Current only flows when there is a voltage *difference* between two points. The letters E (electromotive force) and I (intensity) are traditional; R is resistance.
 
 ## 2. Ohm's law
 
@@ -59,6 +59,7 @@ Each step is ×1000. Moving one step means moving the decimal point three places
 | Prefix | Means | Example |
 |---|---|---|
 | pico (p) | one trillionth (10⁻¹²) | 1,000,000 pF = 1 µF |
+| nano (n) | one billionth (10⁻⁹) | 1 nF = 1000 pF |
 | micro (µ) | one millionth (10⁻⁶) | 1 µV = 0.000001 V |
 | milli (m) | one thousandth (10⁻³) | 1.5 A = 1500 mA |
 | kilo (k) | thousand (10³) | 3.525 MHz = 3525 kHz |

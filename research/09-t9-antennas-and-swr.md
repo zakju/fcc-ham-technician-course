@@ -27,7 +27,7 @@ An antenna can't create power, but it can **aim** it. **Gain** is how much stron
 - A **Yagi** (a "beam", the rooftop TV-antenna shape) concentrates the signal in one direction. It has the most gain of the common types.
 - A **5/8-wave** whip has a little more gain than a 1/4-wave whip.
 
-**Polarization** is the direction the antenna's electric field points, set by how the antenna is mounted: vertical for FM and repeaters, horizontal for long-distance SSB and Morse on VHF/UHF.
+How the antenna is mounted also sets its **polarization**; see [radio waves, section 7](03-t3-waves-and-propagation.md#7-why-signals-fade).
 
 ## 4. Feed line
 
@@ -64,4 +64,4 @@ Tools:
 - SWR 1:1 is perfect; high SWR makes the radio cut its power.
 
 **Related cards:** [cards/09-t9-antennas.yaml](../cards/09-t9-antennas.yaml) (all); `t7-swr`, `t7-dummy-load` and `t7-coax-care` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml); `t3-polarization` in [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml).
-**Sources:** pool groups T9A, T9B, T7C, T3A ([pool](../pool/technician-2026-2030.txt)). The 468 rule is standard practice, not a pool fact.
+**Sources:** pool groups T9A, T9B, T7C, T3A ([pool](../pool/technician-2026-2030.txt)). The 468 rule and the 2:1 SWR guideline are standard practice, not pool facts.

@@ -41,7 +41,7 @@ notes:
   - id: t6-switches
     type: fact
     text: "An SPDT switch connects {{c1::one circuit to either of two others}}. SPST simply opens or closes one circuit."
-    source: "Pool T6A08, T6A09"
+    source: "Pool T6A08"
     pool: [T6A08]
 
   - id: t6-misc

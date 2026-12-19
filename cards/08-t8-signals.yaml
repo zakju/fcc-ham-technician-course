@@ -20,8 +20,8 @@ notes:
     type: concept
     prompt: "Key facts for working amateur satellites?"
     answer: "LEO = low Earth orbit, about 100 minutes per orbit. Doppler shift changes the frequency as it passes. U/V mode = uplink 70 cm, downlink 2 m. Use just enough power that your downlink is about as strong as the beacon; too much blocks others. Spin fading comes from the satellite rotating."
-    extra: "The beacon sends telemetry (health and status), which anyone may receive. Tracking programs take Keplerian elements and show passes, position and Doppler. Satellites use SSB, FM and CW/data; any amateur allowed on the uplink frequency can operate."
-    source: "Pool T8B01–T8B12, T1E02"
+    extra: "The beacon sends telemetry (health and status), which anyone may receive. Tracking programs take Keplerian elements and show passes, position and Doppler. Satellites use SSB, FM and CW/data; any amateur allowed on the uplink frequency can operate, and any Technician or higher may contact the ISS."
+    source: "Pool T8B01–T8B12, T1B02, T1E02"
     pool: [T8B01, T8B02, T8B03, T8B04, T8B05, T8B06, T8B07, T8B08, T8B09, T8B10, T8B11, T8B12, T1E02, T1B02]
 
   - id: t8-digital-modes

@@ -16,7 +16,7 @@ notes:
     formula: "P = E × I  (watts = volts × amps)"
     example: "13.8 V × 10 A = 138 W. Current for 120 W at 12 V: 120 ÷ 12 = 10 A."
     extra: "Power is the rate at which energy is used, measured in watts."
-    source: "Pool T5C08–T5C11, T5A10"
+    source: "Pool T5A02, T5A10, T5C08–T5C11"
     pool: [T5C08, T5C09, T5C10, T5C11, T5A10, T5A02]
     tags: [life]
 

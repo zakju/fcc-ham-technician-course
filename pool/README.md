@@ -8,7 +8,7 @@
 | Source SHA-256 | `c3bb9ebf46730a9812ae854d12a93f07b7a38f521441e51c451e917ccb9e3a54` |
 | Text SHA-256 | `c3e474c53d3e78f5bea574c3173a411b48e6baa7443f1cb05dfa7fe4214c792d` |
 | Includes | Errata of Feb 19 2026 (T1C01, T5A05, T7A09, T0A10) |
-| Valid | July 1, 2026 – June 30, 2030 |
+| Edition and validity | [docs/sources.md](../docs/sources.md) |
 
 **Extraction:** every paragraph of `word/document.xml`, its text runs joined, paragraphs separated by newlines. Nothing else was changed, so the file can be checked against the original.
 
