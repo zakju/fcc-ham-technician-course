@@ -1,6 +1,6 @@
 # FCC Ham Technician Anki: Instructions for Claude
 
-An Anki deck and markdown research notes for studying the FCC Amateur Radio Technician license exam. The structure is set by the study goals, not the engineering methodology of the project repositories.
+An Anki deck and markdown lessons for studying the FCC Amateur Radio Technician license exam. The structure is set by the study goals, not the engineering methodology of the project repositories.
 
 ## Working rules
 
