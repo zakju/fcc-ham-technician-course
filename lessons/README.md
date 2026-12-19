@@ -1,6 +1,6 @@
 # Lessons
 
-**Read these on the website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)**
+**Read these on the website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)** <!-- repo-only -->
 
 Read a lesson once before starting its section of the Anki deck; the cards then review the same ideas. Each lesson ends with a must-know summary and five self-check questions.
 

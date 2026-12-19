@@ -5,6 +5,7 @@ site shows into build/site_src/ (gitignored) and adapts them for MkDocs:
 
 - links to files the site doesn't include (cards, the pool text, ...) point to GitHub
 - links to a folder point to that folder's README
+- lines marked <!-- repo-only --> (such as the link to the website itself) are dropped
 - the lessons overview (lessons/README.md) is the home page; the repository README is not part of the site
 - <details> answer blocks become collapsible admonitions
 
@@ -76,6 +77,7 @@ def main():
         text = (ROOT / page).read_text(encoding="utf-8")
         text = LINK.sub(lambda m: m.group(1) + rewrite_link(m.group(2), page, pages) + m.group(3), text)
         text = DETAILS.sub(details_to_admonition, text)
+        text = "\n".join(l for l in text.split("\n") if not l.rstrip().endswith("<!-- repo-only -->"))
         dest = OUT / dest_of(page)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")
