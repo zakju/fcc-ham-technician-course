@@ -49,6 +49,4 @@ Then book a session with a volunteer examiner team. Exam and FCC application fee
 
 ## What gets measured
 
-- Practice-exam scores over time, by subelement
-- Total study time (Anki stats) until ready
-- Final exam score
+See [Evaluating the course](../README.md#evaluating-the-course) in the README.

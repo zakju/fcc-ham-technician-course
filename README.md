@@ -2,7 +2,22 @@
 
 An Anki deck for the FCC Amateur Radio **Technician** exam (Element 2), built from the official 2026–2030 NCVEC question pool ([sources](docs/sources.md)).
 
-**The experiment:** pass the exam with as little study time as possible, while still learning the concepts that stay useful long after it: Ohm's law, RF and electrical safety, how repeaters and antennas work, and what you're allowed to do on the air.
+## Goal
+
+1. **Pass the Technician exam:** at least 26 of 35 correct ([exam numbers](docs/methodology.md#the-exam-in-numbers)).
+2. **Spend as little study time as possible** getting there.
+3. **Keep the concepts that stay useful after the exam:** Ohm's law, RF and electrical safety, how repeaters and antennas work, and what is allowed on the air.
+
+## Evaluating the course
+
+The course works if it meets all three goals. Each is checked with a number:
+
+| Goal | Measure | Where it's recorded | Result |
+|---|---|---|---|
+| Pass | Final exam score, and whether the [ready criteria](docs/methodology.md#ready-criteria) predicted it | This table | Not recorded |
+| Little time | Total study time and days from first card to ready (Anki stats) | This table | Not recorded |
+| Readiness | Practice-exam scores over time, by subelement | [practice-log/](practice-log/) | Not recorded |
+| Lasting concepts | Core card retention (Anki stats, `tag:core`) 3 and 12 months after the exam | This table | Not recorded |
 
 ## How it works
 
