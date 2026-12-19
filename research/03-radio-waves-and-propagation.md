@@ -78,5 +78,39 @@ If buildings block your path to a repeater, try aiming at something that **refle
 - VHF/UHF: line of sight. HF: bounces off the ionosphere.
 - Sporadic E (10/6/2 m), ducting (temperature inversion), meteor scatter (6 m), aurora (raspy).
 
+## Check yourself
+
+Answer each one aloud before opening it.
+
+<details><summary>What is the wavelength of a 50 MHz signal?</summary>
+
+300 ÷ 50 = **6 m**, which is why it's called the 6-meter band.
+
+</details>
+
+<details><summary>Is 146 MHz HF, VHF or UHF?</summary>
+
+**VHF** (30–300 MHz).
+
+</details>
+
+<details><summary>Why can a 10 m signal cross an ocean when a 2 m signal stops near the horizon?</summary>
+
+10 m (HF) can **bend back off the ionosphere**; 2 m (VHF) normally passes through it.
+
+</details>
+
+<details><summary>A VHF signal fades in and out as you move the antenna a few feet. What's happening?</summary>
+
+**Multipath**: copies of the signal add or cancel in different spots.
+
+</details>
+
+<details><summary>Your friend's antenna is vertical and yours is horizontal on a direct VHF path. What happens?</summary>
+
+The signal is **much weaker**. Match polarization.
+
+</details>
+
 **Related cards:** [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml) (all), `t1-bands` and `t1-tech-privileges` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml).
 **Sources:** 47 CFR [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305); pool groups T3A–T3C, T1B ([pool](../pool/technician-2026-2030.txt)).

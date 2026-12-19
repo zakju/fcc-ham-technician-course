@@ -15,6 +15,12 @@ An antenna works best on the frequency where its length is a set fraction of the
 - **Half-wave dipole** (a wire split in the middle, fed at the center): length in feet ≈ **468 ÷ frequency in MHz**.
 - **Quarter-wave vertical** (a single upright rod): half of that. On 2 m (146 MHz) it comes to about **19 inches**, the classic car antenna.
 
+| Antenna | Working | Length |
+|---|---|---|
+| Half-wave dipole for 28.4 MHz (10 m) | 468 ÷ 28.4 | about 16.5 ft |
+| Half-wave dipole for 146 MHz (2 m) | 468 ÷ 146 | about 3.2 ft |
+| Quarter-wave vertical for 146 MHz | 3.2 ft ÷ 2 | about 1.6 ft, or 19 inches |
+
 Making an antenna **shorter raises** its resonant frequency; making it longer lowers it. Trimming is how antennas are tuned.
 
 A **loading coil** makes a short antenna act as if it were longer. A handheld radio's flexible rubber antenna is short and loaded, so it's **inefficient**. Inside a car it's worse, because the metal body blocks the signal. An outside antenna makes a big difference.
@@ -62,6 +68,40 @@ Tools:
 - Gain = focusing in one direction. Yagi = most gain. Dipole = strongest broadside.
 - Coax is 50 ohms; loss rises with frequency; RG-213 beats RG-58.
 - SWR 1:1 is perfect; high SWR makes the radio cut its power.
+
+## Check yourself
+
+Answer each one aloud before opening it.
+
+<details><summary>A dipole resonates a little below the frequency you want. Lengthen it or shorten it?</summary>
+
+**Shorten** it. Shorter raises the resonant frequency.
+
+</details>
+
+<details><summary>Does a high-gain antenna put out more power than the radio sends it?</summary>
+
+No. It **focuses** the same power in one direction.
+
+</details>
+
+<details><summary>The SWR reading jumps around while the wind blows. Likely cause?</summary>
+
+A **loose connection** in the antenna or feed line.
+
+</details>
+
+<details><summary>Which loses less at the same frequency, RG-58 or RG-213?</summary>
+
+**RG-213**, the thicker cable.
+
+</details>
+
+<details><summary>Why does a modern radio cut its power when SWR is high?</summary>
+
+To **protect its output transistors** from the reflected power.
+
+</details>
 
 **Related cards:** [cards/09-t9-antennas.yaml](../cards/09-t9-antennas.yaml) (all); `t7-swr`, `t7-dummy-load` and `t7-coax-care` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml); `t3-polarization` in [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml).
 **Sources:** pool groups T9A, T9B, T7C, T3A ([pool](../pool/technician-2026-2030.txt)). The 468 rule and the 2:1 SWR guideline are standard practice, not pool facts.

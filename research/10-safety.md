@@ -62,5 +62,39 @@ Touching an antenna while it transmits can cause a painful **RF burn**.
 - Never climb alone; stay 10 feet from power lines even if the antenna falls.
 - RF is non-ionizing and heats tissue. Distance, power, frequency and duty cycle decide exposure; the licensee is responsible.
 
+## Check yourself
+
+Answer each one aloud before opening it.
+
+<details><summary>A 5 A fuse keeps blowing. Why not put in a 20 A fuse?</summary>
+
+The wiring could carry **too much current and start a fire**. Find the fault instead.
+
+</details>
+
+<details><summary>The power supply is unplugged. Is it safe to reach inside?</summary>
+
+Not yet. Its **filter capacitors can still hold a charge**; discharge them first.
+
+</details>
+
+<details><summary>How far from a power line should an antenna go?</summary>
+
+Far enough that **if it falls, no part comes within 10 feet** of the line.
+
+</details>
+
+<details><summary>You cut your transmit time in half. What happens to the allowed power density?</summary>
+
+It **doubles**, because exposure is averaged over time.
+
+</details>
+
+<details><summary>Who is responsible for keeping people below RF exposure limits?</summary>
+
+The **station licensee**.
+
+</details>
+
 **Related cards:** [cards/10-t0-safety.yaml](../cards/10-t0-safety.yaml) (all).
 **Sources:** 47 CFR [1.1310](https://www.ecfr.gov/current/title-47/section-1.1310), [97.13(c)](https://www.ecfr.gov/current/title-47/section-97.13); pool groups T0A–T0C ([pool](../pool/technician-2026-2030.txt)).

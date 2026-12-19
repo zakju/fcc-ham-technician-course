@@ -10,7 +10,7 @@ Short lessons for the topics that need understanding, not just memory. Read a le
 | 9 | [Antennas and feed lines](09-antennas-and-feed-lines.md) |
 | 10 | [Safety](10-safety.md) |
 
-Each lesson file is named after its Anki subject and shares its number with the card file in [cards/](../cards/). Each one starts with what it teaches and ends with a must-know summary and its related cards.
+Each lesson file is named after its Anki subject and shares its number with the card file in [cards/](../cards/). Each one starts with what it teaches and ends with a must-know summary, a few self-check questions and its related cards.
 
 Subjects without a lesson (1, 4, 6, 7, 8) are mostly memorization; their core cards and pool questions carry them.
 

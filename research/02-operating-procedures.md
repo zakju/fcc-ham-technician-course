@@ -65,5 +65,39 @@ A **hotspot** is a small personal box that connects your digital radio to these 
 - Their call first, then yours. Identify every 10 minutes and at the end.
 - DMR: code plug, color code, talkgroup.
 
+## Check yourself
+
+Answer each one aloud before opening it.
+
+<details><summary>A 2 m repeater outputs on 147.000 MHz with a plus offset. Where does it listen?</summary>
+
+147.000 + 0.600 = **147.600 MHz**.
+
+</details>
+
+<details><summary>You hear a repeater clearly, but it never comes back when you key up. What two settings do you check first?</summary>
+
+The **offset** (direction and amount), then the **CTCSS tone**.
+
+</details>
+
+<details><summary>You want to call your friend directly on 2 m FM without a repeater. Where do you start?</summary>
+
+On the **simplex calling frequency, 146.520 MHz**, then move to another simplex channel.
+
+</details>
+
+<details><summary>In what order do you say the call signs when calling a specific station?</summary>
+
+**Their call first, then yours.**
+
+</details>
+
+<details><summary>What three things does a DMR code plug set?</summary>
+
+Frequency, **color code** and **talkgroups**.
+
+</details>
+
 **Related cards:** `t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr` and `t2-q-signals` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml); `t1-repeater` and `t1-station-id` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml); `t4-squelch` in [cards/04-t4-station.yaml](../cards/04-t4-station.yaml).
 **Sources:** 47 CFR [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.205](https://www.ecfr.gov/current/title-47/section-97.205); pool groups T2A, T2B, T4A10, T4B ([pool](../pool/technician-2026-2030.txt)).
