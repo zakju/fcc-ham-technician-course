@@ -4,7 +4,7 @@
 
 ## How this differs from the Part 107 deck
 
-The [Part 107 deck](https://github.com/zakju/part-107-anki) keeps question banks out of Anki, because the FAA test isn't drawn from a public bank. The ham exam is: every question comes word for word from the public, 409-question NCVEC pool. Drilling the pool is therefore the shortest path to passing, and leaving it out would cost time for no benefit. What the pool doesn't give you is understanding, so a small set of core cards carries that.
+The [Part 107 deck](https://github.com/zakju/part-107-course) keeps question banks out of Anki, because the FAA test isn't drawn from a public bank. The ham exam is: every question comes word for word from the public, 409-question NCVEC pool. Drilling the pool is therefore the shortest path to passing, and leaving it out would cost time for no benefit. What the pool doesn't give you is understanding, so a small set of core cards carries that.
 
 | Layer | Cards | Purpose | After the exam |
 |---|---|---|---|
