@@ -47,9 +47,8 @@ extra_css:
   - stylesheets/extra.css
 
 nav:
-  - Home: README.md
+  - Overview: index.md
   - Lessons:
-      - Overview: lessons/README.md
       - "1. FCC rules": lessons/01-fcc-rules.md
       - "2. Operating procedures": lessons/02-operating-procedures.md
       - "3. Radio waves and propagation": lessons/03-radio-waves-and-propagation.md
