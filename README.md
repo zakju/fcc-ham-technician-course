@@ -18,7 +18,7 @@ The deck is split into small sections, one per pool topic. In each section the C
 | Folder | Contents |
 |---|---|
 | [cards/](cards/) | Core cards, one file per subelement (`01-t1-rules.yaml` … `10-t0-safety.yaml`), plus optional one-line explanations for pool questions |
-| [research/](research/) | Short lessons for the concept-heavy subelements, numbered like their card files |
+| [research/](research/) | Short lessons for the concept-heavy subelements, named after their Anki subjects |
 | [pool/](pool/) | The official pool text, verbatim, and its provenance |
 | [practice-log/](practice-log/) | Practice-exam scores and misses |
 | [docs/](docs/) | Methodology, sources, AI use |

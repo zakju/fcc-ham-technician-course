@@ -28,7 +28,7 @@ Since the speed never changes, packing in more waves per second means each one h
 | 50 MHz | 300 ÷ 50 | 6 m | 6-meter band |
 | 28 MHz | 300 ÷ 28 | about 10 m | 10-meter band |
 
-That's why ham bands are named in meters. Antennas are cut to fractions of a wavelength too (see [antennas and SWR](09-t9-antennas-and-swr.md)).
+That's why ham bands are named in meters. Antennas are cut to fractions of a wavelength too (see [antennas and SWR](09-antennas-and-feed-lines.md)).
 
 ### 3. HF, VHF and UHF
 
