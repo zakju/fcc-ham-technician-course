@@ -82,3 +82,5 @@ python build/make_site.py && mkdocs serve    # live preview at http://127.0.0.1:
 ```
 
 On every push to `main`, [.github/workflows/pages.yml](../.github/workflows/pages.yml) builds the site and deploys it to GitHub Pages. It needs one setting: **Settings → Pages → Source: GitHub Actions**. GitHub Pages for a private repository needs a paid GitHub plan, and the published site is public either way.
+
+To show the link at the top of the repository page: click the gear next to **About** on the repository's main page and tick **Use your GitHub Pages website**.

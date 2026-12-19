@@ -2,6 +2,8 @@
 
 Short lessons that teach the important material before the cards drill it. Read a lesson once before starting its Anki subject; the cards then review the same ideas.
 
+These lessons are also published as a website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/).
+
 | Anki subject | Lesson |
 |---|---|
 | 1 | [FCC rules](01-fcc-rules.md) |

@@ -2,6 +2,8 @@
 
 An Anki deck for the FCC Amateur Radio **Technician** exam (Element 2), built from the official 2026–2030 NCVEC question pool ([sources](docs/sources.md)).
 
+**Read the lessons as a website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)**, with search, dark mode and clickable self-checks. (How the site is built, and how to show this link under **About** on the repository page: [build/README.md](build/README.md#website).)
+
 ## Goal
 
 1. **Pass the Technician exam:** at least 26 of 35 correct ([exam numbers](docs/methodology.md#the-exam-in-numbers)).
@@ -48,8 +50,6 @@ python build/build_deck.py       # → dist/ham-technician.apkg
 ```
 
 Import the `.apkg` into Anki. Re-importing an updated build updates cards and keeps your review history.
-
-**Website:** the lessons can also be read as a website, with search and dark mode, at [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/) once GitHub Pages is turned on (how it is built: [build/README.md](build/README.md#website)).
 
 ## Status
 
