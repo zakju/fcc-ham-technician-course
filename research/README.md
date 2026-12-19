@@ -1,9 +1,10 @@
 # Lessons
 
-Short lessons for the topics that need understanding, not just memory. Read a lesson once before starting its Anki subject; the cards then review the same ideas.
+Short lessons that teach the important material before the cards drill it. Read a lesson once before starting its Anki subject; the cards then review the same ideas.
 
 | Anki subject | Lesson |
 |---|---|
+| 1 | [FCC rules](01-fcc-rules.md) |
 | 2 | [Operating procedures](02-operating-procedures.md) |
 | 3 | [Radio waves and propagation](03-radio-waves-and-propagation.md) |
 | 5 | [Electrical principles](05-electrical-principles.md) (also helps 6, 7 and 9) |
@@ -12,7 +13,7 @@ Short lessons for the topics that need understanding, not just memory. Read a le
 
 Each lesson file is named after its Anki subject and shares its number with the card file in [cards/](../cards/). Each one starts with what it teaches and ends with a must-know summary, a few self-check questions and its related cards.
 
-Subjects without a lesson (1, 4, 6, 7, 8) are mostly memorization; their core cards and pool questions carry them.
+Subjects without a lesson (4, 6, 7, 8) are mostly short facts; their core cards and pool questions carry them.
 
 ## Conventions
 

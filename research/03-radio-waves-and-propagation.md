@@ -1,6 +1,6 @@
 # Radio waves and propagation
 
-Read this before Anki subject 3 (Radio waves and propagation). The band facts also help with subject 1, section 2 (Frequencies, bands and power).
+Read this before Anki subject 3 (Radio waves and propagation). Band edges and privileges are in the [FCC rules](01-fcc-rules.md) lesson.
 
 **After this lesson you can:** convert between frequency and wavelength, name the HF, VHF and UHF ranges, and explain why some signals stop at the horizon while others cross oceans.
 
@@ -40,10 +40,7 @@ That's why ham bands are named in meters. Antennas are cut to fractions of a wav
 
 ### 4. Where Technicians can transmit
 
-- **Everything above 50 MHz.** The busiest bands are 6 m (50–54 MHz), 2 m (144–148 MHz) and 70 cm (420–450 MHz).
-- **On HF:** voice only on 10 m, from 28.300 to 28.500 MHz, plus Morse code on parts of 80, 40, 15 and 10 m.
-
-To check whether a frequency is in a band, compare it with the band edges: 52.525 MHz is inside 6 m, and 146.52 MHz is inside 2 m.
+Everything above 50 MHz, plus small parts of HF. The band edges, power limits and HF segments are in [FCC rules, section 3](01-fcc-rules.md#3-where-and-how-loud).
 
 ## Part 2: How far signals go
 

@@ -42,7 +42,7 @@ Many repeaters ignore any signal that doesn't carry the right access code. The c
 1. **Listen first** to make sure the frequency isn't in use.
 2. **To reach a specific station:** say their call sign, then yours ("[their call], this is [your call]").
 3. **To find anyone:** say your call sign followed by "listening".
-4. **Identify** with your call sign at least every 10 minutes and when you finish.
+4. **Identify** with your call sign on schedule ([FCC rules, section 4](01-fcc-rules.md#4-identifying-your-station)).
 5. **If someone says your audio is distorted,** hold the mic a little farther away. Talking too loudly on FM makes the audio break up.
 
 The **squelch** control mutes the speaker when no one is talking. To hear a very weak station, turn the squelch down until you hear constant background noise.
@@ -62,7 +62,7 @@ A **hotspot** is a small personal box that connects your digital radio to these 
 - 2 m offset 600 kHz; 70 cm offset 5 MHz.
 - Can hear it but can't get in: check offset, then tone.
 - 146.520 MHz = 2 m simplex calling frequency.
-- Their call first, then yours. Identify every 10 minutes and at the end.
+- Their call first, then yours.
 - DMR: code plug, color code, talkgroup.
 
 ## Check yourself
