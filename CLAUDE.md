@@ -1,4 +1,4 @@
-# FCC Ham Technician Anki: Instructions for Claude
+# FCC Ham Technician Course: Instructions for Claude
 
 An Anki deck and markdown lessons for studying the FCC Amateur Radio Technician license exam. The structure is set by the study goals, not the engineering methodology of the project repositories.
 
@@ -14,7 +14,7 @@ An Anki deck and markdown lessons for studying the FCC Amateur Radio Technician 
 - **No first person** anywhere in the repository (no "I", "my", "we", "our"). Write in plain, professional third person, so the repository reads as a portfolio and can become a group project.
 - **One fact, one place:** state each fact once and link to it elsewhere; avoid repeating content across files.
 - **Cite sources** for every finding, using the file's source list.
-- Before committing, check that every relative link resolves and that no file contradicts another.
+- Before committing, check that every relative link resolves (`python build/check_links.py`) and that no file contradicts another.
 
 ## Publishing safely
 

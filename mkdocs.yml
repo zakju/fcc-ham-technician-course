@@ -64,6 +64,6 @@ nav:
   - Taking the exam: docs/taking-the-exam.md
   - About:
       - Sources: docs/sources.md
-      - The question pool: pool/README.md
+      - The question pool: docs/question-pool.md
       - AI use: docs/ai-use.md
-      - Build: build/README.md
+      - Build: docs/build.md

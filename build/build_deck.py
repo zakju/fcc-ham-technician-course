@@ -16,7 +16,7 @@ Usage:
     python build/build_deck.py --report    # also list pool questions no core card covers
 
 Every note has a stable id, so re-importing an updated build updates cards and keeps
-review history. See build/README.md for the card schema.
+review history. See docs/build.md for the card schema.
 """
 import argparse
 import html
@@ -209,12 +209,13 @@ def ref_html(refs: str) -> str:
 def figure_html(fig, media, warnings):
     if not fig:
         return ""
-    path = FIGURES / f"{fig}.jpg"
-    if path.exists():
-        media.add(str(path))
-        return f'<img src="{path.name}">'
+    for ext in ("png", "jpg"):
+        path = FIGURES / f"{fig}.{ext}"
+        if path.exists():
+            media.add(str(path))
+            return f'<img src="{path.name}">'
     warnings.add(fig)
-    return f"<i>See figure {fig} in the pool's diagrams PDF (run build/fetch_figures.py to add it).</i>"
+    return f"<i>See figure {fig} in the pool's diagrams PDF.</i>"
 
 
 def home_group(card, sid):
@@ -350,8 +351,7 @@ def build(out: Path, report: bool) -> int:
     print(f"Core cards explain {explained} of the {len(kept)} pool questions in the deck "
           f"({100 * explained // len(kept)}%)")
     if fig_missing:
-        print(f"Note: figures {', '.join(sorted(fig_missing))} not found in pool/figures/; "
-              "run build/fetch_figures.py")
+        print(f"Note: figures {', '.join(sorted(fig_missing))} not found in pool/figures/")
     if report:
         for sid in SUB_ORDER:
             missing = sorted(q for q in kept if q[:2] == sid and q not in covered)

@@ -2,22 +2,13 @@
 
 Short lessons and an Anki deck for passing the FCC Amateur Radio **Technician** exam, built from the official 2026–2030 question pool.
 
-## 👉 [Open the course website](https://zakju.github.io/fcc-ham-technician-course/)
+## 📖 [Open the course website](https://zakju.github.io/fcc-ham-technician-course/)
 
-All ten lessons, with diagrams, search and self-check questions: **[zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)**
-
-## How to study
-
-1. **Read a lesson** on the website (5–10 minutes).
-2. **Study the matching section** of the Anki deck until its cards are no longer new.
-3. **Take practice exams** from about day 10 to check readiness.
-4. **Book the exam** once the [ready criteria](docs/taking-the-exam.md#1-before-booking) are met.
-
-Anki settings and the daily routine are under [Using the deck](#using-the-deck).
+All ten lessons, with diagrams, search and self-check questions. The website's home page explains [how to study](https://zakju.github.io/fcc-ham-technician-course/#how-to-study); the Anki settings and daily routine are under [Using the deck](#using-the-deck).
 
 ## Goal
 
-1. **Pass the Technician exam:** at least 26 of 35 correct ([Taking the exam](docs/taking-the-exam.md)).
+1. **Pass the Technician exam** ([format and passing score](docs/taking-the-exam.md#at-a-glance)).
 2. **Spend as little study time as possible** getting there.
 3. **Keep the concepts that stay useful after the exam:** Ohm's law, RF and electrical safety, how repeaters and antennas work, and what is allowed on the air.
 
@@ -36,7 +27,7 @@ pip install -r build/requirements.txt
 python build/build_deck.py       # → dist/ham-technician.apkg
 ```
 
-Import the `.apkg` into Anki. Importing a newer build keeps the review history. Details, including the optional pool diagrams, are in [build/README.md](build/README.md).
+Import the `.apkg` into Anki. Importing a newer build keeps the review history. Details are in [docs/build.md](docs/build.md).
 
 ## Using the deck
 
@@ -53,13 +44,13 @@ Every exam question comes word for word from the public question pool, so the de
 
 - New cards/day: **40**. The deck is about 480 cards, so this introduces everything in about two weeks.
 - Maximum reviews/day: 9999 (never let reviews pile up).
-- FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
+- FSRS on, desired retention **0.85** while preparing. That is above the [passing score](docs/taking-the-exam.md#at-a-glance), and lower retention means fewer reviews.
 - New card order: *deck order*, so sections come in order and each shows its core cards before its questions.
 
 **Routine:**
 
-1. The deck has 10 subjects split into 35 sections, one per pool group, with 8–18 cards each; one exam question comes from each section. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
-2. Read a subject's lesson once before starting it. Follow the numbers, or start with subject 5, Electrical principles: Ohm's law and units make subjects 6, 7 and 9 much easier.
+1. The deck has 10 subjects split into 35 sections, one per pool group, with 8–18 cards each ([how the exam draws from them](docs/taking-the-exam.md#at-a-glance)). A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
+2. Read a subject's lesson once before starting it, in the order the [home page](lessons/README.md#how-to-study) suggests.
 3. Clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
 4. When a pool card won't stick, read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation under `explanations:` in that subject's card file. The 44 pure-trivia questions get no extra cards; just learn the pool card.
 
@@ -71,9 +62,9 @@ Every exam question comes word for word from the public question pool, so the de
 |---|---|
 | [lessons/](lessons/README.md) | The lessons the website is built from |
 | [cards/](cards/) | The deck's hand-written cards, one file per subject |
-| [pool/](pool/README.md) | The official question pool, verbatim |
-| [docs/](docs/) | [Taking the exam](docs/taking-the-exam.md), [sources](docs/sources.md), [AI use](docs/ai-use.md) |
-| [build/](build/README.md) | Deck and website build |
+| [pool/](pool/) | The official question pool, verbatim, and its three diagrams ([about the pool](docs/question-pool.md)) |
+| [docs/](docs/) | [Taking the exam](docs/taking-the-exam.md), [sources](docs/sources.md), [AI use](docs/ai-use.md), [the question pool](docs/question-pool.md), [build](docs/build.md) |
+| [build/](build/) | Deck and website build scripts |
 
 ## License
 

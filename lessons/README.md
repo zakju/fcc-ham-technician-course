@@ -10,7 +10,7 @@ Ten short lessons for passing the FCC Amateur Radio **Technician** exam, and for
 
 1. **Read a lesson.** Each takes 5–10 minutes and ends with a must-know summary and five self-check questions.
 2. **Review it with flashcards**, on the [Flashcards](https://zakju.github.io/fcc-ham-technician-course/flashcards/) page or in the matching subject of the [Anki deck](../README.md#get-the-deck).
-3. **Take practice exams** once most lessons are done, and book the exam when the [ready criteria](../docs/taking-the-exam.md#1-before-booking) are met.
+3. **Take practice exams** and book the exam when the [ready criteria](../docs/taking-the-exam.md#1-before-booking) are met.
 
 [Taking the exam](../docs/taking-the-exam.md) covers the exam itself: the passing score, fees, finding a session, what to bring, retakes, and what happens between passing and the first transmission.
 

@@ -1,7 +1,7 @@
 """Parse the official NCVEC Technician question pool text into Python objects.
 
 The text in pool/technician-2026-2030.txt is extracted verbatim from the NCVEC
-.docx (see pool/README.md). Run this file directly to check the parse:
+.docx (see docs/question-pool.md). Run this file directly to check the parse:
 
     python build/pool.py
 """
