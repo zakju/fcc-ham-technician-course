@@ -1,6 +1,6 @@
 # Sources
 
-All sources are U.S. government works or public domain. When two disagree, the rules win.
+All sources are U.S. government works or public domain, except the VEC pages used for exam logistics. When two disagree, the rules win.
 
 | # | Source | Edition | Link |
 |---|---|---|---|
@@ -10,6 +10,15 @@ All sources are U.S. government works or public domain. When two disagree, the r
 | 2 | Pool diagrams T-1, T-2, T-3 | Same release | [NCVEC](https://ncvec.org/index.php/2026-2030-technician-question-pool) |
 
 The pool text in [pool/](../pool/) is extracted from the Feb 19 2026 .docx, which already includes the errata. See [pool/README.md](../pool/README.md) for how it was extracted and verified.
+
+## Exam and licensing
+
+Sources for [Taking the exam](taking-the-exam.md), checked 20 December 2026:
+
+- 47 CFR Part 97 subpart F (source 1 above): exam elements, VE teams, CSCE credit, fees
+- [FCC: Examinations](https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service/examinations): how exams and license grants work
+- [NCVEC: FCC-certified VECs](https://ncvec.org/index.php/fcc-certified-vecs) and the [HamStudy session finder](https://hamstudy.org/sessions) it links
+- ARRL VEC: [what to bring](https://www.arrl.org/what-to-bring-to-an-exam-session), [exam fees](https://www.arrl.org/arrl-vec-exam-fees), [FCC application fee](https://www.arrl.org/fcc-application-fee), [exam search](https://www.arrl.org/find-an-amateur-radio-license-exam-session)
 
 ## Rule changes to track
 

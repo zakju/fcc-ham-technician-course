@@ -64,6 +64,7 @@ nav:
       - "9. Antennas and feed lines": lessons/09-antennas-and-feed-lines.md
       - "10. Safety": lessons/10-safety.md
   - Flashcards: flashcards.md
+  - Taking the exam: docs/taking-the-exam.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md

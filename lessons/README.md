@@ -12,6 +12,8 @@ Ten short lessons for passing the FCC Amateur Radio **Technician** exam, and for
 2. **Review it with flashcards**, on the [Flashcards](https://zakju.github.io/fcc-ham-technician-course/flashcards/) page or in the matching subject of the [Anki deck](../README.md#get-the-deck).
 3. **Take practice exams** once most lessons are done, and book the exam when the [ready criteria](../docs/methodology.md#ready-criteria) are met.
 
+[Taking the exam](../docs/taking-the-exam.md) covers the exam itself: the passing score, fees, finding a session, what to bring, retakes, and what happens between passing and the first transmission.
+
 New to electronics? Start with lesson 5, Electrical principles. The full study plan, with Anki settings and how many exam questions each subject carries, is in the [methodology](../docs/methodology.md#study-plan).
 
 ## The lessons

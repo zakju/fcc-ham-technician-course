@@ -17,7 +17,7 @@ A pool question is left out of the deck when knowing another question, or a core
 
 ## The exam in numbers
 
-- 35 questions, one from each of the 35 pool groups (T1A, T1B, … T0C). Pass = 26 correct (74%) ([47 CFR 97.503](https://www.ecfr.gov/current/title-47/section-97.503)).
+- 35 questions, one from each of the 35 pool groups (T1A, T1B, … T0C). The passing score and the rest of the exam rules are in [Taking the exam](taking-the-exam.md).
 - Weight by subelement: T1 Rules 6, T5 Electrical 4, T6 Components 4, T7 Circuits 4, T8 Signals 4, T2 Operating 3, T3 Propagation 3, T0 Safety 3, T4 Station 2, T9 Antennas 2.
 - Answer order is shuffled on real exams, which is why the deck shuffles too.
 
@@ -39,7 +39,7 @@ A pool question is left out of the deck when knowing another question, or a core
 
 - Three practice exams in a row at **30/35 (85%) or better**
 
-Then book a session with a volunteer examiner team. Exam and FCC application fees change, so check them when booking.
+Then book a session with a volunteer examiner team ([Taking the exam](taking-the-exam.md)).
 
 ## After the exam
 

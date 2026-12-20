@@ -11,13 +11,13 @@ All ten lessons, with diagrams, search and self-check questions: **[zakju.github
 1. **Read a lesson** on the website (5–10 minutes).
 2. **Study the matching section** of the Anki deck until its cards are no longer new.
 3. **Take practice exams** from about day 10 to check readiness.
-4. **Book the exam** once the [ready criteria](docs/methodology.md#ready-criteria) are met.
+4. **Book the exam** once the [ready criteria](docs/methodology.md#ready-criteria) are met ([Taking the exam](docs/taking-the-exam.md)).
 
 The full study plan and Anki settings are in [docs/methodology.md](docs/methodology.md).
 
 ## Goal
 
-1. **Pass the Technician exam:** at least 26 of 35 correct ([exam numbers](docs/methodology.md#the-exam-in-numbers)).
+1. **Pass the Technician exam:** at least 26 of 35 correct ([Taking the exam](docs/taking-the-exam.md)).
 2. **Spend as little study time as possible** getting there.
 3. **Keep the concepts that stay useful after the exam:** Ohm's law, RF and electrical safety, how repeaters and antennas work, and what is allowed on the air.
 
