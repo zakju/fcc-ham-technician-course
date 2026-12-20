@@ -18,8 +18,8 @@ import shutil
 from pathlib import Path
 
 import flashcards
-from build_deck import AREAS, SECTIONS, home_group
-from pool import SUB_ORDER, parse
+from build_deck import AREAS
+from pool import SUB_ORDER
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "site_src"
@@ -35,8 +35,8 @@ PAGES = [
 ASSETS = ["lessons/images/*.svg"]
 
 # Shown on the Flashcards page under the shared introduction.
-FLASHCARD_NOTE = ("The page holds the core cards only, each in the section the deck puts it in. The pool cards, "
-                  "one per official exam question, stay in the Anki deck, so sections with no core cards are greyed out.")
+FLASHCARD_NOTE = ("The page holds the core cards only, grouped by the deck's subjects without its sections. "
+                  "The pool cards, one per official exam question, stay in the Anki deck.")
 
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 DETAILS = re.compile(
@@ -79,23 +79,13 @@ def details_to_admonition(match):
 
 
 def flashcard_decks():
-    """The Anki deck's subject and section subdecks, in deck order, for the Flashcards page.
+    """One group per Anki subject (build_deck.AREAS), in deck order, for the Flashcards page.
 
-    Names and the section each core card goes in come from build_deck.py, as in the deck.
+    The page leaves out the deck's section subdecks: each subject's core cards are one group.
     """
-    subs, _ = parse()
-    decks = []
-    for i, sid in enumerate(SUB_ORDER, start=1):
-        folder, title = AREAS[sid]
-        groups = list(subs[sid].groups)
-        notes = {g: [] for g in groups}
-        for note in flashcards.load(ROOT / "cards" / f"{folder}.yaml"):
-            notes[home_group(note, sid) or groups[0]].append(note)
-        lesson = flashcards.lesson_for(ROOT, folder[:2])
-        for j, g in enumerate(groups, start=1):
-            decks.append({"path": [f"{i} {title}", f"{j} {SECTIONS[g]}"], "lesson": lesson,
-                          "notes": notes[g], "card_dir": ROOT / "cards"})
-    return decks
+    return [{"path": [f"{i} {title}"], "lesson": flashcards.lesson_for(ROOT, folder[:2]),
+             "notes": flashcards.load(ROOT / "cards" / f"{folder}.yaml"), "card_dir": ROOT / "cards"}
+            for i, (folder, title) in enumerate((AREAS[sid] for sid in SUB_ORDER), start=1)]
 
 
 def main():
