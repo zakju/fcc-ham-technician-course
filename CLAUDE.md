@@ -24,7 +24,7 @@ The repository is public, so nothing goes in that could be used against the owne
   - Exception (owner's decision, 2026-12-20): the "free resource" note on the website's home page (`lessons/README.md`) credits the owner by the GitHub handle `zakju`. This applies to that note only; it replaced the anonymous "its author".
 - No unfixed weaknesses or details an attacker could use
 - Third-party files go in only when their license allows it (public domain, CC0, CC BY or CC BY-SA for content; MIT, BSD, Apache or similar for code), with the designer and source credited; non-commercial (NC) or no-derivatives (ND) material is linked only, and files whose license forbids sharing stay local, in a gitignored folder
-- Original content is licensed CC BY-SA 4.0 and code MIT; see [LICENSE](LICENSE). (Owner's decision, 2026-12-20, so the courses are free and open and can reuse other open material; it replaced CC BY-NC-ND 4.0.)
+- Original content is licensed CC BY-SA 4.0 and code MIT; see [LICENSE-CONTENT](LICENSE-CONTENT) and [LICENSE](LICENSE). (Owner's decision, 2026-12-20, so the courses are free and open and can reuse other open material; it replaced CC BY-NC-ND 4.0.)
 
 ## Repository-specific rules
 

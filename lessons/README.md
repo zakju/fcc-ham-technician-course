@@ -86,6 +86,6 @@ New to electronics? Start with lesson 5, Electrical principles. Anki settings an
 
 Facts come from the question pool and the FCC rules (47 CFR Part 97), cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the rules, the lesson is wrong. All sources are listed in [sources](../docs/sources.md).
 
-[License: CC BY-SA 4.0 for content, MIT for code](../LICENSE). A study aid only, not legal advice.
+License: [CC BY-SA 4.0](../LICENSE-CONTENT) for content, [MIT](../LICENSE) for code. A study aid only, not legal advice.
 
 Diagrams are SVG files in [images/](images/), editable as text. <!-- repo-only -->
