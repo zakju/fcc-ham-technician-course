@@ -4,10 +4,10 @@
 The deck is split into 35 small sections, one per pool group (T1A, T1B, ... T0C),
 each holding about 11-16 cards:
 
-  Core cards   hand-written (cards/NN-*.yaml): the concepts worth keeping for life. Each
+  Core cards   hand-written (anki/cards/NN-*.yaml): the concepts worth keeping for life. Each
                lists the pool questions it explains and is placed in the section where
                most of them are, ahead of that section's questions
-  Pool cards   one per official pool question, generated from pool/technician-2026-2030.txt,
+  Pool cards   one per official pool question, generated from anki/pool/technician-2026-2030.txt,
                with the answer options in a fixed scrambled order so the answer is learned,
                not the letter
 
@@ -32,9 +32,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pool import SUB_ORDER, parse  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-FIGURES = ROOT / "pool" / "figures"
+FIGURES = ROOT / "anki" / "pool" / "figures"
 
-# Card file per subelement (cards/<file>.yaml) and its Anki name, in exam order.
+# Card file per subelement (anki/cards/<file>.yaml) and its Anki name, in exam order.
 # In Anki, subjects and sections are numbered 1, 2, 3 ... plus their names.
 AREAS = {
     "T1": ("01-t1-rules", "FCC rules"),
@@ -255,9 +255,9 @@ def build(out: Path, report: bool) -> int:
         area_tag = f"area::{folder}"
 
         # Core cards
-        data = load_yaml(ROOT / "cards" / f"{folder}.yaml")
+        data = load_yaml(ROOT / "anki" / "cards" / f"{folder}.yaml")
         for c in data.get("notes") or []:
-            where = f"cards/{folder}.yaml id={c.get('id')!r}"
+            where = f"anki/cards/{folder}.yaml id={c.get('id')!r}"
             ctype = c.get("type")
             if ctype not in CORE_FIELDS:
                 errors.append(f"{where}: unknown type {ctype!r}")
@@ -302,15 +302,15 @@ def build(out: Path, report: bool) -> int:
         # Pool cards, minus those another question or card already answers
         for qid, r in (data.get("redundant") or {}).items():
             if qid not in questions or qid[:2] != sid:
-                errors.append(f"cards/{folder}.yaml redundant: {qid} is not a {sid} pool question")
+                errors.append(f"anki/cards/{folder}.yaml redundant: {qid} is not a {sid} pool question")
             elif not isinstance(r, dict) or not r.get("by") or not r.get("why"):
-                errors.append(f"cards/{folder}.yaml redundant: {qid} needs `by` and `why`")
+                errors.append(f"anki/cards/{folder}.yaml redundant: {qid} needs `by` and `why`")
             else:
                 redundant[qid] = r
         explain = data.get("explanations") or {}
         for qid in explain:
             if qid not in questions:
-                errors.append(f"cards/{folder}.yaml explanations: unknown pool id {qid}")
+                errors.append(f"anki/cards/{folder}.yaml explanations: unknown pool id {qid}")
         for q in sorted((q for q in questions.values() if q.subelement == sid), key=lambda q: q.id):
             if q.id in redundant:
                 continue
@@ -351,7 +351,7 @@ def build(out: Path, report: bool) -> int:
     print(f"Core cards explain {explained} of the {len(kept)} pool questions in the deck "
           f"({100 * explained // len(kept)}%)")
     if fig_missing:
-        print(f"Note: figures {', '.join(sorted(fig_missing))} not found in pool/figures/")
+        print(f"Note: figures {', '.join(sorted(fig_missing))} not found in anki/pool/figures/")
     if report:
         for sid in SUB_ORDER:
             missing = sorted(q for q in kept if q[:2] == sid and q not in covered)

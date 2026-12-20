@@ -100,5 +100,5 @@ Your downlink is **about as strong as the beacon**.
 
 </details>
 
-**Related cards:** [cards/08-t8-signals.yaml](../cards/08-t8-signals.yaml) (all); `t2-dmr` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml).
-**Sources:** pool groups T8A–T8D, T1E02 ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/08-t8-signals.yaml](../anki/cards/08-t8-signals.yaml) (all); `t2-dmr` in [anki/cards/02-t2-operating.yaml](../anki/cards/02-t2-operating.yaml).
+**Sources:** pool groups T8A–T8D, T1E02 ([pool](../anki/pool/technician-2026-2030.txt)).

@@ -122,5 +122,5 @@ Yes, the **2-meter band** (144–148 MHz).
 
 </details>
 
-**Related cards:** [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml) (all); `t2-phonetics` and `t2-races-ares` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml).
-**Sources:** 47 CFR [Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), especially [97.3](https://www.ecfr.gov/current/title-47/section-97.3), [97.113](https://www.ecfr.gov/current/title-47/section-97.113), [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305) and [97.313](https://www.ecfr.gov/current/title-47/section-97.313); pool groups T1A–T1F ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/01-t1-rules.yaml](../anki/cards/01-t1-rules.yaml) (all); `t2-phonetics` and `t2-races-ares` in [anki/cards/02-t2-operating.yaml](../anki/cards/02-t2-operating.yaml).
+**Sources:** 47 CFR [Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), especially [97.3](https://www.ecfr.gov/current/title-47/section-97.3), [97.113](https://www.ecfr.gov/current/title-47/section-97.113), [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305) and [97.313](https://www.ecfr.gov/current/title-47/section-97.313); pool groups T1A–T1F ([pool](../anki/pool/technician-2026-2030.txt)).

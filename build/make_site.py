@@ -98,7 +98,7 @@ def flashcard_decks():
     The page leaves out the deck's section subdecks: each subject's core cards are one group.
     """
     return [{"path": [f"{i} {title}"], "lesson": flashcards.lesson_for(ROOT, folder[:2]),
-             "notes": flashcards.load(ROOT / "cards" / f"{folder}.yaml"), "card_dir": ROOT / "cards"}
+             "notes": flashcards.load(ROOT / "anki" / "cards" / f"{folder}.yaml"), "card_dir": ROOT / "anki" / "cards"}
             for i, (folder, title) in enumerate((AREAS[sid] for sid in SUB_ORDER), start=1)]
 
 

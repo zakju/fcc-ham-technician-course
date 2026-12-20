@@ -131,5 +131,5 @@ Frequency, **color code** and **talkgroups**.
 
 </details>
 
-**Related cards:** `t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr` and `t2-q-signals` in [cards/02-t2-operating.yaml](../cards/02-t2-operating.yaml); `t1-repeater` and `t1-station-id` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml); `t4-squelch` in [cards/04-t4-station.yaml](../cards/04-t4-station.yaml).
-**Sources:** 47 CFR [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.205](https://www.ecfr.gov/current/title-47/section-97.205), [97.403](https://www.ecfr.gov/current/title-47/section-97.403), [97.407](https://www.ecfr.gov/current/title-47/section-97.407); pool groups T2A–T2C, T4A10, T4B ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** `t2-repeater-offsets`, `t2-simplex-calling`, `t2-cant-access-repeater`, `t2-calling`, `t2-dmr` and `t2-q-signals` in [anki/cards/02-t2-operating.yaml](../anki/cards/02-t2-operating.yaml); `t1-repeater` and `t1-station-id` in [anki/cards/01-t1-rules.yaml](../anki/cards/01-t1-rules.yaml); `t4-squelch` in [anki/cards/04-t4-station.yaml](../anki/cards/04-t4-station.yaml).
+**Sources:** 47 CFR [97.119](https://www.ecfr.gov/current/title-47/section-97.119), [97.205](https://www.ecfr.gov/current/title-47/section-97.205), [97.403](https://www.ecfr.gov/current/title-47/section-97.403), [97.407](https://www.ecfr.gov/current/title-47/section-97.407); pool groups T2A–T2C, T4A10, T4B ([pool](../anki/pool/technician-2026-2030.txt)).

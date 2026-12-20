@@ -101,5 +101,5 @@ The **station licensee**.
 
 </details>
 
-**Related cards:** [cards/10-t0-safety.yaml](../cards/10-t0-safety.yaml) (all).
-**Sources:** 47 CFR [1.1310](https://www.ecfr.gov/current/title-47/section-1.1310), [97.13(c)](https://www.ecfr.gov/current/title-47/section-97.13); pool groups T0A–T0C ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/10-t0-safety.yaml](../anki/cards/10-t0-safety.yaml) (all).
+**Sources:** 47 CFR [1.1310](https://www.ecfr.gov/current/title-47/section-1.1310), [97.13(c)](https://www.ecfr.gov/current/title-47/section-97.13); pool groups T0A–T0C ([pool](../anki/pool/technician-2026-2030.txt)).

@@ -38,7 +38,7 @@ Every exam question comes word for word from the public question pool, so the de
 | Core | 81 notes, hand-written | Concepts, rules and formulas worth keeping. Each lists the pool questions it explains (336 of the 380 pool notes covered). | Keep reviewing |
 | Pool | 380 notes, generated | Exam questions, options scrambled so letters can't be learned (real exams shuffle them too). | Suspend |
 
-29 pool questions are left out because another question or a core card already gives the answer: the three forms of Ohm's law, repeat calculations with different numbers, unit conversions that use the same prefix step, and the same fact asked twice. Each is listed under `redundant:` in its subject's file in [cards/](cards/), with the question that covers it.
+29 pool questions are left out because another question or a core card already gives the answer: the three forms of Ohm's law, repeat calculations with different numbers, unit conversions that use the same prefix step, and the same fact asked twice. Each is listed under `redundant:` in its subject's file in [anki/cards/](anki/cards/), with the question that covers it.
 
 **Settings** (Deck options for the *Ham Technician* deck):
 
@@ -61,8 +61,8 @@ Every exam question comes word for word from the public question pool, so the de
 | Folder | Contents |
 |---|---|
 | [lessons/](lessons/README.md) | The lessons the website is built from |
-| [cards/](cards/) | The deck's hand-written cards, one file per subject |
-| [pool/](pool/) | The official question pool, verbatim, and its three diagrams ([about the pool](docs/question-pool.md)) |
+| [anki/cards/](anki/cards/) | The deck's hand-written cards, one file per subject |
+| [anki/pool/](anki/pool/) | The official question pool, verbatim, and its three diagrams ([about the pool](docs/question-pool.md)) |
 | [docs/](docs/) | [Taking the exam](docs/taking-the-exam.md), [sources](docs/sources.md), [AI use](docs/ai-use.md), [the question pool](docs/question-pool.md), [build](docs/build.md) |
 | [build/](build/) | Deck and website build scripts |
 

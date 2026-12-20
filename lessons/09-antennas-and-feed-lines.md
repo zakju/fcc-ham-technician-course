@@ -107,5 +107,5 @@ To **protect its output transistors** from the reflected power.
 
 </details>
 
-**Related cards:** [cards/09-t9-antennas.yaml](../cards/09-t9-antennas.yaml) (all); `t7-swr`, `t7-dummy-load` and `t7-coax-care` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml); `t3-polarization` in [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml).
-**Sources:** pool groups T9A, T9B, T7C, T3A ([pool](../pool/technician-2026-2030.txt)). The 468 rule and the 2:1 SWR guideline are standard practice, not pool facts.
+**Related cards:** [anki/cards/09-t9-antennas.yaml](../anki/cards/09-t9-antennas.yaml) (all); `t7-swr`, `t7-dummy-load` and `t7-coax-care` in [anki/cards/07-t7-circuits.yaml](../anki/cards/07-t7-circuits.yaml); `t3-polarization` in [anki/cards/03-t3-propagation.yaml](../anki/cards/03-t3-propagation.yaml).
+**Sources:** pool groups T9A, T9B, T7C, T3A ([pool](../anki/pool/technician-2026-2030.txt)). The 468 rule and the 2:1 SWR guideline are standard practice, not pool facts.

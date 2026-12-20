@@ -1,6 +1,6 @@
 """Parse the official NCVEC Technician question pool text into Python objects.
 
-The text in pool/technician-2026-2030.txt is extracted verbatim from the NCVEC
+The text in anki/pool/technician-2026-2030.txt is extracted verbatim from the NCVEC
 .docx (see docs/question-pool.md). Run this file directly to check the parse:
 
     python build/pool.py
@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-POOL_FILE = ROOT / "pool" / "technician-2026-2030.txt"
+POOL_FILE = ROOT / "anki" / "pool" / "technician-2026-2030.txt"
 
 SUB_RE = re.compile(
     r"^SUBELEMENT (T\d) - (.+?) \[(\d+) Exam Questions? - (\d+) Groups?\]\s*(?:(\d+) Questions)?\s*$")

@@ -113,5 +113,5 @@ The signal is **much weaker**. Match polarization.
 
 </details>
 
-**Related cards:** [cards/03-t3-propagation.yaml](../cards/03-t3-propagation.yaml) (all), `t1-bands` and `t1-tech-privileges` in [cards/01-t1-rules.yaml](../cards/01-t1-rules.yaml).
-**Sources:** 47 CFR [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305); pool groups T3A–T3C, T1B ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/03-t3-propagation.yaml](../anki/cards/03-t3-propagation.yaml) (all), `t1-bands` and `t1-tech-privileges` in [anki/cards/01-t1-rules.yaml](../anki/cards/01-t1-rules.yaml).
+**Sources:** 47 CFR [97.301](https://www.ecfr.gov/current/title-47/section-97.301), [97.305](https://www.ecfr.gov/current/title-47/section-97.305); pool groups T3A–T3C, T1B ([pool](../anki/pool/technician-2026-2030.txt)).

@@ -1,6 +1,6 @@
 # Build
 
-Generates `dist/ham-technician.apkg` from the pool and the card files in `cards/`.
+Generates `dist/ham-technician.apkg` from the pool and the card files in `anki/cards/`.
 
 ```sh
 pip install -r build/requirements.txt
@@ -24,7 +24,7 @@ Ham Technician
 
 Subjects are numbered 1–10 in exam order (pool subelements T1 … T9, then T0); sections are numbered within each subject and match the pool groups (section 1 of subject 1 = group T1A). Subject names are in `AREAS` and section names in `SECTIONS` in `build/build_deck.py`. A core card goes in the section holding most of the pool questions it lists, ahead of that section's questions.
 
-## Core card schema (`cards/NN-*.yaml`, under `notes:`)
+## Core card schema (`anki/cards/NN-*.yaml`, under `notes:`)
 
 | Key | Required | Notes |
 |---|---|---|
@@ -76,7 +76,7 @@ The build fails and lists every problem if a core card is missing a field, has a
 
 The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `build/make_site.py` copies the pages into `build/site_src/` (gitignored), points links to files the site doesn't include (cards, the pool text) at GitHub, and turns the hidden self-check answers into collapsible boxes. `build/site/extra.css` keeps the white diagrams readable in dark mode.
 
-The site's **Flashcards** page shows the same cards as the deck, for review in the browser: `build/flashcards.py` turns the core cards in `cards/` into `assets/flashcards.json` (one flashcard per cloze, grouped by the deck's subjects, without the section subdecks), and `build/site/flashcards.js` and `build/site/flashcards.css` run the page. These three files are shared with the other course websites and kept identical in each repository; course-specific settings stay in `build/make_site.py`.
+The site's **Flashcards** page shows the same cards as the deck, for review in the browser: `build/flashcards.py` turns the core cards in `anki/cards/` into `assets/flashcards.json` (one flashcard per cloze, grouped by the deck's subjects, without the section subdecks), and `build/site/flashcards.js` and `build/site/flashcards.css` run the page. These three files are shared with the other course websites and kept identical in each repository; course-specific settings stay in `build/make_site.py`.
 
 ```sh
 pip install "mkdocs-material>=9.5" -r build/requirements.txt

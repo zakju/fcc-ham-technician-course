@@ -138,5 +138,5 @@ An **inductor** (a coil). A capacitor uses an electric field.
 
 </details>
 
-**Related cards:** [cards/05-t5-electrical.yaml](../cards/05-t5-electrical.yaml) (all), `t4-battery-runtime` in [cards/04-t4-station.yaml](../cards/04-t4-station.yaml), `t7-multimeter` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml).
-**Sources:** pool groups T5A–T5D, T4A09, T7D ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/05-t5-electrical.yaml](../anki/cards/05-t5-electrical.yaml) (all), `t4-battery-runtime` in [anki/cards/04-t4-station.yaml](../anki/cards/04-t4-station.yaml), `t7-multimeter` in [anki/cards/07-t7-circuits.yaml](../anki/cards/07-t7-circuits.yaml).
+**Sources:** pool groups T5A–T5D, T4A09, T7D ([pool](../anki/pool/technician-2026-2030.txt)).

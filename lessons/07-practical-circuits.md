@@ -98,5 +98,5 @@ That your station **doesn't interfere with your own TV or radio** on the same ch
 
 </details>
 
-**Related cards:** [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml) (all).
-**Sources:** pool groups T7A–T7D ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/07-t7-circuits.yaml](../anki/cards/07-t7-circuits.yaml) (all).
+**Sources:** pool groups T7A–T7D ([pool](../anki/pool/technician-2026-2030.txt)).

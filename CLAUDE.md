@@ -28,5 +28,6 @@ The repository is public, so nothing goes in that could be used against the owne
 
 ## Repository-specific rules
 
+- **Anki folder:** The card files (`anki/cards/`) and the question pool the pool cards come from (`anki/pool/`) live in `anki/`; the build scripts read them from there, and no deck sources sit in the repository root. This is the standard layout for every course repository, including new ones (owner's decision, 2026-12-20; it replaced card folders in the root).
 - **Official sources first:** the current question pool and FCC Part 97 are the primary sources; link them on the cards and in the notes.
 - **Call sign:** once the license is issued, the call sign stays out of this repository (it is tied to a name and address in the FCC's public database).

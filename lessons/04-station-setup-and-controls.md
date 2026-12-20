@@ -95,5 +95,5 @@ The **RIT** (clarifier).
 
 </details>
 
-**Related cards:** [cards/04-t4-station.yaml](../cards/04-t4-station.yaml) (all); `t7-interference` in [cards/07-t7-circuits.yaml](../cards/07-t7-circuits.yaml).
-**Sources:** pool groups T4A, T4B, T7B01, T7B10, T7B11 ([pool](../pool/technician-2026-2030.txt)).
+**Related cards:** [anki/cards/04-t4-station.yaml](../anki/cards/04-t4-station.yaml) (all); `t7-interference` in [anki/cards/07-t7-circuits.yaml](../anki/cards/07-t7-circuits.yaml).
+**Sources:** pool groups T4A, T4B, T7B01, T7B10, T7B11 ([pool](../anki/pool/technician-2026-2030.txt)).

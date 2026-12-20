@@ -94,5 +94,5 @@ An **inductor and a capacitor**.
 
 </details>
 
-**Related cards:** [cards/06-t6-components.yaml](../cards/06-t6-components.yaml) (all).
-**Sources:** pool groups T6A–T6D ([pool](../pool/technician-2026-2030.txt)). The symbols follow common U.S. schematic practice; the pool's own figures are on the [NCVEC pool page](https://ncvec.org/index.php/2026-2030-technician-question-pool).
+**Related cards:** [anki/cards/06-t6-components.yaml](../anki/cards/06-t6-components.yaml) (all).
+**Sources:** pool groups T6A–T6D ([pool](../anki/pool/technician-2026-2030.txt)). The symbols follow common U.S. schematic practice; the pool's own figures are on the [NCVEC pool page](https://ncvec.org/index.php/2026-2030-technician-question-pool).
