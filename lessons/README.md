@@ -1,20 +1,89 @@
-# Lessons
+# FCC Ham Technician Course
 
 **Read these on the website: [zakju.github.io/fcc-ham-technician-course](https://zakju.github.io/fcc-ham-technician-course/)** <!-- repo-only -->
 
-Read a lesson once before starting its section of the Anki deck; the cards then review the same ideas. Each lesson ends with a must-know summary and five self-check questions.
+Ten short lessons for passing the FCC Amateur Radio **Technician** exam, and for understanding what the answers mean once you are on the air. Everything here is built from the official 2026–2030 question pool, the source of every exam question.
 
-| # | Lesson |
-|---|---|
-| 1 | [FCC rules](01-fcc-rules.md) |
-| 2 | [Operating procedures](02-operating-procedures.md) |
-| 3 | [Radio waves and propagation](03-radio-waves-and-propagation.md) |
-| 4 | [Station setup and controls](04-station-setup-and-controls.md) |
-| 5 | [Electrical principles](05-electrical-principles.md) (also helps 6, 7 and 9) |
-| 6 | [Components](06-components.md) |
-| 7 | [Practical circuits](07-practical-circuits.md) |
-| 8 | [Signals and emissions](08-signals-and-emissions.md) |
-| 9 | [Antennas and feed lines](09-antennas-and-feed-lines.md) |
-| 10 | [Safety](10-safety.md) |
+> **A free resource for learners.** This course is free to use, made to help people learn amateur radio and pass the Technician exam. Its author created it with AI: Claude (Anthropic) wrote the lessons, diagrams and concept flashcards from the question pool and the FCC rules, and the author chose the goals, the study method and what goes in the deck. [AI use](../docs/ai-use.md) gives the details and how to report an error.
 
-Facts come from the question pool and 47 CFR Part 97, cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the CFR, the lesson is wrong ([AI use](../docs/ai-use.md)). Diagrams are SVG files in [images/](images/), editable as text.
+## How to study
+
+1. **Read a lesson.** Each takes 5–10 minutes and ends with a must-know summary and five self-check questions.
+2. **Review it with flashcards**, on the [Flashcards](https://zakju.github.io/fcc-ham-technician-course/flashcards/) page or in the matching subject of the [Anki deck](../README.md#get-the-deck).
+3. **Take practice exams** once most lessons are done, and book the exam when the [ready criteria](../docs/methodology.md#ready-criteria) are met.
+
+New to electronics? Start with lesson 5, Electrical principles. The full study plan, with Anki settings and how many exam questions each subject carries, is in the [methodology](../docs/methodology.md#study-plan).
+
+## The lessons
+
+<div class="grid cards" markdown>
+
+-   **[1. FCC rules](01-fcc-rules.md)**
+
+    ---
+
+    Getting and keeping a license, where and at what power a Technician may transmit, identifying, and what may never be sent.
+
+-   **[2. Operating procedures](02-operating-procedures.md)**
+
+    ---
+
+    Repeaters, offsets and access tones, making a first contact, Q signals, nets and emergencies.
+
+-   **[3. Radio waves and propagation](03-radio-waves-and-propagation.md)**
+
+    ---
+
+    Frequency and wavelength, the HF, VHF and UHF ranges, and why some signals cross oceans.
+
+-   **[4. Station setup and controls](04-station-setup-and-controls.md)**
+
+    ---
+
+    Powering a radio, meters and grounding, connecting a computer, and the front-panel controls.
+
+-   **[5. Electrical principles](05-electrical-principles.md)**
+
+    ---
+
+    Voltage, current and resistance, Ohm's law, power, unit prefixes and decibels. Makes lessons 6, 7 and 9 easier.
+
+-   **[6. Components](06-components.md)**
+
+    ---
+
+    Resistors, capacitors, diodes and transistors, schematic symbols and batteries.
+
+-   **[7. Practical circuits](07-practical-circuits.md)**
+
+    ---
+
+    Inside a transceiver, interference with the neighbors, test instruments and soldering.
+
+-   **[8. Signals and emissions](08-signals-and-emissions.md)**
+
+    ---
+
+    FM, SSB and CW, working satellites, and digital modes such as FT8, APRS and DMR.
+
+-   **[9. Antennas and feed lines](09-antennas-and-feed-lines.md)**
+
+    ---
+
+    Antenna length, gain, coax and impedance, and what an SWR reading means.
+
+-   **[10. Safety](10-safety.md)**
+
+    ---
+
+    Electric shock, fuses, lightning and grounding, towers, and RF exposure. The lesson most worth remembering after the exam.
+
+</div>
+
+## About these lessons
+
+Facts come from the question pool and the FCC rules (47 CFR Part 97), cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the rules, the lesson is wrong. All sources are listed in [sources](../docs/sources.md).
+
+[License: CC BY-NC-ND 4.0](../LICENSE). A study aid only, not legal advice.
+
+Diagrams are SVG files in [images/](images/), editable as text. <!-- repo-only -->

@@ -51,7 +51,7 @@ extra_css:
   - stylesheets/flashcards.css
 
 nav:
-  - Overview: index.md
+  - Home: index.md
   - Lessons:
       - "1. FCC rules": lessons/01-fcc-rules.md
       - "2. Operating procedures": lessons/02-operating-procedures.md
