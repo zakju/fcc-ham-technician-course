@@ -4,6 +4,8 @@
 
 Ten short lessons for passing the FCC Amateur Radio **Technician** exam, and for understanding what the answers mean once you are on the air. Everything here is built from the official 2026–2030 question pool, the source of every exam question.
 
+> **A free resource for learners.** This course is free to use, made to help people learn amateur radio and pass the Technician exam. Its author created it with AI: Claude (Anthropic) wrote the lessons, diagrams and concept flashcards from the question pool and the FCC rules, and the author chose the goals, the study method and what goes in the deck. [AI use](../docs/ai-use.md) gives the details and how to report an error.
+
 ## How to study
 
 1. **Read a lesson.** Each takes 5–10 minutes and ends with a must-know summary and five self-check questions.
@@ -80,7 +82,7 @@ New to electronics? Start with lesson 5, Electrical principles. The full study p
 
 ## About these lessons
 
-Facts come from the question pool and the FCC rules (47 CFR Part 97), cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the rules, the lesson is wrong. The lessons were written with AI assistance; [AI use](../docs/ai-use.md) explains how, and how to report an error. All sources are listed in [sources](../docs/sources.md).
+Facts come from the question pool and the FCC rules (47 CFR Part 97), cited at the end of each lesson; anything else is marked as standard practice. If a lesson disagrees with the pool's answer or the rules, the lesson is wrong. All sources are listed in [sources](../docs/sources.md).
 
 [License: CC BY-NC-ND 4.0](../LICENSE). A study aid only, not legal advice.
 
