@@ -43,12 +43,9 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
 
-extra_javascript:
-  - javascripts/flashcards.js
 
 extra_css:
   - stylesheets/extra.css
-  - stylesheets/flashcards.css
 
 nav:
   - Home: index.md
