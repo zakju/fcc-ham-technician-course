@@ -43,8 +43,12 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
 
+extra_javascript:
+  - javascripts/flashcards.js
+
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/flashcards.css
 
 nav:
   - Overview: index.md
@@ -59,6 +63,7 @@ nav:
       - "8. Signals and emissions": lessons/08-signals-and-emissions.md
       - "9. Antennas and feed lines": lessons/09-antennas-and-feed-lines.md
       - "10. Safety": lessons/10-safety.md
+  - Flashcards: flashcards.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md
