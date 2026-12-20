@@ -21,6 +21,7 @@ An Anki deck and markdown lessons for studying the FCC Amateur Radio Technician 
 The repository is public, so nothing goes in that could be used against the owner or the project:
 
 - No serial numbers, registration numbers, license numbers or call signs, account names, addresses, locations or other personal information
+  - Exception (owner's decision, 2026-12-20): the "free resource" note on the website's home page (`lessons/README.md`) credits the owner by the GitHub handle `zakju`. This applies to that note only; it replaced the anonymous "its author".
 - No unfixed weaknesses or details an attacker could use
 - Third-party files go in only when their license allows it, with the designer and source credited; files whose license forbids sharing stay local, in a gitignored folder
 - All original work is licensed CC BY-NC-ND 4.0; see [LICENSE](LICENSE).
