@@ -15,12 +15,12 @@ How to find, take and pass the Technician exam (Element 2), and what happens bet
 | Results | Graded on the spot | 97.509 |
 | Retake | No waiting period in the rules. A failed element can be retaken at a session for another fee | [ARRL VEC exam fees](https://www.arrl.org/arrl-vec-exam-fees) |
 
-How the 35 questions are spread across the subjects is in the [methodology](methodology.md#the-exam-in-numbers).
+One question comes from each of the 35 pool groups (T1A, T1B, … T0C), so the questions per subject are fixed: T1 Rules 6, T5 Electrical 4, T6 Components 4, T7 Circuits 4, T8 Signals 4, T2 Operating 3, T3 Propagation 3, T0 Safety 3, T4 Station 2, T9 Antennas 2. Answer order is shuffled on real exams.
 
 ## 1. Before booking
 
 1. **Get an FCC Registration Number (FRN).** Create an FCC user account and register in [CORES](https://apps.fcc.gov/cores/userLogin.do), the FCC's registration system, using a Social Security Number. The FRN goes on the license application, and a valid email address is required ([ARRL: what to bring](https://www.arrl.org/what-to-bring-to-an-exam-session); [CORES help](https://apps.fcc.gov/cores/html/Register_New_FRN.htm)).
-2. **Be ready.** This course's ready criteria are in the [methodology](methodology.md#ready-criteria).
+2. **Be ready.** This course's ready criterion: three practice exams in a row at **30/35 (85%) or better**, taken from about day 10 on any free online simulator that draws 35 questions from the current pool in exam proportions. Practice exams only check readiness; studying happens in the lessons and the deck.
 
 ## 2. Finding a session
 

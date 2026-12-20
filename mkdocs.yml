@@ -63,7 +63,6 @@ nav:
   - Flashcards: flashcards.md
   - Taking the exam: docs/taking-the-exam.md
   - About:
-      - Methodology: docs/methodology.md
       - Sources: docs/sources.md
       - The question pool: pool/README.md
       - AI use: docs/ai-use.md

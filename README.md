@@ -11,9 +11,9 @@ All ten lessons, with diagrams, search and self-check questions: **[zakju.github
 1. **Read a lesson** on the website (5–10 minutes).
 2. **Study the matching section** of the Anki deck until its cards are no longer new.
 3. **Take practice exams** from about day 10 to check readiness.
-4. **Book the exam** once the [ready criteria](docs/methodology.md#ready-criteria) are met ([Taking the exam](docs/taking-the-exam.md)).
+4. **Book the exam** once the [ready criteria](docs/taking-the-exam.md#1-before-booking) are met.
 
-The full study plan and Anki settings are in [docs/methodology.md](docs/methodology.md).
+Anki settings and the daily routine are under [Using the deck](#using-the-deck).
 
 ## Goal
 
@@ -38,6 +38,33 @@ python build/build_deck.py       # → dist/ham-technician.apkg
 
 Import the `.apkg` into Anki. Importing a newer build keeps the review history. Details, including the optional pool diagrams, are in [build/README.md](build/README.md).
 
+## Using the deck
+
+Every exam question comes word for word from the public question pool, so the deck includes the pool. The pool gives the answers but not the understanding, so a small set of hand-written core cards carries that.
+
+| Layer | Cards | Purpose | After the exam |
+|---|---|---|---|
+| Core | 81 notes, hand-written | Concepts, rules and formulas worth keeping. Each lists the pool questions it explains (336 of the 380 pool notes covered). | Keep reviewing |
+| Pool | 380 notes, generated | Exam questions, options scrambled so letters can't be learned (real exams shuffle them too). | Suspend |
+
+29 pool questions are left out because another question or a core card already gives the answer: the three forms of Ohm's law, repeat calculations with different numbers, unit conversions that use the same prefix step, and the same fact asked twice. Each is listed under `redundant:` in its subject's file in [cards/](cards/), with the question that covers it.
+
+**Settings** (Deck options for the *Ham Technician* deck):
+
+- New cards/day: **40**. The deck is about 480 cards, so this introduces everything in about two weeks.
+- Maximum reviews/day: 9999 (never let reviews pile up).
+- FSRS on, desired retention **0.85** while preparing. The exam needs 74%, and lower retention means fewer reviews.
+- New card order: *deck order*, so sections come in order and each shows its core cards before its questions.
+
+**Routine:**
+
+1. The deck has 10 subjects split into 35 sections, one per pool group, with 8–18 cards each; one exam question comes from each section. A section is a good single sitting: click it in Anki to study only that section, and move on once its cards are no longer new.
+2. Read a subject's lesson once before starting it. Follow the numbers, or start with subject 5, Electrical principles: Ohm's law and units make subjects 6, 7 and 9 much easier.
+3. Clear reviews first, then new cards. Expect roughly 20–30 minutes a day in the first two weeks, less after.
+4. When a pool card won't stick, read its core card (the Pool line on core cards names the questions it explains), or add a one-line explanation under `explanations:` in that subject's card file. The 44 pure-trivia questions get no extra cards; just learn the pool card.
+
+**After the exam:** suspend the pool cards (search `tag:pool` in the browser, select all, Suspend), raise desired retention to 0.9, and keep reviewing the core cards (`tag:core`). Cards tagged `life` are the most useful off the exam.
+
 ## What's in the repository
 
 | Folder | Contents |
@@ -45,7 +72,7 @@ Import the `.apkg` into Anki. Importing a newer build keeps the review history. 
 | [lessons/](lessons/README.md) | The lessons the website is built from |
 | [cards/](cards/) | The deck's hand-written cards, one file per subject |
 | [pool/](pool/README.md) | The official question pool, verbatim |
-| [docs/](docs/) | [Methodology](docs/methodology.md), [sources](docs/sources.md), [AI use](docs/ai-use.md) |
+| [docs/](docs/) | [Taking the exam](docs/taking-the-exam.md), [sources](docs/sources.md), [AI use](docs/ai-use.md) |
 | [build/](build/README.md) | Deck and website build |
 
 ## License
