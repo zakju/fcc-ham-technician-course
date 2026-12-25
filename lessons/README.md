@@ -5,6 +5,8 @@
 Ten short lessons for passing the FCC Amateur Radio **Technician** exam, and for understanding what the answers mean once you are on the air. Everything here is built from the official 2026–2030 question pool, the source of every exam question.
 
 > **No longer updated (since December 2026).** Rules, fees and exam procedures change. Check the current [47 CFR Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), the [FCC](https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service) and the [question pool](https://ncvec.org/index.php/2026-2030-technician-question-pool) before relying on anything here.
+>
+> **Superseded by [Meletria](https://www.meletria.com).** A new radio course is planned there and is not online yet (December 2026). Meletria is an invite-only beta for now; this course stays free to read.
 
 > **A free resource for learners.** This course is free to use, made to help people learn amateur radio and pass the Technician exam. Created by zakju using AI: Claude (Anthropic) wrote the lessons, diagrams and concept flashcards from the question pool and the FCC rules, and zakju chose the goals, the study method and what goes in the deck. [AI use](../docs/ai-use.md) gives the details and how to report an error.
 

@@ -3,6 +3,8 @@
 Short lessons and an Anki deck for passing the FCC Amateur Radio **Technician** exam, built from the official 2026–2030 question pool.
 
 > **No longer updated (since December 2026).** Rules, fees and exam procedures change. Check the current [47 CFR Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), the [FCC](https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service) and the [question pool](https://ncvec.org/index.php/2026-2030-technician-question-pool) before relying on anything here.
+>
+> **Superseded by [Meletria](https://www.meletria.com).** A new radio course is planned there and is not online yet (December 2026). Meletria is an invite-only beta for now; this course stays free to read.
 
 ## 📖 [Open the course website](https://zakju.github.io/fcc-ham-technician-course/)
 
