@@ -2,6 +2,8 @@
 
 Short lessons and an Anki deck for passing the FCC Amateur Radio **Technician** exam, built from the official 2026–2030 question pool.
 
+> **No longer updated (since December 2026).** Rules, fees and exam procedures change. Check the current [47 CFR Part 97](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97), the [FCC](https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service) and the [question pool](https://ncvec.org/index.php/2026-2030-technician-question-pool) before relying on anything here.
+
 ## 📖 [Open the course website](https://zakju.github.io/fcc-ham-technician-course/)
 
 All ten lessons, with diagrams, search and self-check questions. The website's home page explains [how to study](https://zakju.github.io/fcc-ham-technician-course/#how-to-study); the Anki settings and daily routine are under [Using the deck](#using-the-deck).
